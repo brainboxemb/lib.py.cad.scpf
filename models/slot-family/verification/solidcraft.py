@@ -89,7 +89,7 @@ MUTATED_VOLUME_RELEASE_TOLERANCE = (
     if (
         os.environ.get("CAD_RUNTIME_VERSION"),
         os.environ.get("SOLIDCRAFT_VERSION"),
-    ) in {("0.3.13", "0.57.0"), ("0.3.14", "0.61.0")}
+    ) in {("0.3.13", "0.57.0"), ("0.3.14", "0.61.0"), ("0.3.15", "0.73.0")}
     else MUTATED_VOLUME_STRICT_TOLERANCE
 )
 

@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 from pathlib import Path
-import math
 
 from cad_verification import (
     SolidCraftBodyExpectation,
@@ -17,6 +16,9 @@ from cad_verification import (
 
 
 HERE = Path(__file__).resolve().parent
+
+# SolidCraft 0.73.0 reports the raw parameter value in the declared deg unit.
+# Retain the same physical flange angles and flat-pattern expectations.
 
 COMMON_BODY = SolidCraftBodyExpectation(
     sheet_metal=True,
@@ -42,7 +44,7 @@ VERIFICATION = SolidCraftVerification(
             "bend_radius": 2.0,
             "k_factor": 0.5,
             "flange_height": 20.0,
-            "flange_angle": math.radians(90.0),
+            "flange_angle": 90.0,
         },
         parameter_match="subset",
         named_bodies=(COMMON_BODY,),
@@ -57,7 +59,7 @@ VERIFICATION = SolidCraftVerification(
                 body_count=1,
                 parameters={
                     "flange_height": 25.0,
-                    "flange_angle": math.radians(75.0),
+                    "flange_angle": 75.0,
                 },
                 parameter_match="subset",
                 named_bodies=(COMMON_BODY,),
