@@ -1,7 +1,7 @@
 schema: 1
-branch: issue/1071-pages-checkout-identity
-modules: [pages]
-library: false
-models: []
+branch: chore/1078-runtime-0315-qualification
+modules: []
+library: true
+models: all
 api_probes: []
 tasks: [test]
