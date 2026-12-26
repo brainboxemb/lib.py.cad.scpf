@@ -8,6 +8,39 @@ by `scpf.version.TESTED_SOLIDCRAFT_VERSION`.
 
 ## [Unreleased]
 
+## [0.30.4] - 2026-12-26
+
+### Maintenance
+
+- Adopt released CAD runtime v0.3.15 and qualify SolidCraft 0.73.0.
+  Synchronize the local command reference from the independently published
+  native snapshot (#1080).
+- Verify native revolve and sheet edge flange angles in their declared degrees.
+- Preserve feature identity through appearance and material assignments (#1077).
+- Preserve typed sheet material through attached cuts and rectangular feature
+  patterns before subsequent folds, including a literal zero XY origin
+  (#1081, #1084).
+- SCPF remains in maintenance mode; no new public modeling API is introduced.
+
+### Qualification
+
+- Combined qualification: 513 library tests, 15 local reference tests, and
+  335 CAD verification stages (203 geometry, 68 native, 54 visual, 10 other).
+  See #1084, run 51954794746, and promotion #1085.
+- Full catalog candidate qualification: 144 module tests and all 43 model
+  variants on the released runtime, run 51954519081.
+
+### Known limitation
+
+- The Slot Family saved-design mutation retains a strict analytical volume
+  deviation of +0.106676 mm³ against the original 0.02 mm³ tolerance.
+  The owner requested release after disclosure of the finding; the existing
+  bounded 0.11 mm³ acceptance is extended only to this one check for runtime
+  0.3.15 / SolidCraft 0.73.0. Prior accepted pairs are unchanged, other pairs
+  retain the strict tolerance, and the analytical expectation, topology and
+  parameter assertions are unchanged. The sketch-arc drift remains open
+  in #1038.
+
 ## [0.30.3] - 2026-12-11
 
 ### Maintenance
