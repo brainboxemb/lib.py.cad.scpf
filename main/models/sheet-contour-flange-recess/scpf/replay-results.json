@@ -164,7 +164,7 @@
       "SheetContourFlangeRecess"
     ],
     "feature": 2,
-    "ms": 24.108597,
+    "ms": 31.116113000000002,
     "name": "ContourFlange1",
     "removed_bodies": [],
     "warning": null
@@ -1128,7 +1128,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 44.482816,
+    "ms": 58.485799,
     "name": "Broad face recess",
     "removed_bodies": [],
     "warning": null

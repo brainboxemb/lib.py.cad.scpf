@@ -32,7 +32,7 @@
       "RectangularPattern"
     ],
     "feature": 1,
-    "ms": 3.200301,
+    "ms": 4.064506,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -251,7 +251,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 12.542457,
+    "ms": 16.127367,
     "name": "Slot",
     "removed_bodies": [],
     "warning": null
@@ -265,7 +265,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 31.594367,
+    "ms": 41.336666,
     "name": "RectangularPattern1",
     "removed_bodies": [],
     "warning": null

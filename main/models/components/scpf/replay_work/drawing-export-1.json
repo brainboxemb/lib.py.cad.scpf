@@ -3,7 +3,7 @@
     {
       "command": "drawing.open",
       "params": {
-        "drawing": "cfw8b00ek9gq6"
+        "drawing": "6e6ftx1gef1dc"
       }
     },
     {
@@ -16,7 +16,7 @@
     {
       "command": "drawing.export",
       "params": {
-        "sheet": "3xv9ypabwzhab",
+        "sheet": "9ye3ekrqtyn8h",
         "format": "png",
         "path": "/output/models/components/scpf/drawings/Block-drawing.png",
         "dpi": 144

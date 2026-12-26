@@ -83,7 +83,7 @@
       "SamplePlate"
     ],
     "feature": 4,
-    "ms": 3.122815,
+    "ms": 3.953929,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null
@@ -97,7 +97,7 @@
     ],
     "created_bodies": [],
     "feature": 5,
-    "ms": 13.671006,
+    "ms": 17.417545,
     "name": "Fillet1",
     "picks": [
       {
@@ -455,7 +455,7 @@
     ],
     "created_bodies": [],
     "feature": 7,
-    "ms": 10.611695000000001,
+    "ms": 14.173240999999999,
     "name": "Holes",
     "removed_bodies": [],
     "warning": null
@@ -469,7 +469,7 @@
     ],
     "created_bodies": [],
     "feature": 8,
-    "ms": 6.322014,
+    "ms": 8.968442,
     "name": "RectangularPattern1",
     "removed_bodies": [],
     "warning": null
@@ -483,7 +483,7 @@
     ],
     "created_bodies": [],
     "feature": 9,
-    "ms": 5.367164,
+    "ms": 7.769862,
     "name": "Cylinder1",
     "removed_bodies": [],
     "warning": null
@@ -497,7 +497,7 @@
     ],
     "created_bodies": [],
     "feature": 10,
-    "ms": 16.357982,
+    "ms": 21.351544999999998,
     "name": "Hole1",
     "removed_bodies": [],
     "warning": null
@@ -509,7 +509,7 @@
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "4we49f8c841eq",
+    "id": "bej7bwcmz0sfw",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
@@ -550,7 +550,7 @@
       {
         "documents": {
           "component": 0,
-          "source": "azjkvknm7t8fy"
+          "source": "e1q6fj4btrdqd"
         },
         "dpi": 300.0,
         "excluded": {
@@ -558,7 +558,7 @@
           "print": false
         },
         "filing_margin": false,
-        "id": "0y9s2z4amgbc4",
+        "id": "a62r9dfnmbdp7",
         "images": [],
         "line_group": null,
         "margins": {
@@ -1304,7 +1304,7 @@
     ],
     "sources": [
       {
-        "id": "azjkvknm7t8fy"
+        "id": "e1q6fj4btrdqd"
       }
     ],
     "symbols": [],
@@ -1320,7 +1320,7 @@
   {
     "sheets": [
       {
-        "id": "0y9s2z4amgbc4",
+        "id": "a62r9dfnmbdp7",
         "name": "Sheet 1"
       }
     ]
@@ -1329,7 +1329,7 @@
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "4we49f8c841eq",
+    "id": "bej7bwcmz0sfw",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
@@ -1370,7 +1370,7 @@
       {
         "documents": {
           "component": 1,
-          "source": "azjkvknm7t8fy"
+          "source": "e1q6fj4btrdqd"
         },
         "dpi": 300.0,
         "excluded": {
@@ -1378,7 +1378,7 @@
           "print": false
         },
         "filing_margin": false,
-        "id": "0y9s2z4amgbc4",
+        "id": "a62r9dfnmbdp7",
         "images": [],
         "line_group": null,
         "margins": {
@@ -2146,7 +2146,7 @@
     ],
     "sources": [
       {
-        "id": "azjkvknm7t8fy"
+        "id": "e1q6fj4btrdqd"
       }
     ],
     "symbols": [],
@@ -2177,7 +2177,7 @@
   },
   {
     "next": "1",
-    "row": "dxqv2b26z9y0b",
+    "row": "4196avma4zse5",
     "rows": [
       {
         "checker": "CI",
@@ -2186,46 +2186,46 @@
         "designer": "Forge",
         "hidden": false,
         "revision": "A",
-        "row": "dxqv2b26z9y0b"
+        "row": "4196avma4zse5"
       }
     ]
   },
   {
-    "iso": "dhmsxjyg4v1jb",
-    "right": "52ez5h4ska4fk",
+    "iso": "dtm4q88kpf5d2",
+    "right": "4vapmj5h3ravh",
     "scale": {
       "factor": 1.0,
       "fitted": false,
       "text": "1:1"
     },
-    "sheet": "0y9s2z4amgbc4",
-    "top": "3yxw0g31y5avb",
-    "view": "b1ja1q6fga784"
+    "sheet": "a62r9dfnmbdp7",
+    "top": "1j75sqk8d117n",
+    "view": "5ga08p6e5f8zg"
   },
   {
     "changed": [
       "source"
     ],
     "followers": [
-      "3yxw0g31y5avb",
-      "52ez5h4ska4fk",
-      "dhmsxjyg4v1jb"
+      "1j75sqk8d117n",
+      "4vapmj5h3ravh",
+      "dtm4q88kpf5d2"
     ],
-    "view": "b1ja1q6fga784"
+    "view": "5ga08p6e5f8zg"
   },
   {
     "changed": [
       "source"
     ],
     "followers": [],
-    "view": "dhmsxjyg4v1jb"
+    "view": "dtm4q88kpf5d2"
   },
   {
     "changed": [
       "place"
     ],
     "followers": [],
-    "view": "b1ja1q6fga784"
+    "view": "5ga08p6e5f8zg"
   },
   {
     "changed": [
@@ -2233,7 +2233,7 @@
       "label"
     ],
     "followers": [],
-    "view": "3yxw0g31y5avb"
+    "view": "1j75sqk8d117n"
   },
   {
     "changed": [
@@ -2241,7 +2241,7 @@
       "label"
     ],
     "followers": [],
-    "view": "52ez5h4ska4fk"
+    "view": "4vapmj5h3ravh"
   },
   {
     "changed": [
@@ -2250,10 +2250,10 @@
       "place"
     ],
     "followers": [],
-    "view": "dhmsxjyg4v1jb"
+    "view": "dtm4q88kpf5d2"
   },
   {
-    "dimension": "0c1jtsq6j158c",
+    "dimension": "aktm347w0ng9e",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -2340,7 +2340,7 @@
     "measured_text": "80",
     "record": {
       "decimals": 0,
-      "id": "0c1jtsq6j158c",
+      "id": "aktm347w0ng9e",
       "kind": {
         "faces": {
           "a": {
@@ -2364,16 +2364,16 @@
       },
       "offset_mm": 12.0,
       "text": "centred",
-      "view": "b1ja1q6fga784"
+      "view": "5ga08p6e5f8zg"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "80",
     "value": 80.0,
-    "view": "b1ja1q6fga784"
+    "view": "5ga08p6e5f8zg"
   },
   {
-    "dimension": "2sb2netjwznwy",
+    "dimension": "fgrygyk2nn0sq",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -2470,7 +2470,7 @@
     "measured_text": "8",
     "record": {
       "decimals": 0,
-      "id": "2sb2netjwznwy",
+      "id": "fgrygyk2nn0sq",
       "kind": {
         "faces": {
           "a": {
@@ -2494,16 +2494,16 @@
       },
       "offset_mm": 10.0,
       "text": "centred",
-      "view": "b1ja1q6fga784"
+      "view": "5ga08p6e5f8zg"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "8",
     "value": 8.0,
-    "view": "b1ja1q6fga784"
+    "view": "5ga08p6e5f8zg"
   },
   {
-    "dimension": "00d14xra78j2j",
+    "dimension": "5vjh0c3vd01ty",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -2590,7 +2590,7 @@
     "measured_text": "80",
     "record": {
       "decimals": 0,
-      "id": "00d14xra78j2j",
+      "id": "5vjh0c3vd01ty",
       "kind": {
         "faces": {
           "a": {
@@ -2614,16 +2614,16 @@
       },
       "offset_mm": 12.0,
       "text": "centred",
-      "view": "3yxw0g31y5avb"
+      "view": "1j75sqk8d117n"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "80",
     "value": 80.0,
-    "view": "3yxw0g31y5avb"
+    "view": "1j75sqk8d117n"
   },
   {
-    "dimension": "brjeb6gr7mf4v",
+    "dimension": "67a6vjgtktpsj",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -2710,7 +2710,7 @@
     "measured_text": "50",
     "record": {
       "decimals": 0,
-      "id": "brjeb6gr7mf4v",
+      "id": "67a6vjgtktpsj",
       "kind": {
         "faces": {
           "a": {
@@ -2734,16 +2734,16 @@
       },
       "offset_mm": 10.0,
       "text": "centred",
-      "view": "3yxw0g31y5avb"
+      "view": "1j75sqk8d117n"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "50",
     "value": 50.0,
-    "view": "3yxw0g31y5avb"
+    "view": "1j75sqk8d117n"
   },
   {
-    "dimension": "6vdx72xzt7aa6",
+    "dimension": "8fqfaxvrcves5",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -2809,7 +2809,7 @@
     "measured_text": "\u23008",
     "record": {
       "decimals": 0,
-      "id": "6vdx72xzt7aa6",
+      "id": "8fqfaxvrcves5",
       "kind": {
         "radial": {
           "diameter": true,
@@ -2831,16 +2831,16 @@
           26.0
         ]
       },
-      "view": "3yxw0g31y5avb"
+      "view": "1j75sqk8d117n"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "2\u00d7 \u23008 THRU",
     "value": 7.999999999999997,
-    "view": "3yxw0g31y5avb"
+    "view": "1j75sqk8d117n"
   },
   {
-    "dimension": "2cxh00gvn7t8p",
+    "dimension": "9b4tmeghhgrt8",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -2906,7 +2906,7 @@
     "measured_text": "\u230024",
     "record": {
       "decimals": 0,
-      "id": "2cxh00gvn7t8p",
+      "id": "9b4tmeghhgrt8",
       "kind": {
         "radial": {
           "diameter": true,
@@ -2927,13 +2927,13 @@
           7.0
         ]
       },
-      "view": "3yxw0g31y5avb"
+      "view": "1j75sqk8d117n"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "\u230024",
     "value": 24.000000000000004,
-    "view": "3yxw0g31y5avb"
+    "view": "1j75sqk8d117n"
   },
   {
     "align": "left",
@@ -2960,11 +2960,11 @@
         ]
       ]
     },
-    "note": "fynwyfm6smbvr",
+    "note": "6243y0r2kr8jp",
     "record": {
       "align": "left",
       "anchor": {
-        "sheet": "0y9s2z4amgbc4"
+        "sheet": "a62r9dfnmbdp7"
       },
       "at": [
         156.0,
@@ -2976,7 +2976,7 @@
           "text": "NOTES\n1. ALL DIMENSIONS IN MM.\n2. BREAK SHARP EDGES."
         }
       ],
-      "id": "fynwyfm6smbvr"
+      "id": "6243y0r2kr8jp"
     },
     "status": "ok",
     "text": "NOTES\n1. ALL DIMENSIONS IN MM.\n2. BREAK SHARP EDGES."
@@ -3077,7 +3077,7 @@
     },
     "kind": "pictorial",
     "linked": "partly",
-    "parent": "b1ja1q6fga784",
+    "parent": "5ga08p6e5f8zg",
     "place": {
       "at": [
         220.0,
@@ -3168,16 +3168,16 @@
         "value": "shaded"
       }
     },
-    "sheet": "0y9s2z4amgbc4",
+    "sheet": "a62r9dfnmbdp7",
     "side": "above_right",
-    "source": "azjkvknm7t8fy",
-    "view": "dhmsxjyg4v1jb"
+    "source": "e1q6fj4btrdqd",
+    "view": "dtm4q88kpf5d2"
   },
   {
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "4we49f8c841eq",
+    "id": "bej7bwcmz0sfw",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
@@ -3225,7 +3225,7 @@
           "designer": "Forge",
           "hidden": false,
           "revision": "A",
-          "row": "dxqv2b26z9y0b"
+          "row": "4196avma4zse5"
         }
       ],
       "tags": []
@@ -3234,7 +3234,7 @@
       {
         "documents": {
           "component": 1,
-          "source": "azjkvknm7t8fy"
+          "source": "e1q6fj4btrdqd"
         },
         "dpi": 300.0,
         "excluded": {
@@ -3242,7 +3242,7 @@
           "print": false
         },
         "filing_margin": false,
-        "id": "0y9s2z4amgbc4",
+        "id": "a62r9dfnmbdp7",
         "images": [],
         "line_group": null,
         "margins": {
@@ -3253,7 +3253,7 @@
         },
         "name": "Sheet 1",
         "notes": [
-          "fynwyfm6smbvr"
+          "6243y0r2kr8jp"
         ],
         "orientation": "landscape",
         "revision_tags": [],
@@ -4011,10 +4011,10 @@
           {
             "balloons": [],
             "dimensions": [
-              "0c1jtsq6j158c",
-              "2sb2netjwznwy"
+              "aktm347w0ng9e",
+              "fgrygyk2nn0sq"
             ],
-            "id": "b1ja1q6fga784",
+            "id": "5ga08p6e5f8zg",
             "kind": "base",
             "label": "Front",
             "notes": []
@@ -4022,36 +4022,36 @@
           {
             "balloons": [],
             "dimensions": [
-              "00d14xra78j2j",
-              "2cxh00gvn7t8p",
-              "6vdx72xzt7aa6",
-              "brjeb6gr7mf4v"
+              "5vjh0c3vd01ty",
+              "67a6vjgtktpsj",
+              "8fqfaxvrcves5",
+              "9b4tmeghhgrt8"
             ],
-            "id": "3yxw0g31y5avb",
+            "id": "1j75sqk8d117n",
             "kind": "projected",
             "label": "Above Front",
             "notes": [],
-            "parent": "b1ja1q6fga784",
+            "parent": "5ga08p6e5f8zg",
             "side": "above"
           },
           {
             "balloons": [],
             "dimensions": [],
-            "id": "52ez5h4ska4fk",
+            "id": "4vapmj5h3ravh",
             "kind": "projected",
             "label": "Right of Front",
             "notes": [],
-            "parent": "b1ja1q6fga784",
+            "parent": "5ga08p6e5f8zg",
             "side": "right"
           },
           {
             "balloons": [],
             "dimensions": [],
-            "id": "dhmsxjyg4v1jb",
+            "id": "dtm4q88kpf5d2",
             "kind": "pictorial",
             "label": "Pictorial above right of Front",
             "notes": [],
-            "parent": "b1ja1q6fga784",
+            "parent": "5ga08p6e5f8zg",
             "side": "above_right"
           }
         ]
@@ -4059,7 +4059,7 @@
     ],
     "sources": [
       {
-        "id": "azjkvknm7t8fy"
+        "id": "e1q6fj4btrdqd"
       }
     ],
     "symbols": [],
@@ -4073,13 +4073,13 @@
     }
   },
   {
-    "closed": "4we49f8c841eq"
+    "closed": "bej7bwcmz0sfw"
   },
   {
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "dpejvkhqzpdfr",
+    "id": "7x99f8r7d11qe",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
@@ -4120,7 +4120,7 @@
       {
         "documents": {
           "component": 0,
-          "source": "4w7k1khrq4f4r"
+          "source": "d4s39nadzr86z"
         },
         "dpi": 300.0,
         "excluded": {
@@ -4128,7 +4128,7 @@
           "print": false
         },
         "filing_margin": false,
-        "id": "b02rhza6n0ea1",
+        "id": "bqpz5y243vgc3",
         "images": [],
         "line_group": null,
         "margins": {
@@ -4874,7 +4874,7 @@
     ],
     "sources": [
       {
-        "id": "4w7k1khrq4f4r"
+        "id": "d4s39nadzr86z"
       }
     ],
     "symbols": [],
@@ -4893,7 +4893,7 @@
     ],
     "sheets": [
       {
-        "id": "b02rhza6n0ea1",
+        "id": "bqpz5y243vgc3",
         "name": "Sheet 1"
       }
     ]
@@ -4902,7 +4902,7 @@
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "dpejvkhqzpdfr",
+    "id": "7x99f8r7d11qe",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
@@ -4943,7 +4943,7 @@
       {
         "documents": {
           "component": 1,
-          "source": "4w7k1khrq4f4r"
+          "source": "d4s39nadzr86z"
         },
         "dpi": 300.0,
         "excluded": {
@@ -4951,7 +4951,7 @@
           "print": false
         },
         "filing_margin": false,
-        "id": "b02rhza6n0ea1",
+        "id": "bqpz5y243vgc3",
         "images": [],
         "line_group": null,
         "margins": {
@@ -5452,7 +5452,7 @@
     ],
     "sources": [
       {
-        "id": "4w7k1khrq4f4r"
+        "id": "d4s39nadzr86z"
       }
     ],
     "symbols": [],
@@ -5476,41 +5476,41 @@
     }
   },
   {
-    "iso": "97p11a1vzv4w3",
-    "right": "2nbks57vmmkqn",
+    "iso": "41dtz20nr8jqs",
+    "right": "73aqjzsedby6p",
     "scale": {
       "factor": 1.0,
       "fitted": false,
       "text": "1:1"
     },
-    "sheet": "b02rhza6n0ea1",
-    "top": "9g3h4axw6x5c1",
-    "view": "a3jaatfhj9wzw"
+    "sheet": "bqpz5y243vgc3",
+    "top": "8qfpke1dsvgbs",
+    "view": "6b0c9kfv4dr1d"
   },
   {
     "changed": [
       "source"
     ],
     "followers": [
-      "2nbks57vmmkqn",
-      "97p11a1vzv4w3",
-      "9g3h4axw6x5c1"
+      "41dtz20nr8jqs",
+      "73aqjzsedby6p",
+      "8qfpke1dsvgbs"
     ],
-    "view": "a3jaatfhj9wzw"
+    "view": "6b0c9kfv4dr1d"
   },
   {
     "changed": [
       "source"
     ],
     "followers": [],
-    "view": "97p11a1vzv4w3"
+    "view": "41dtz20nr8jqs"
   },
   {
     "changed": [
       "place"
     ],
     "followers": [],
-    "view": "a3jaatfhj9wzw"
+    "view": "6b0c9kfv4dr1d"
   },
   {
     "changed": [
@@ -5518,7 +5518,7 @@
       "label"
     ],
     "followers": [],
-    "view": "9g3h4axw6x5c1"
+    "view": "8qfpke1dsvgbs"
   },
   {
     "changed": [
@@ -5526,7 +5526,7 @@
       "label"
     ],
     "followers": [],
-    "view": "2nbks57vmmkqn"
+    "view": "73aqjzsedby6p"
   },
   {
     "changed": [
@@ -5535,7 +5535,7 @@
       "place"
     ],
     "followers": [],
-    "view": "97p11a1vzv4w3"
+    "view": "41dtz20nr8jqs"
   },
   {
     "axonometry": "isometric",
@@ -5633,7 +5633,7 @@
     },
     "kind": "pictorial",
     "linked": "partly",
-    "parent": "a3jaatfhj9wzw",
+    "parent": "6b0c9kfv4dr1d",
     "place": {
       "at": [
         220.0,
@@ -5724,16 +5724,16 @@
         "value": "shaded"
       }
     },
-    "sheet": "b02rhza6n0ea1",
+    "sheet": "bqpz5y243vgc3",
     "side": "above_right",
-    "source": "4w7k1khrq4f4r",
-    "view": "97p11a1vzv4w3"
+    "source": "d4s39nadzr86z",
+    "view": "41dtz20nr8jqs"
   },
   {
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "dpejvkhqzpdfr",
+    "id": "7x99f8r7d11qe",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
@@ -5777,7 +5777,7 @@
       {
         "documents": {
           "component": 1,
-          "source": "4w7k1khrq4f4r"
+          "source": "d4s39nadzr86z"
         },
         "dpi": 300.0,
         "excluded": {
@@ -5785,7 +5785,7 @@
           "print": false
         },
         "filing_margin": false,
-        "id": "b02rhza6n0ea1",
+        "id": "bqpz5y243vgc3",
         "images": [],
         "line_group": null,
         "margins": {
@@ -6285,7 +6285,7 @@
           {
             "balloons": [],
             "dimensions": [],
-            "id": "a3jaatfhj9wzw",
+            "id": "6b0c9kfv4dr1d",
             "kind": "base",
             "label": "Front",
             "notes": []
@@ -6293,31 +6293,31 @@
           {
             "balloons": [],
             "dimensions": [],
-            "id": "2nbks57vmmkqn",
-            "kind": "projected",
-            "label": "Right of Front",
-            "notes": [],
-            "parent": "a3jaatfhj9wzw",
-            "side": "right"
-          },
-          {
-            "balloons": [],
-            "dimensions": [],
-            "id": "97p11a1vzv4w3",
+            "id": "41dtz20nr8jqs",
             "kind": "pictorial",
             "label": "Pictorial above right of Front",
             "notes": [],
-            "parent": "a3jaatfhj9wzw",
+            "parent": "6b0c9kfv4dr1d",
             "side": "above_right"
           },
           {
             "balloons": [],
             "dimensions": [],
-            "id": "9g3h4axw6x5c1",
+            "id": "73aqjzsedby6p",
+            "kind": "projected",
+            "label": "Right of Front",
+            "notes": [],
+            "parent": "6b0c9kfv4dr1d",
+            "side": "right"
+          },
+          {
+            "balloons": [],
+            "dimensions": [],
+            "id": "8qfpke1dsvgbs",
             "kind": "projected",
             "label": "Above Front",
             "notes": [],
-            "parent": "a3jaatfhj9wzw",
+            "parent": "6b0c9kfv4dr1d",
             "side": "above"
           }
         ]
@@ -6325,7 +6325,7 @@
     ],
     "sources": [
       {
-        "id": "4w7k1khrq4f4r"
+        "id": "d4s39nadzr86z"
       }
     ],
     "symbols": [],
@@ -6339,6 +6339,6 @@
     }
   },
   {
-    "closed": "dpejvkhqzpdfr"
+    "closed": "7x99f8r7d11qe"
   }
 ]
