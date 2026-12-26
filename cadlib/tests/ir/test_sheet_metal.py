@@ -1,9 +1,12 @@
 """OO sheet-metal authoring -> semantic IR contracts."""
 import unittest
 
-from scpf import Hole, Parameter, Rectangle2D, Sketch
+from scpf import Axis, Circle2D, Hole, Parameter, Rectangle2D, Sketch, compile_model
 from scpf.ir import (
     BoxIR,
+    ExtrudeIR,
+    RectangularPatternIR,
+    resolve_feature_ref,
     HoleIR,
     PlacementIR,
     PlaneIR,
@@ -235,6 +238,45 @@ class SheetMetalAuthoringIRTests(unittest.TestCase):
         self.assertIsInstance(root, SheetFoldIR)
         self.assertIsInstance(root.base, SheetFeatureIR)
         self.assertIsInstance(root.base.feature, HoleIR)
+
+    def test_sheet_cut_pattern_retains_material_and_exact_source_identity(self):
+        with Sketch(name="Blank", plane="XY", origin=(0, 0, 0)) as blank:
+            Rectangle2D(80, 100)
+        sheet = blank.sheet_metal(thickness=2, bend_radius=2)
+        cuts = []
+        for name, y in (("Cut A", -35), ("Cut B", -25)):
+            with Sketch(name=name, on=sheet, plane="XY", origin=(0, 0, 2)) as profile:
+                profile.add(Circle2D(d=4), offset=(0, y))
+            cut = profile.extrude(-4)
+            cuts.append(cut)
+            sheet = sheet - cut
+        patterned = sheet.rectangular_pattern(
+            tuple(cuts), count=3, spacing=20, direction=Axis.Y,
+        )
+        folded = patterned.fold(
+            line=((20, -50, 0), (20, 50, 0)),
+            angle=90,
+            fixed=(-30, 0, 0),
+        )
+        root = normalize_shape(folded).root
+        self.assertIsInstance(root, SheetFoldIR)
+        self.assertIsInstance(root.base, SheetFeatureIR)
+        pattern = root.base.feature
+        self.assertIsInstance(pattern, RectangularPatternIR)
+        resolved = tuple(resolve_feature_ref(pattern.base, ref) for ref in pattern.sources)
+        self.assertTrue(all(isinstance(node, ExtrudeIR) for node in resolved))
+        self.assertEqual([node.sketch.name for node in resolved], ["Cut A", "Cut B"])
+        commands = compile_model(folded, "Sheet")["commands"]
+        history = [row for row in commands if row["command"] in {
+            "sheet.flange", "solid.extrude", "solid.pattern.rectangular", "sheet.fold",
+        }]
+        self.assertEqual([row["command"] for row in history], [
+            "sheet.flange", "solid.extrude", "solid.extrude",
+            "solid.pattern.rectangular", "sheet.fold",
+        ])
+        self.assertEqual(history[-2]["params"]["features"], ["Cut A", "Cut B"])
+        self.assertEqual(history[-1]["params"]["body"], "Sheet")
+
 
 if __name__ == "__main__":
     unittest.main()
