@@ -30,6 +30,7 @@ from ..configuration import (
 from ..features import CircularPatternIR, HoleIR, PlasticFeatureIR, RectangularPatternIR
 from ..operations import ChamferIR, ExtrudeIR, FilletIR, RevolveIR
 from ..presentation import AppearanceAssignmentIR, MaterialAssignmentIR
+from ..sheet_metal import SheetFeatureIR
 from .body import _normalize_node
 from .values import _parameter_ir
 
@@ -42,6 +43,9 @@ def resolve_feature_ref(root: IRNode, reference: FeatureRefIR) -> IRNode:
 
     node = root
     for segment in reference.path[1:]:
+        if isinstance(node, SheetFeatureIR) and segment == "feature":
+            node = node.feature
+            continue
         if isinstance(node, TranslationIR) and segment == "body":
             node = node.body
             continue
@@ -150,6 +154,13 @@ def _pattern_authored_feature_ref(
             root,
             feature,
             path=path,
+        )
+    if isinstance(root, SheetFeatureIR):
+        return _pattern_authored_feature_ref(
+            design,
+            root.feature,
+            feature,
+            path=(*path, "feature"),
         )
     if isinstance(root, (AppearanceAssignmentIR, MaterialAssignmentIR)):
         if not isinstance(design, (AppearanceAssignmentShape, MaterialAssignmentShape)):
