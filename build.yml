@@ -1,6 +1,6 @@
 schema: 1
 branch: issue/1078-runtime-0315
-modules: []
+modules: [solidcraft-reference]
 library: true
 models: all
 api_probes: []
