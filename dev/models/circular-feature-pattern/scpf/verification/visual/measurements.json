@@ -68,7 +68,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.0987850000000003,
+      "ms": 3.705865,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -78,7 +78,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 15.39831,
+      "ms": 18.962681,
       "name": "Hole1",
       "rolled_back": false,
       "suppressed": false,
@@ -88,7 +88,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 48.426991,
+      "ms": 60.869661,
       "name": "CircularPattern1",
       "rolled_back": false,
       "suppressed": false,

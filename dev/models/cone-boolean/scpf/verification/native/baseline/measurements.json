@@ -50,7 +50,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.206714,
+      "ms": 3.734069,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -60,7 +60,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 13.226891,
+      "ms": 17.171572,
       "name": "Fillet1",
       "rolled_back": false,
       "suppressed": false,
@@ -70,7 +70,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 9.731808999999998,
+      "ms": 11.941978,
       "name": "Cone1",
       "rolled_back": false,
       "suppressed": false,

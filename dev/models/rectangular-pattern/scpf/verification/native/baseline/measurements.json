@@ -97,7 +97,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.212373,
+      "ms": 3.786841,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -107,7 +107,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 0.226727,
+      "ms": 0.285101,
       "name": "Slot",
       "rolled_back": false,
       "suppressed": false,
@@ -117,7 +117,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 29.505001999999998,
+      "ms": 36.622465,
       "name": "Slot",
       "rolled_back": false,
       "suppressed": false,
@@ -127,7 +127,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 50.23209,
+      "ms": 65.64642099999999,
       "name": "RectangularPattern1",
       "rolled_back": false,
       "suppressed": false,

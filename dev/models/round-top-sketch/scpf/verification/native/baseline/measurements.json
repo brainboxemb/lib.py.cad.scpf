@@ -70,7 +70,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.12301200000000001,
+      "ms": 0.142295,
       "name": "Disc",
       "rolled_back": false,
       "suppressed": false,
@@ -80,7 +80,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 4.339162,
+      "ms": 5.123048,
       "name": "Extrude1",
       "rolled_back": false,
       "suppressed": false,
@@ -90,7 +90,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 0.067249,
+      "ms": 0.08032,
       "name": "Hub",
       "rolled_back": false,
       "suppressed": false,
@@ -100,7 +100,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 8.701821,
+      "ms": 10.499288,
       "name": "Hub",
       "rolled_back": false,
       "suppressed": false,

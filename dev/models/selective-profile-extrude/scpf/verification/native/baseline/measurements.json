@@ -97,7 +97,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.184551,
+      "ms": 3.5746290000000003,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -107,7 +107,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 0.140839,
+      "ms": 0.148157,
       "name": "Selected holes",
       "rolled_back": false,
       "suppressed": false,
@@ -117,7 +117,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 26.082629,
+      "ms": 32.447692,
       "name": "Selected holes",
       "rolled_back": false,
       "suppressed": false,

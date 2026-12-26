@@ -100,7 +100,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 3.1750469999999997,
+      "ms": 3.670911,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -110,7 +110,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 16.412613,
+      "ms": 19.490418,
       "name": "Hole1",
       "rolled_back": false,
       "suppressed": false,

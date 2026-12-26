@@ -107,7 +107,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 3.221136,
+      "ms": 3.704577,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -117,7 +117,7 @@
     {
       "error": null,
       "id": 6,
-      "ms": 1.499172,
+      "ms": 1.936551,
       "name": "Box2",
       "rolled_back": false,
       "suppressed": false,

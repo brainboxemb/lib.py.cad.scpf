@@ -107,7 +107,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.37691899999999995,
+      "ms": 0.371353,
       "name": "Contour",
       "rolled_back": false,
       "suppressed": false,
@@ -117,7 +117,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 6.696988,
+      "ms": 7.858700999999999,
       "name": "ContourFlange1",
       "rolled_back": false,
       "suppressed": false,

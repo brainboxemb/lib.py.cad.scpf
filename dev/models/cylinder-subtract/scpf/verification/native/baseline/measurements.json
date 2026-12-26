@@ -104,7 +104,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.2230090000000002,
+      "ms": 3.714461,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -114,7 +114,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 10.688426,
+      "ms": 13.047776,
       "name": "Cylinder1",
       "rolled_back": false,
       "suppressed": false,

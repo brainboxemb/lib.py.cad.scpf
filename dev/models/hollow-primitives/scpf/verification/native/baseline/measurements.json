@@ -141,7 +141,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 4.616605,
+      "ms": 7.222187,
       "name": "Cylinder1",
       "rolled_back": false,
       "suppressed": false,
@@ -151,7 +151,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 142.12012399999998,
+      "ms": 214.30713300000002,
       "name": "Shell1",
       "rolled_back": false,
       "suppressed": false,
@@ -161,7 +161,7 @@
     {
       "error": null,
       "id": 7,
-      "ms": 1.930181,
+      "ms": 2.1436200000000003,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -171,7 +171,7 @@
     {
       "error": null,
       "id": 8,
-      "ms": 24.720953,
+      "ms": 34.774618,
       "name": "Shell2",
       "rolled_back": false,
       "suppressed": false,
@@ -181,7 +181,7 @@
     {
       "error": null,
       "id": 11,
-      "ms": 2.746277,
+      "ms": 3.4981169999999997,
       "name": "d3_OvalSection__Oval tube profile",
       "rolled_back": false,
       "suppressed": false,
@@ -191,7 +191,7 @@
     {
       "error": null,
       "id": 12,
-      "ms": 5.223687,
+      "ms": 6.221589,
       "name": "Extrude1",
       "rolled_back": false,
       "suppressed": false,
@@ -201,7 +201,7 @@
     {
       "error": null,
       "id": 13,
-      "ms": 830.014209,
+      "ms": 1068.3963860000001,
       "name": "Shell3",
       "rolled_back": false,
       "suppressed": false,

@@ -286,7 +286,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.280724,
+      "ms": 3.640321,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -296,7 +296,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 0.46560999999999997,
+      "ms": 0.60054,
       "name": "Slot family",
       "rolled_back": false,
       "suppressed": false,
@@ -306,7 +306,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 58.354613,
+      "ms": 72.80971699999999,
       "name": "Slot family",
       "rolled_back": false,
       "suppressed": false,

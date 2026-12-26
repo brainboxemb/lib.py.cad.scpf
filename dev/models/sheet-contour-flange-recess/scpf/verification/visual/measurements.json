@@ -81,7 +81,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.305013,
+      "ms": 0.313956,
       "name": "C profile",
       "rolled_back": false,
       "suppressed": false,
@@ -91,7 +91,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 28.522336,
+      "ms": 36.372744,
       "name": "ContourFlange1",
       "rolled_back": false,
       "suppressed": false,
@@ -101,7 +101,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 0.132426,
+      "ms": 0.125394,
       "name": "Broad face recess",
       "rolled_back": false,
       "suppressed": false,
@@ -111,7 +111,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 53.181104,
+      "ms": 66.82013400000001,
       "name": "Broad face recess",
       "rolled_back": false,
       "suppressed": false,

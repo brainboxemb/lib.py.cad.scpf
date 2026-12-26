@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "7b115042d5f98c15c5b9771a7f32ac1714d85a4a24a33018d05e8534a4b3ea20",
-          "size": 3181
+          "sha256": "601679c4047dfe2bf70914fbfb1083d68a75f941c2d7e78af92d38e6447feede",
+          "size": 3161
         }
       ],
       "error": null,
@@ -90,14 +90,14 @@
         {
           "kind": "file",
           "path": "saved_designs/resize_hem/model.sc",
-          "sha256": "64e932c557d2cd249e4c2bc74cf989267d95fd891fcff99907e8c73b4e96e069",
-          "size": 47761
+          "sha256": "72d612a438c005cedae32a9625116f2264a9ff98c12fd636540153532f8429f5",
+          "size": 47755
         },
         {
           "kind": "file",
           "path": "saved_designs/resize_hem/measurements.json",
-          "sha256": "383a7e5f8dd12ba4697d61175349cf9c85f680870694aa12f9c22b3679acf650",
-          "size": 3179
+          "sha256": "908f93ddf88643f7147ac0f36381eb23c5fe22b0078b698d036bf07de4ac672f",
+          "size": 3158
         }
       ],
       "error": null,

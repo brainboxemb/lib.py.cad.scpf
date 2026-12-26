@@ -87,7 +87,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.165544,
+      "ms": 3.62797,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -97,7 +97,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 0.154499,
+      "ms": 0.185105,
       "name": "Through cut",
       "rolled_back": false,
       "suppressed": false,
@@ -107,7 +107,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 7.461813,
+      "ms": 8.860863,
       "name": "Through cut",
       "rolled_back": false,
       "suppressed": false,

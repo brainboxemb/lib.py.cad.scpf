@@ -135,7 +135,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.211423,
+      "ms": 0.20441099999999998,
       "name": "Blank",
       "rolled_back": false,
       "suppressed": false,
@@ -145,7 +145,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 1.926827,
+      "ms": 2.075352,
       "name": "BaseFlange1",
       "rolled_back": false,
       "suppressed": false,
@@ -155,7 +155,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 13.76014,
+      "ms": 16.428808,
       "name": "Hole1",
       "rolled_back": false,
       "suppressed": false,
@@ -165,7 +165,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 0.056382999999999996,
+      "ms": 0.065762,
       "name": "Fold line",
       "rolled_back": false,
       "suppressed": false,
@@ -175,7 +175,7 @@
     {
       "error": null,
       "id": 5,
-      "ms": 15.027828999999999,
+      "ms": 18.441032,
       "name": "Fold1",
       "rolled_back": false,
       "suppressed": false,

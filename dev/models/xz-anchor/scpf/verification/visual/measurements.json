@@ -158,7 +158,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 0.174789,
+      "ms": 0.212406,
       "name": "d1_Board__Profile",
       "rolled_back": false,
       "suppressed": false,
@@ -168,7 +168,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 3.464606,
+      "ms": 3.9266860000000006,
       "name": "Extrude1",
       "rolled_back": false,
       "suppressed": false,
@@ -178,7 +178,7 @@
     {
       "error": null,
       "id": 7,
-      "ms": 1.630057,
+      "ms": 1.942895,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -188,7 +188,7 @@
     {
       "error": null,
       "id": 10,
-      "ms": 1.469619,
+      "ms": 1.764992,
       "name": "Box2",
       "rolled_back": false,
       "suppressed": false,
