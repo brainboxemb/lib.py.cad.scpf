@@ -25,13 +25,14 @@ qualification:
       branches:
         - exp
 runtimes:
+  # Qualification only: never merge candidate runtime pins.
   reference:
-    image: ghcr.io/brainboxemb/cad-reference:v0.3.14
+    image: ghcr.io/brainboxemb/cad-reference:sha-7a29e0d
   solidcraft:
-    image: ghcr.io/brainboxemb/cad-solidcraft:v0.3.14
-    version: 0.61.0
+    image: ghcr.io/brainboxemb/cad-solidcraft:sha-7a29e0d
+    version: 0.73.0
   mitcad:
-    image: ghcr.io/brainboxemb/cad-mitcad:v0.3.14
+    image: ghcr.io/brainboxemb/cad-mitcad:sha-7a29e0d
 roots:
   modules: modules
   models: models
