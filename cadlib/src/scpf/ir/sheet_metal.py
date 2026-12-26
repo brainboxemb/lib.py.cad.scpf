@@ -56,16 +56,30 @@ class SheetFeatureIR(SheetBodyIR):
     source_kind: str = "sheet_feature"
 
     def __post_init__(self):
-        from .features import HoleIR
+        from .features import HoleIR, RectangularPatternIR
+        from .operations import ExtrudeIR
+        from .normalizers.configuration import resolve_feature_ref
 
-        if not isinstance(self.feature, HoleIR):
-            raise ValueError(
-                "SheetFeatureIR currently supports qualified HoleIR history"
-            )
-        if not isinstance(self.feature.target, SheetBodyIR):
-            raise ValueError(
-                "SheetFeatureIR feature target must be SheetBodyIR"
-            )
+        def is_sheet_cut(node):
+            if isinstance(node, SheetFeatureIR):
+                node = node.feature
+            return (
+                isinstance(node, HoleIR)
+                or isinstance(node, ExtrudeIR) and node.operation == "cut"
+            ) and isinstance(node.target, SheetBodyIR)
+
+        if is_sheet_cut(self.feature):
+            return
+        if isinstance(self.feature, RectangularPatternIR):
+            if isinstance(self.feature.base, SheetBodyIR) and all(
+                is_sheet_cut(resolve_feature_ref(self.feature.base, ref))
+                for ref in self.feature.sources
+            ):
+                return
+        raise ValueError(
+            "SheetFeatureIR requires a sheet cut or rectangular pattern "
+            "of sheet cuts over SheetBodyIR"
+        )
 
 
 @dataclass(frozen=True)
