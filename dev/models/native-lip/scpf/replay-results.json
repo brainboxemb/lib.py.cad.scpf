@@ -20,7 +20,7 @@
       "NativeLip"
     ],
     "feature": 1,
-    "ms": 3.479387,
+    "ms": 3.094173,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -171,7 +171,7 @@
     ],
     "created_bodies": [],
     "feature": 2,
-    "ms": 13.747811,
+    "ms": 11.500939,
     "name": "Shell1",
     "removed_bodies": [],
     "warning": null
@@ -185,7 +185,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 2.648821,
+    "ms": 2.346259,
     "name": "Lip1",
     "removed_bodies": [],
     "warning": null
