@@ -15,9 +15,9 @@
         ]
       },
       "center_of_mass": [
-        6.027722495691742,
-        3.1423542166985823e-15,
-        3.1126129358361063
+        6.027722495691743,
+        2.9770671899505568e-15,
+        3.1126129358361054
       ],
       "closed": true,
       "density_g_cm3": 1.29,
@@ -34,13 +34,13 @@
         "shells": 1,
         "vertices": 20
       },
-      "mass_g": 55.742481134975264,
+      "mass_g": 55.74248113497527,
       "material": "Default",
       "measured_by": "smlib",
       "name": "PrimitiveCsg",
       "notes": [],
       "vertices": 20,
-      "volume_mm3": 43211.225686027334
+      "volume_mm3": 43211.22568602734
     }
   ],
   "body_count": 1,
@@ -50,7 +50,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 5.774592,
+      "ms": null,
       "name": "Sphere1",
       "rolled_back": false,
       "suppressed": false,
@@ -60,7 +60,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 43.436853,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -70,7 +70,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 50.241586,
+      "ms": null,
       "name": "Cylinder1",
       "rolled_back": false,
       "suppressed": false,
@@ -92,9 +92,9 @@
     "area_mm2": 8196.163428094522,
     "edges": 28,
     "faces": 9,
-    "mass_g": 55.742481134975264,
+    "mass_g": 55.74248113497527,
     "open_bodies_skipped": 0,
     "vertices": 20,
-    "volume_mm3": 43211.225686027334
+    "volume_mm3": 43211.22568602734
   }
 }

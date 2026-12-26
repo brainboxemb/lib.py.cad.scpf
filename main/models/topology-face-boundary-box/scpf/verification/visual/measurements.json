@@ -15,8 +15,8 @@
         ]
       },
       "center_of_mass": [
-        -5.49405366209859e-16,
-        -1.8480390928906233e-16,
+        -5.515926055547235e-16,
+        -1.2259301107835933e-16,
         5.926975783743195
       ],
       "closed": true,
@@ -48,7 +48,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.779071,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -58,7 +58,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 22.831377,
+      "ms": null,
       "name": "Chamfer1",
       "rolled_back": false,
       "suppressed": false,

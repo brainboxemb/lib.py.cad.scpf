@@ -15,7 +15,7 @@
         ]
       },
       "center_of_mass": [
-        -1.4014341759614337,
+        -1.4014341759614342,
         -0.8175032693108375,
         2.0
       ],
@@ -46,6 +46,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 3.0,
       "error": null,
       "expression": "3",
       "model": false,
@@ -55,6 +56,7 @@
     },
     {
       "comment": "",
+      "display_value": 24.0,
       "error": null,
       "expression": "24",
       "model": false,
@@ -64,6 +66,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -73,6 +76,7 @@
     },
     {
       "comment": "",
+      "display_value": 28.0,
       "error": null,
       "expression": "28",
       "model": false,
@@ -97,7 +101,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.666371,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -107,7 +111,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 0.28546499999999997,
+      "ms": null,
       "name": "Slot",
       "rolled_back": false,
       "suppressed": false,
@@ -117,7 +121,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 36.105844,
+      "ms": null,
       "name": "Slot",
       "rolled_back": false,
       "suppressed": false,
@@ -127,7 +131,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 63.386571,
+      "ms": null,
       "name": "RectangularPattern1",
       "rolled_back": false,
       "suppressed": false,

@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "9f25867a33c4641afac338525f5301117205efddfb89f5524c44f034535f3e55",
-          "size": 6481
+          "sha256": "615d88140786e98f91ac6d315778f78d10c8c60447a460df9f961f93326a5104",
+          "size": 7189
         }
       ],
       "error": null,
@@ -179,14 +179,14 @@
         {
           "kind": "file",
           "path": "saved_designs/parametric_slots/model.sc",
-          "sha256": "5c7a1e3a5e7d2549db3895d6037b7837e7a76e6bff52fa5dbdf2861a1a57503e",
-          "size": 64079
+          "sha256": "b0320dcd93b9f45409c998e2f4ac3e161f3c484522a47f70aeb3da599f9df827",
+          "size": 63649
         },
         {
           "kind": "file",
           "path": "saved_designs/parametric_slots/measurements.json",
-          "sha256": "da56ed1fa8068cad958a07eacc5f15feb3fa80bb3bced7c21b7d2d0d5de5a082",
-          "size": 6487
+          "sha256": "8a94faeed3ba9d9e45c940b7d915a0864a7223fff702cd344e0a0bc9ec0008c1",
+          "size": 7221
         }
       ],
       "error": null,
@@ -208,12 +208,12 @@
                 "max": [
                   80.0,
                   60.0,
-                  5.0
+                  5.000000000000004
                 ],
                 "min": [
                   -80.0,
                   -60.0,
-                  -8.881784197001252e-16
+                  -2.6647634885122147e-15
                 ]
               },
               "expected": {
@@ -229,7 +229,7 @@
                   0.0
                 ]
               },
-              "max_delta": 8.881784197001252e-16
+              "max_delta": 4.440892098500626e-15
             }
           ],
           "pass": true,
@@ -259,8 +259,8 @@
             },
             "selector": "sole",
             "volume": {
-              "actual": 86615.73008985967,
-              "delta": 0.10667712143913377,
+              "actual": 86615.73008920059,
+              "delta": 0.10667646235378925,
               "expected": 86615.62341273823,
               "kind": "scalar",
               "label": "sole body volume",

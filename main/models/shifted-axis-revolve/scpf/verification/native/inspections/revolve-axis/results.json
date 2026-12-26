@@ -18,6 +18,7 @@
       "convention": "sketch_normal",
       "join_profile_arcs": true,
       "join_profile_curves": true,
+      "name_kept_by": [],
       "operation": "cut",
       "profiles": {
         "type": "all"

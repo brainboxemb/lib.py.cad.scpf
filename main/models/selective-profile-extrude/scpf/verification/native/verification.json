@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "e66636c784adb89539e281694647239c2fe5b13edf02b86537fad91fa63c8202",
-          "size": 2644
+          "sha256": "10ba754c5f1d3f55defb7126bb52eea2a68b26b42cb48aebb629b6ed1412a6bb",
+          "size": 2736
         }
       ],
       "error": null,
@@ -168,14 +168,14 @@
         {
           "kind": "file",
           "path": "saved_designs/pattern_mutated/model.sc",
-          "sha256": "9d4ea7ad6870ee02dc582fb884062eb104014f20586948a8fa98e978b4c727a3",
-          "size": 41489
+          "sha256": "dc7a4300cffb5f0916f7c6782d0d34d93e1754afb4d561d9e6490c9b35490e5d",
+          "size": 41503
         },
         {
           "kind": "file",
           "path": "saved_designs/pattern_mutated/measurements.json",
-          "sha256": "58722f8938f7c196fe5b130b4bbce2ca3157c1209df88201c09bdf8026f459ed",
-          "size": 2649
+          "sha256": "fd5cecb3ee257b0aee99ca9241f89484eeaed314a177d8883e4d001336bf7426",
+          "size": 2744
         }
       ],
       "error": null,
@@ -202,7 +202,7 @@
                 "min": [
                   -60.0,
                   -30.0,
-                  -7.27433211781671e-32
+                  -7.274332117816709e-32
                 ]
               },
               "expected": {
@@ -218,7 +218,7 @@
                   0.0
                 ]
               },
-              "max_delta": 7.27433211781671e-32
+              "max_delta": 7.274332117816709e-32
             }
           ],
           "pass": true,
@@ -231,8 +231,8 @@
             "center_of_mass": {
               "components": {
                 "x": {
-                  "actual": -0.06766415110014612,
-                  "delta": 1.6941587022145654e-11,
+                  "actual": -0.06766415111704996,
+                  "delta": 3.774758283725532e-14,
                   "expected": -0.0676641511170877,
                   "kind": "scalar",
                   "label": "sole body center of mass x",
@@ -253,8 +253,8 @@
             },
             "selector": "sole",
             "volume": {
-              "actual": 34821.90275493647,
-              "delta": 3.263994585722685e-08,
+              "actual": 34821.90275490388,
+              "delta": 5.093170329928398e-11,
               "expected": 34821.90275490383,
               "kind": "scalar",
               "label": "sole body volume",

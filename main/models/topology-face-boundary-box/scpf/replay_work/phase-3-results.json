@@ -8,8 +8,54 @@
     ],
     "created_bodies": [],
     "feature": 2,
-    "ms": 22.831377,
+    "ms": 13.682334,
     "name": "Chamfer1",
+    "picks": [
+      {
+        "body": "TopologyFaceBoundaryBox",
+        "distance": 0.0,
+        "edge": "F1:+z|F1:-x",
+        "index": 0,
+        "pick": [
+          -30.0,
+          0.0,
+          12.0
+        ]
+      },
+      {
+        "body": "TopologyFaceBoundaryBox",
+        "distance": 0.0,
+        "edge": "F1:+z|F1:-y",
+        "index": 1,
+        "pick": [
+          0.0,
+          -20.0,
+          12.0
+        ]
+      },
+      {
+        "body": "TopologyFaceBoundaryBox",
+        "distance": 0.0,
+        "edge": "F1:+x|F1:+z",
+        "index": 2,
+        "pick": [
+          30.0,
+          0.0,
+          12.0
+        ]
+      },
+      {
+        "body": "TopologyFaceBoundaryBox",
+        "distance": 0.0,
+        "edge": "F1:+y|F1:+z",
+        "index": 3,
+        "pick": [
+          0.0,
+          20.0,
+          12.0
+        ]
+      }
+    ],
     "removed_bodies": [],
     "warning": null
   }

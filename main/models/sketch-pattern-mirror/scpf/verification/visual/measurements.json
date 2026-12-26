@@ -15,8 +15,8 @@
         ]
       },
       "center_of_mass": [
-        0.24914221168844877,
-        -4.158397446556982e-15,
+        0.24914221168844822,
+        -4.622959994192592e-15,
         2.5
       ],
       "closed": true,
@@ -46,6 +46,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 8.0,
       "error": null,
       "expression": "8",
       "model": false,
@@ -55,6 +56,7 @@
     },
     {
       "comment": "",
+      "display_value": 4.0,
       "error": null,
       "expression": "4",
       "model": false,
@@ -64,6 +66,7 @@
     },
     {
       "comment": "",
+      "display_value": 25.0,
       "error": null,
       "expression": "25",
       "model": false,
@@ -73,6 +76,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -82,6 +86,7 @@
     },
     {
       "comment": "",
+      "display_value": 50.0,
       "error": null,
       "expression": "50",
       "model": false,
@@ -91,6 +96,7 @@
     },
     {
       "comment": "",
+      "display_value": 8.0,
       "error": null,
       "expression": "hole_diameter",
       "model": true,
@@ -100,6 +106,7 @@
     },
     {
       "comment": "",
+      "display_value": 25.0,
       "error": null,
       "expression": "hole_pitch",
       "model": true,
@@ -109,6 +116,7 @@
     },
     {
       "comment": "",
+      "display_value": 50.0,
       "error": null,
       "expression": "slot_pitch",
       "model": true,
@@ -143,7 +151,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.596829,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -153,7 +161,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 0.506018,
+      "ms": null,
       "name": "Dog holes",
       "rolled_back": false,
       "suppressed": false,
@@ -163,7 +171,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 74.705799,
+      "ms": null,
       "name": "Dog holes",
       "rolled_back": false,
       "suppressed": false,
@@ -173,7 +181,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 1.166265,
+      "ms": null,
       "name": "Clamp slots",
       "rolled_back": false,
       "suppressed": false,
@@ -183,7 +191,7 @@
     {
       "error": null,
       "id": 5,
-      "ms": 101.09367900000001,
+      "ms": null,
       "name": "Clamp slots",
       "rolled_back": false,
       "suppressed": false,

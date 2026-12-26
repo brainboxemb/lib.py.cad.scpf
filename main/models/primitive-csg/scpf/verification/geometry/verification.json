@@ -13,7 +13,7 @@
           "actual_min": [
             -19.595918655395508,
             -19.999103546142578,
-            -2.582155322809705e-16
+            -7.746465703731319e-16
           ],
           "expected_max": [
             25.0,
@@ -31,8 +31,8 @@
         },
         "surface_distance_probes": [
           {
-            "actual_mm": 5.8549706445498675,
-            "delta_mm": 0.0028937317191815026,
+            "actual_mm": 5.849322706816437,
+            "delta_mm": 0.0085416694526117,
             "expected_mm": 5.857864376269049,
             "label": "surviving sphere interior",
             "pass": true,

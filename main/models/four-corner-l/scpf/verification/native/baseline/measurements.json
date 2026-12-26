@@ -206,6 +206,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 120.0,
       "error": null,
       "expression": "120",
       "model": false,
@@ -215,6 +216,7 @@
     },
     {
       "comment": "",
+      "display_value": 80.0,
       "error": null,
       "expression": "80",
       "model": false,
@@ -224,6 +226,7 @@
     },
     {
       "comment": "",
+      "display_value": 60.0,
       "error": null,
       "expression": "60",
       "model": false,
@@ -248,7 +251,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 3.728323,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -258,7 +261,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 16.527694999999998,
+      "ms": null,
       "name": "Fillet1",
       "rolled_back": false,
       "suppressed": false,
@@ -268,7 +271,7 @@
     {
       "error": null,
       "id": 7,
-      "ms": 0.15417799999999998,
+      "ms": null,
       "name": "d2_LProfile__Profile",
       "rolled_back": false,
       "suppressed": false,
@@ -278,7 +281,7 @@
     {
       "error": null,
       "id": 8,
-      "ms": 2.755982,
+      "ms": null,
       "name": "Extrude1",
       "rolled_back": false,
       "suppressed": false,

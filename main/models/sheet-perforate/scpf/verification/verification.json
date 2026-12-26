@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "adad5eaa4bb9c709f9936c06a0d8e5f47edcc4ead396123653547a97f029bcbf",
-          "size": 3277
+          "sha256": "940f1b1900e969dc237077df27687c4e04997897fa7b89933e9ba664439057d4",
+          "size": 3493
         }
       ],
       "error": null,
@@ -92,14 +92,14 @@
         {
           "kind": "file",
           "path": "saved_designs/resize_perforation/model.sc",
-          "sha256": "bd818e7940670e3a31ecfc924d22393dbd4e49cbd796ae23ce45fa93b0a8c516",
-          "size": 32761
+          "sha256": "b89a268bc23d30827c1d26c5eb804e90e925f9f997e4592dd0f033cb76f83092",
+          "size": 32772
         },
         {
           "kind": "file",
           "path": "saved_designs/resize_perforation/measurements.json",
-          "sha256": "6033183898fc9f30c2690b08f4234508110880f527b90271a661b28c71737a73",
-          "size": 3288
+          "sha256": "7d2a0b41547bb2ec07eb7bae4c0b44cb25f0d51b1000a973813461560b0cf61f",
+          "size": 3504
         }
       ],
       "error": null,

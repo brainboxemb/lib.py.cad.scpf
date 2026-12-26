@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "155c300a1307cc1796871517f5535821467a1f2b1cbd31bfce19d0df013fe957",
-          "size": 1286
+          "sha256": "e196c782e20fb8142e19a04b484f758155a64072047cfbb555f19c5375412163",
+          "size": 1282
         }
       ],
       "error": null,

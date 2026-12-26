@@ -100,7 +100,7 @@
       "AnchoredHoles"
     ],
     "feature": 2,
-    "ms": 3.538556,
+    "ms": 3.0687930000000003,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null
@@ -133,7 +133,7 @@
       {
         "area": 1000.0,
         "centroid": [
-          49.99999999999999,
+          50.0,
           60.0,
           5.0
         ],
@@ -177,7 +177,7 @@
       {
         "area": 1000.0,
         "centroid": [
-          49.99999999999999,
+          50.0,
           0.0,
           5.0
         ],
@@ -288,7 +288,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 13.455477,
+    "ms": 7.754391,
     "name": "Hole",
     "removed_bodies": [],
     "warning": null
@@ -302,7 +302,7 @@
     ],
     "created_bodies": [],
     "feature": 5,
-    "ms": 10.65869,
+    "ms": 5.19149,
     "name": "RectangularPattern1",
     "removed_bodies": [],
     "warning": null

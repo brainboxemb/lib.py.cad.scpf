@@ -15,7 +15,7 @@
       "Screen"
     ],
     "feature": 3,
-    "ms": 3.662806,
+    "ms": 3.129005,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -40,7 +40,7 @@
       "FrontPlate"
     ],
     "feature": 6,
-    "ms": 1.848365,
+    "ms": 1.261266,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null

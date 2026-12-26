@@ -46,6 +46,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 60.0,
       "error": null,
       "expression": "60",
       "model": false,
@@ -55,6 +56,7 @@
     },
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40",
       "model": false,
@@ -64,6 +66,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -73,6 +76,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -82,6 +86,7 @@
     },
     {
       "comment": "",
+      "display_value": 0.5,
       "error": null,
       "expression": "0.5",
       "model": false,
@@ -91,6 +96,7 @@
     },
     {
       "comment": "",
+      "display_value": 5.0,
       "error": null,
       "expression": "5",
       "model": false,
@@ -100,6 +106,7 @@
     },
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "10",
       "model": false,
@@ -109,6 +116,7 @@
     },
     {
       "comment": "",
+      "display_value": 5.0,
       "error": null,
       "expression": "5",
       "model": false,
@@ -133,7 +141,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.20338,
+      "ms": null,
       "name": "Blank",
       "rolled_back": false,
       "suppressed": false,
@@ -143,7 +151,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 2.037214,
+      "ms": null,
       "name": "BaseFlange1",
       "rolled_back": false,
       "suppressed": false,
@@ -153,7 +161,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 0.011672,
+      "ms": null,
       "name": "Perforate1",
       "rolled_back": false,
       "suppressed": false,

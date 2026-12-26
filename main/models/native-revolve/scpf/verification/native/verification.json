@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "4ede68902043a2806e53a07eabeab53dda4d1bcf06eb8d7160007315f7b6da45",
-          "size": 2234
+          "sha256": "bdcefcd8eececd23c95f158fdc3aeaf72309b741803b74372ff88797c72a095d",
+          "size": 2300
         }
       ],
       "error": null,
@@ -67,8 +67,8 @@
             },
             "selector": "sole",
             "volume": {
-              "actual": 502.654824574367,
-              "delta": 1.1368683772161603e-13,
+              "actual": 502.6548245743669,
+              "delta": 0.0,
               "expected": 502.6548245743669,
               "kind": "scalar",
               "label": "sole body volume",
@@ -81,12 +81,12 @@
           "actual": {
             "length": 10.0,
             "radius": 4.0,
-            "sweep": 6.283185307179586
+            "sweep": 360.0
           },
           "expected": {
             "length": 10.0,
             "radius": 4.0,
-            "sweep": 6.283185307179586
+            "sweep": 360.0
           },
           "label": "SolidCraft parameters",
           "pass": true
@@ -129,14 +129,14 @@
         {
           "kind": "file",
           "path": "saved_designs/resize_revolved_solid/model.sc",
-          "sha256": "3686678f9c6ab24136091c77de072f34cfcea6d734d92b5de9975994f5c5e8e5",
-          "size": 34790
+          "sha256": "7260e813b877d041098b382e2e0b16833499712c10f6aa1423d742b090d0fa80",
+          "size": 34781
         },
         {
           "kind": "file",
           "path": "saved_designs/resize_revolved_solid/measurements.json",
-          "sha256": "55115cdad25af37765161c7f8b56841f23d7376e6aa5fce35389499a23fb37fa",
-          "size": 2235
+          "sha256": "b6808fbb1a62af4e7794d6a5e0d5508f798c00602b5b49ecf2f650dc3cf0666b",
+          "size": 2291
         }
       ],
       "error": null,
@@ -171,12 +171,12 @@
           "actual": {
             "length": 10.0,
             "radius": 5.0,
-            "sweep": 3.141592653589793
+            "sweep": 180.0
           },
           "expected": {
             "length": 10.0,
             "radius": 5.0,
-            "sweep": 3.141592653589793
+            "sweep": 180.0
           },
           "label": "SolidCraft parameters",
           "pass": true

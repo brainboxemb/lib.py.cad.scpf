@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "a675eafdbe5796b5f0746376db6f46dc7e6e326d0e268f08cef897c52481bac9",
-          "size": 2033
+          "sha256": "1599cfd31f9f20ef0ba3061e2249c9e1a1edc0e62d6ff2d6e22a18c1381483bc",
+          "size": 2024
         }
       ],
       "error": null,
@@ -67,8 +67,8 @@
             },
             "selector": "sole",
             "volume": {
-              "actual": 15551.999999999996,
-              "delta": 3.637978807091713e-12,
+              "actual": 15552.0,
+              "delta": 0.0,
               "expected": 15552.0,
               "kind": "scalar",
               "label": "sole body volume",

@@ -1,7 +1,7 @@
 {
   "bodies": [
     {
-      "area_mm2": 3605.2256510455145,
+      "area_mm2": 3605.225651045515,
       "bbox": {
         "max": [
           -30.0,
@@ -16,7 +16,7 @@
       },
       "center_of_mass": [
         -50.0,
-        -6.760269622080522e-16,
+        -6.783471179238981e-16,
         6.0
       ],
       "closed": true,
@@ -42,7 +42,7 @@
       "volume_mm3": 11284.380550980766
     },
     {
-      "area_mm2": 3605.2256510455145,
+      "area_mm2": 3605.225651045515,
       "bbox": {
         "max": [
           70.0,
@@ -57,7 +57,7 @@
       },
       "center_of_mass": [
         50.0,
-        -6.760269622080522e-16,
+        -6.783471179238981e-16,
         6.0
       ],
       "closed": true,
@@ -87,6 +87,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40 mm",
       "model": false,
@@ -100,7 +101,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 3.7085619999999997,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -110,7 +111,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 19.294282,
+      "ms": null,
       "name": "Hole1",
       "rolled_back": false,
       "suppressed": false,
@@ -119,7 +120,7 @@
     }
   ],
   "total": {
-    "area_mm2": 7210.451302091029,
+    "area_mm2": 7210.45130209103,
     "edges": 30,
     "faces": 14,
     "mass_g": 29.113701821530377,

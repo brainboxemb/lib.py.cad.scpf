@@ -45,6 +45,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40",
       "model": false,
@@ -54,6 +55,7 @@
     },
     {
       "comment": "",
+      "display_value": 30.0,
       "error": null,
       "expression": "30",
       "model": false,
@@ -63,6 +65,7 @@
     },
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "10",
       "model": false,
@@ -76,7 +79,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.647782,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,

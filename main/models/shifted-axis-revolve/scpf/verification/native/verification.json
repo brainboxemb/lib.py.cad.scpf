@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "a526a31411f0deeb67c0f7b6ec7e5df33ad9829fe012543b9ce4a6f0dfd3273f",
-          "size": 2644
+          "sha256": "5b08a603d3d34beee73dc922bbab26e8eca8245012302f8e03488f11634102da",
+          "size": 2722
         }
       ],
       "error": null,
@@ -39,14 +39,14 @@
         {
           "kind": "file",
           "path": "saved_designs/suppressed/model.sc",
-          "sha256": "3dd4e5e6684eed86cd42788ed438143a3fdee6c8d1e12460dbc4f9e564591f11",
-          "size": 30928
+          "sha256": "c27a6ce799e07130a95decfed44c96e6477b882d46e40323353c2d3c54c4fff2",
+          "size": 30940
         },
         {
           "kind": "file",
           "path": "saved_designs/suppressed/measurements.json",
-          "sha256": "1483fa4c3180d66ddf6c2c7578b747ecbc844b754276ab1ceb0a1728556dffc7",
-          "size": 2584
+          "sha256": "5422a9388cc0bb77d0db949f89b850ebf654ac40b2bfc8d2364a9be4709b406d",
+          "size": 2667
         }
       ],
       "error": null,
@@ -171,8 +171,8 @@
         {
           "kind": "file",
           "path": "inspections/revolve-axis/results.json",
-          "sha256": "38585643807f26c4238a863d01395cc920756004316f269657bf6e1cb168ca78",
-          "size": 866
+          "sha256": "646cd96266bd88f1540c23fd9d4884f7fc6e50ed31c423d76094c6c0b1523fcb",
+          "size": 892
         }
       ],
       "error": null,

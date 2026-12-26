@@ -16,7 +16,7 @@
       },
       "center_of_mass": [
         6.314581271812104e-33,
-        -1.7063007517640225e-16,
+        -2.2750676690186965e-16,
         4.997108408418925
       ],
       "closed": true,
@@ -45,6 +45,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40",
       "model": false,
@@ -54,6 +55,7 @@
     },
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "10",
       "model": false,
@@ -63,6 +65,7 @@
     },
     {
       "comment": "",
+      "display_value": 20.0,
       "error": null,
       "expression": "20",
       "model": false,
@@ -72,6 +75,7 @@
     },
     {
       "comment": "",
+      "display_value": 0.18,
       "error": null,
       "expression": "0.18",
       "model": false,
@@ -81,6 +85,7 @@
     },
     {
       "comment": "",
+      "display_value": 0.65,
       "error": null,
       "expression": "0.65",
       "model": false,
@@ -105,7 +110,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.19773100000000002,
+      "ms": null,
       "name": "Chamfer profile",
       "rolled_back": false,
       "suppressed": false,
@@ -115,7 +120,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 5.097766999999999,
+      "ms": null,
       "name": "Extrude1",
       "rolled_back": false,
       "suppressed": false,
@@ -125,7 +130,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 15.405749,
+      "ms": null,
       "name": "Chamfer1",
       "rolled_back": false,
       "suppressed": false,

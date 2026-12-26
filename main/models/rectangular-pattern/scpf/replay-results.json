@@ -32,7 +32,7 @@
       "RectangularPattern"
     ],
     "feature": 1,
-    "ms": 3.666371,
+    "ms": 3.200301,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -44,7 +44,7 @@
         "area": 9600.0,
         "centroid": [
           0.0,
-          0.0,
+          3.031649005909761e-15,
           4.0
         ],
         "exact": true,
@@ -65,7 +65,7 @@
       {
         "area": 480.0,
         "centroid": [
-          0.0,
+          -4.736951571734001e-16,
           40.0,
           2.0
         ],
@@ -88,7 +88,7 @@
         "area": 320.0,
         "centroid": [
           -60.0,
-          0.0,
+          1.0658141036401502e-15,
           2.0
         ],
         "exact": true,
@@ -109,7 +109,7 @@
       {
         "area": 480.0,
         "centroid": [
-          0.0,
+          4.736951571734001e-16,
           -40.0,
           2.0
         ],
@@ -132,7 +132,7 @@
         "area": 320.0,
         "centroid": [
           60.0,
-          0.0,
+          -1.0658141036401502e-15,
           2.0
         ],
         "exact": true,
@@ -153,8 +153,8 @@
       {
         "area": 9600.0,
         "centroid": [
-          0.0,
-          0.0,
+          -1.5158245029548805e-15,
+          -1.7763568394002505e-15,
           0.0
         ],
         "exact": true,
@@ -251,7 +251,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 36.105844,
+    "ms": 12.542457,
     "name": "Slot",
     "removed_bodies": [],
     "warning": null
@@ -265,7 +265,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 63.386571,
+    "ms": 31.594367,
     "name": "RectangularPattern1",
     "removed_bodies": [],
     "warning": null

@@ -45,6 +45,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40",
       "model": false,
@@ -54,6 +55,7 @@
     },
     {
       "comment": "",
+      "display_value": 12.0,
       "error": null,
       "expression": "12",
       "model": false,
@@ -63,6 +65,7 @@
     },
     {
       "comment": "",
+      "display_value": 24.0,
       "error": null,
       "expression": "24",
       "model": false,
@@ -87,7 +90,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.247383,
+      "ms": null,
       "name": "Profile",
       "rolled_back": false,
       "suppressed": false,
@@ -97,7 +100,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 4.843179,
+      "ms": null,
       "name": "Extrude1",
       "rolled_back": false,
       "suppressed": false,

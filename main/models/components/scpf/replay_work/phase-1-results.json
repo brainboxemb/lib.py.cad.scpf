@@ -15,7 +15,7 @@
       "Block"
     ],
     "feature": 3,
-    "ms": 3.7123389999999996,
+    "ms": 3.168193,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -31,13 +31,32 @@
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "3eks6vqgds1be",
+    "id": "cfw8b00ek9gq6",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
     "name": "Block drawing",
     "parts_lists": [],
     "placed_symbols": [],
+    "profile": {
+      "angle_decimals": 2,
+      "edition": "ISO 129-1:2018",
+      "id": "iso_decimal_point",
+      "length_decimals": 2,
+      "name": "ISO, decimal point",
+      "number": {
+        "groups": false,
+        "leading_zero": true,
+        "marker": "point",
+        "ties": "half_even",
+        "trailing_zeros": true
+      },
+      "repeat": "times",
+      "tolerance_decimals": 2,
+      "version": 1
+    },
+    "profile_differs_from_library": null,
+    "profile_note": null,
     "projection": "third",
     "properties": {},
     "revisions": {
@@ -53,25 +72,34 @@
       {
         "documents": {
           "component": 0,
-          "source": "eqr82pvj7e0ah"
+          "source": "b9eq81y9wd5bp"
         },
         "dpi": 300.0,
         "excluded": {
           "count": false,
           "print": false
         },
-        "id": "0mzts784egmsv",
+        "filing_margin": false,
+        "id": "3xv9ypabwzhab",
         "images": [],
         "line_group": null,
+        "margins": {
+          "bottom_mm": 10.0,
+          "left_mm": 10.0,
+          "right_mm": 10.0,
+          "top_mm": 10.0
+        },
         "name": "Sheet 1",
         "notes": [],
         "orientation": "landscape",
         "revision_tags": [],
+        "scale": null,
         "size_mm": [
           297.0,
           210.0
         ],
         "tables": [],
+        "terminator": null,
         "title_block": {
           "cell_line_mm": 0.35,
           "cells": [
@@ -798,11 +826,12 @@
     ],
     "sources": [
       {
-        "id": "eqr82pvj7e0ah"
+        "id": "b9eq81y9wd5bp"
       }
     ],
     "symbols": [],
     "tangent_edges": "hide",
+    "text_height": 3.5,
     "units": "follow_model",
     "updates": "automatic",
     "view_letters": {

@@ -45,6 +45,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 20.0,
       "error": null,
       "expression": "20",
       "model": false,
@@ -54,6 +55,7 @@
     },
     {
       "comment": "",
+      "display_value": 5.0,
       "error": null,
       "expression": "5",
       "model": false,
@@ -67,7 +69,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 7.619001,
+      "ms": null,
       "name": "Torus1",
       "rolled_back": false,
       "suppressed": false,

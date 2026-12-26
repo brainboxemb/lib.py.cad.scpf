@@ -16,8 +16,8 @@
       },
       "center_of_mass": [
         5.0,
-        -1.1220116733966658e-16,
-        -1.4909987828857038e-16
+        8.852213345917746e-19,
+        -2.056430726256996e-16
       ],
       "closed": true,
       "density_g_cm3": 1.29,
@@ -33,19 +33,20 @@
         "shells": 1,
         "vertices": 2
       },
-      "mass_g": 0.6484247237009334,
+      "mass_g": 0.6484247237009333,
       "material": "Default",
       "measured_by": "smlib",
       "name": "NativeRevolve",
       "notes": [],
       "vertices": 2,
-      "volume_mm3": 502.654824574367
+      "volume_mm3": 502.6548245743669
     }
   ],
   "body_count": 1,
   "params": [
     {
       "comment": "",
+      "display_value": 4.0,
       "error": null,
       "expression": "4",
       "model": false,
@@ -55,6 +56,7 @@
     },
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "10",
       "model": false,
@@ -64,12 +66,13 @@
     },
     {
       "comment": "",
+      "display_value": 360.0,
       "error": null,
       "expression": "360",
       "model": false,
       "name": "sweep",
       "unit": "deg",
-      "value": 6.283185307179586
+      "value": 360.0
     }
   ],
   "sketches": [
@@ -88,7 +91,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.182091,
+      "ms": null,
       "name": "RadialProfile",
       "rolled_back": false,
       "suppressed": false,
@@ -98,7 +101,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 5.962437,
+      "ms": null,
       "name": "Revolve1",
       "rolled_back": false,
       "suppressed": false,
@@ -110,9 +113,9 @@
     "area_mm2": 351.85837720205683,
     "edges": 3,
     "faces": 3,
-    "mass_g": 0.6484247237009334,
+    "mass_g": 0.6484247237009333,
     "open_bodies_skipped": 0,
     "vertices": 2,
-    "volume_mm3": 502.654824574367
+    "volume_mm3": 502.6548245743669
   }
 }

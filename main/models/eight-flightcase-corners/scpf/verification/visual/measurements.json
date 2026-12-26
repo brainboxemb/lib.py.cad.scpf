@@ -366,6 +366,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 120.0,
       "error": null,
       "expression": "120",
       "model": false,
@@ -375,6 +376,7 @@
     },
     {
       "comment": "",
+      "display_value": 80.0,
       "error": null,
       "expression": "80",
       "model": false,
@@ -384,6 +386,7 @@
     },
     {
       "comment": "",
+      "display_value": 60.0,
       "error": null,
       "expression": "60",
       "model": false,
@@ -397,7 +400,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 4.512642,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -407,7 +410,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 16.349723,
+      "ms": null,
       "name": "Fillet1",
       "rolled_back": false,
       "suppressed": false,
@@ -417,7 +420,7 @@
     {
       "error": null,
       "id": 7,
-      "ms": 1.920928,
+      "ms": null,
       "name": "Box2",
       "rolled_back": false,
       "suppressed": false,
@@ -427,7 +430,7 @@
     {
       "error": null,
       "id": 8,
-      "ms": 7.7858019999999994,
+      "ms": null,
       "name": "Box3",
       "rolled_back": false,
       "suppressed": false,
@@ -437,7 +440,7 @@
     {
       "error": null,
       "id": 9,
-      "ms": 10.820185,
+      "ms": null,
       "name": "Box4",
       "rolled_back": false,
       "suppressed": false,

@@ -16,7 +16,9 @@
           10.0
         ]
       ],
-      "flip": true
+      "flip": true,
+      "measure": "exact",
+      "tangent_chain": true
     },
     "error": null,
     "id": 3,
@@ -36,6 +38,48 @@
     ],
     "name": "Chamfer1",
     "omitted": [],
+    "pick_names": {
+      "edge_names": [
+        "F2:bottom|F2:side:top",
+        "F2:side:top|F2:top"
+      ],
+      "edge_refs": [
+        {
+          "dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max": [
+            20.0,
+            10.0,
+            10.0
+          ],
+          "min": [
+            -20.0,
+            -10.0,
+            0.0
+          ]
+        },
+        {
+          "dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max": [
+            20.0,
+            10.0,
+            10.0
+          ],
+          "min": [
+            -20.0,
+            -10.0,
+            0.0
+          ]
+        }
+      ]
+    },
     "rolled_back": false,
     "suppressed": false,
     "type": "chamfer",
