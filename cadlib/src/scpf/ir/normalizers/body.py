@@ -145,6 +145,12 @@ def _normalize_node(shape: Shape) -> IRNode:
                 boolean_operation,
             )
             if attached_extrude is not None:
+                from ..sheet_metal import SheetBodyIR, SheetFeatureIR
+                if (
+                    attached_extrude.operation == "cut"
+                    and isinstance(attached_extrude.target, SheetBodyIR)
+                ):
+                    return SheetFeatureIR(feature=attached_extrude)
                 return attached_extrude
             hole = _portable_hole(target, target_shape, tool_shape)
             if hole is not None:
