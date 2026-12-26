@@ -15,8 +15,8 @@
         ]
       },
       "center_of_mass": [
-        -2.1880555571517766,
-        -2.6959404846447973e-15,
+        -2.1880555571517775,
+        -2.529887030279975e-15,
         3.691117820822088
       ],
       "closed": true,
@@ -47,6 +47,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 80.0,
       "error": null,
       "expression": "80",
       "model": false,
@@ -56,6 +57,7 @@
     },
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40",
       "model": false,
@@ -65,6 +67,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -74,6 +77,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -83,6 +87,7 @@
     },
     {
       "comment": "",
+      "display_value": 0.5,
       "error": null,
       "expression": "0.5",
       "model": false,
@@ -92,6 +97,7 @@
     },
     {
       "comment": "",
+      "display_value": 6.0,
       "error": null,
       "expression": "6",
       "model": false,
@@ -101,12 +107,13 @@
     },
     {
       "comment": "",
+      "display_value": 90.0,
       "error": null,
       "expression": "90",
       "model": false,
       "name": "fold_angle",
       "unit": "deg",
-      "value": 1.5707963267948966
+      "value": 90.0
     }
   ],
   "sketches": [
@@ -135,7 +142,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.20441099999999998,
+      "ms": null,
       "name": "Blank",
       "rolled_back": false,
       "suppressed": false,
@@ -145,7 +152,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 2.075352,
+      "ms": null,
       "name": "BaseFlange1",
       "rolled_back": false,
       "suppressed": false,
@@ -155,7 +162,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 16.428808,
+      "ms": null,
       "name": "Hole1",
       "rolled_back": false,
       "suppressed": false,
@@ -165,7 +172,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 0.065762,
+      "ms": null,
       "name": "Fold line",
       "rolled_back": false,
       "suppressed": false,
@@ -175,7 +182,7 @@
     {
       "error": null,
       "id": 5,
-      "ms": 18.441032,
+      "ms": null,
       "name": "Fold1",
       "rolled_back": false,
       "suppressed": false,

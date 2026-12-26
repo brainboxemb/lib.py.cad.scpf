@@ -5,6 +5,6 @@
   "id": "anchorframe-placement-parity--anchorframe",
   "implementation": "anchorframe",
   "owner": "anchorframe-placement-parity",
-  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.14",
+  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.15",
   "schema": 1
 }

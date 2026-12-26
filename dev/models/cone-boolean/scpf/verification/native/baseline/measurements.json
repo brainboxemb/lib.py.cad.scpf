@@ -16,7 +16,7 @@
       },
       "center_of_mass": [
         1.0436373405618024e-17,
-        -1.7966698513692113e-16,
+        -1.9082865938725062e-16,
         10.249604113306939
       ],
       "closed": true,
@@ -50,7 +50,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.734069,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -60,7 +60,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 17.171572,
+      "ms": null,
       "name": "Fillet1",
       "rolled_back": false,
       "suppressed": false,
@@ -70,7 +70,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 11.941978,
+      "ms": null,
       "name": "Cone1",
       "rolled_back": false,
       "suppressed": false,

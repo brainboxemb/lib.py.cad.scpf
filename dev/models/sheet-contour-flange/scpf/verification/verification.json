@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "82f7f55ee6ba2ee22333d494468854982265e2a7657e6eff104f5a0de6063c2a",
-          "size": 2652
+          "sha256": "ffa73fc0261e9adb1f86d1ed85507dca78ded41c5e0d8da09d1278728272f8e0",
+          "size": 2787
         }
       ],
       "error": null,
@@ -84,14 +84,14 @@
         {
           "kind": "file",
           "path": "saved_designs/resize_contour_flange/model.sc",
-          "sha256": "47f62b84f6b060f67139a45e68b4a085b239f289642e6e1b534f35359e4bdb32",
-          "size": 44681
+          "sha256": "6979172e527cf2b99cbb77b02957d859f07374ba91d535198e61ae28b16c4ad3",
+          "size": 44697
         },
         {
           "kind": "file",
           "path": "saved_designs/resize_contour_flange/measurements.json",
-          "sha256": "f3c5814271a86ac97ddad9abccc6f2a04acefc3cdabc2faa8403617f87be79cf",
-          "size": 2631
+          "sha256": "6dde517eee2fd39f840f2abf44906329a6ce6cd594a80d58ed170a87dbfd9a08",
+          "size": 2766
         }
       ],
       "error": null,

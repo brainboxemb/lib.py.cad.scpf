@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "75780c05d9b816b0dd4877102b93f577af316b679d90e7d7295485c4c6153f29",
-          "size": 2013
+          "sha256": "e743e20c520ff2e02890de7625c30e3388288fbe3af4fd80cf799f8269db73bd",
+          "size": 1972
         }
       ],
       "error": null,
@@ -26,14 +26,14 @@
               "actual": {
                 "label": "PrimitiveCsg",
                 "max": [
-                  25.000000000000004,
+                  25.0,
                   20.0,
                   20.0
                 ],
                 "min": [
                   -19.595917942265423,
                   -20.0,
-                  -4.440892098500626e-16
+                  -7.746465761717284e-16
                 ]
               },
               "expected": {
@@ -49,7 +49,7 @@
                   0.0
                 ]
               },
-              "max_delta": 3.552713678800501e-15
+              "max_delta": 7.746465761717284e-16
             }
           ],
           "pass": true,
@@ -84,14 +84,14 @@
         {
           "kind": "file",
           "path": "saved_designs/unclipped/model.sc",
-          "sha256": "0a67d75c33bc96c0a19438f63a556f2cae386e0f49d0d001720b6132988722fc",
-          "size": 91558
+          "sha256": "31c91810362bb9873ea609995a96b5239f44790102571964d120a6bc55353e6c",
+          "size": 91597
         },
         {
           "kind": "file",
           "path": "saved_designs/unclipped/measurements.json",
-          "sha256": "8855a1cd2df3159431f13456b68572b84c1eee82b1fc6b4e6f80702b62df6f53",
-          "size": 1975
+          "sha256": "ad6a7b108ffd0030bb6bc58a3ffc1a65a980adb51b4469a832270d7f83813720",
+          "size": 1948
         }
       ],
       "error": null,
@@ -107,7 +107,7 @@
             "comparison": {
               "actual": {
                 "absolute_delta": 20.0,
-                "baseline": -4.440892098500626e-16,
+                "baseline": -7.746465761717284e-16,
                 "mutated": -20.0
               },
               "expected": {
@@ -128,9 +128,9 @@
           {
             "comparison": {
               "actual": {
-                "absolute_delta": 20434.308606885388,
+                "absolute_delta": 20434.308606885395,
                 "baseline": 22776.917079141946,
-                "mutated": 43211.225686027334
+                "mutated": 43211.22568602734
               },
               "expected": {
                 "absolute_delta_gt": 100.0
@@ -156,14 +156,14 @@
         {
           "kind": "file",
           "path": "saved_designs/restore-clipped/model.sc",
-          "sha256": "fbb23b583a37280e542ef31224798c903df4065edc7e06cdcc555bb905aeec37",
-          "size": 99010
+          "sha256": "d488e85733e31a68c07f88247b1b4433a73ee6c28b1fd4c4c117754522d5fc34",
+          "size": 99063
         },
         {
           "kind": "file",
           "path": "saved_designs/restore-clipped/measurements.json",
-          "sha256": "75780c05d9b816b0dd4877102b93f577af316b679d90e7d7295485c4c6153f29",
-          "size": 2013
+          "sha256": "e743e20c520ff2e02890de7625c30e3388288fbe3af4fd80cf799f8269db73bd",
+          "size": 1972
         }
       ],
       "error": null,
@@ -183,14 +183,14 @@
               "actual": {
                 "label": "PrimitiveCsg",
                 "max": [
-                  25.000000000000004,
+                  25.0,
                   20.0,
                   20.0
                 ],
                 "min": [
                   -19.595917942265423,
                   -20.0,
-                  -4.440892098500626e-16
+                  -7.746465761717284e-16
                 ]
               },
               "expected": {
@@ -206,7 +206,7 @@
                   0.0
                 ]
               },
-              "max_delta": 3.552713678800501e-15
+              "max_delta": 7.746465761717284e-16
             }
           ],
           "pass": true,

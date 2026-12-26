@@ -8,7 +8,7 @@
       "TopologyFaceBoundaryBox"
     ],
     "feature": 1,
-    "ms": 3.697297,
+    "ms": 3.478869,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -20,7 +20,7 @@
         "area": 2400.0,
         "centroid": [
           0.0,
-          0.0,
+          1.5158245029548805e-15,
           12.0
         ],
         "exact": true,
@@ -41,7 +41,7 @@
       {
         "area": 720.0,
         "centroid": [
-          0.0,
+          -3.1579677144893343e-16,
           20.0,
           6.0
         ],
@@ -64,7 +64,7 @@
         "area": 480.0,
         "centroid": [
           -30.0,
-          0.0,
+          8.289665250534502e-16,
           6.0
         ],
         "exact": true,
@@ -85,7 +85,7 @@
       {
         "area": 720.0,
         "centroid": [
-          0.0,
+          3.1579677144893343e-16,
           -20.0,
           6.0
         ],
@@ -108,7 +108,7 @@
         "area": 480.0,
         "centroid": [
           30.0,
-          0.0,
+          -8.289665250534502e-16,
           6.0
         ],
         "exact": true,
@@ -129,8 +129,8 @@
       {
         "area": 2400.0,
         "centroid": [
-          0.0,
-          0.0,
+          -7.579122514774402e-16,
+          -8.881784197001252e-16,
           0.0
         ],
         "exact": true,
@@ -404,8 +404,54 @@
     ],
     "created_bodies": [],
     "feature": 2,
-    "ms": 23.420330999999997,
+    "ms": 15.922726,
     "name": "Chamfer1",
+    "picks": [
+      {
+        "body": "TopologyFaceBoundaryBox",
+        "distance": 0.0,
+        "edge": "F1:+z|F1:-x",
+        "index": 0,
+        "pick": [
+          -30.0,
+          0.0,
+          12.0
+        ]
+      },
+      {
+        "body": "TopologyFaceBoundaryBox",
+        "distance": 0.0,
+        "edge": "F1:+z|F1:-y",
+        "index": 1,
+        "pick": [
+          0.0,
+          -20.0,
+          12.0
+        ]
+      },
+      {
+        "body": "TopologyFaceBoundaryBox",
+        "distance": 0.0,
+        "edge": "F1:+x|F1:+z",
+        "index": 2,
+        "pick": [
+          30.0,
+          0.0,
+          12.0
+        ]
+      },
+      {
+        "body": "TopologyFaceBoundaryBox",
+        "distance": 0.0,
+        "edge": "F1:+y|F1:+z",
+        "index": 3,
+        "pick": [
+          0.0,
+          20.0,
+          12.0
+        ]
+      }
+    ],
     "removed_bodies": [],
     "warning": null
   }

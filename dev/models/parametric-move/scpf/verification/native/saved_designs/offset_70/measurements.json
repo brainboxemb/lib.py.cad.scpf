@@ -85,6 +85,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 70.0,
       "error": null,
       "expression": "70 mm",
       "model": false,
@@ -98,7 +99,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 3.72991,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,

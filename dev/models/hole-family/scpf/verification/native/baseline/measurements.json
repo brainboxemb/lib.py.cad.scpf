@@ -1,23 +1,23 @@
 {
   "bodies": [
     {
-      "area_mm2": 14275.1791341942,
+      "area_mm2": 14275.17913421544,
       "bbox": {
         "max": [
           60.0,
           20.0,
-          12.000000000000009
+          12.000000000000018
         ],
         "min": [
           -60.0,
           -20.0,
-          -3.375077994860476e-14
+          -1.776356839400254e-15
         ]
       },
       "center_of_mass": [
-        0.1171930041702678,
-        -0.000017569239176893888,
-        5.96487418279893
+        0.11719300417026955,
+        -0.000017569239176798464,
+        5.964874182798931
       ],
       "closed": true,
       "density_g_cm3": 1.29,
@@ -35,19 +35,20 @@
         "shells": 1,
         "vertices": 91
       },
-      "mass_g": 72.06006190259136,
+      "mass_g": 72.06006190259139,
       "material": "Default",
       "measured_by": "smlib",
       "name": "HoleFamily",
       "notes": [],
       "vertices": 29,
-      "volume_mm3": 55860.513102784
+      "volume_mm3": 55860.51310278402
     }
   ],
   "body_count": 1,
   "params": [
     {
       "comment": "",
+      "display_value": 120.0,
       "error": null,
       "expression": "120",
       "model": false,
@@ -57,6 +58,7 @@
     },
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40",
       "model": false,
@@ -66,6 +68,7 @@
     },
     {
       "comment": "",
+      "display_value": 12.0,
       "error": null,
       "expression": "12",
       "model": false,
@@ -79,7 +82,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.757602,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -89,7 +92,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 26.083615,
+      "ms": null,
       "name": "Hole1",
       "rolled_back": false,
       "suppressed": false,
@@ -99,7 +102,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 36.204156000000005,
+      "ms": null,
       "name": "Hole2",
       "rolled_back": false,
       "suppressed": false,
@@ -109,7 +112,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 74.198011,
+      "ms": null,
       "name": "Hole3",
       "rolled_back": false,
       "suppressed": false,
@@ -119,7 +122,7 @@
     {
       "error": null,
       "id": 5,
-      "ms": 1837.360691,
+      "ms": null,
       "name": "Hole4",
       "rolled_back": false,
       "suppressed": false,
@@ -128,12 +131,12 @@
     }
   ],
   "total": {
-    "area_mm2": 14275.1791341942,
+    "area_mm2": 14275.17913421544,
     "edges": 45,
     "faces": 19,
-    "mass_g": 72.06006190259136,
+    "mass_g": 72.06006190259139,
     "open_bodies_skipped": 0,
     "vertices": 29,
-    "volume_mm3": 55860.513102784
+    "volume_mm3": 55860.51310278402
   }
 }

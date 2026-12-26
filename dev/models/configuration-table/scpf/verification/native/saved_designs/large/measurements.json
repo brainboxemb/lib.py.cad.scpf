@@ -15,8 +15,8 @@
         ]
       },
       "center_of_mass": [
-        1.3632580522296532e-15,
-        -1.5212188638543404e-15,
+        1.6881696988733217e-15,
+        -1.545624468882133e-15,
         3.0
       ],
       "closed": true,
@@ -46,6 +46,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 100.0,
       "error": null,
       "expression": "100 mm",
       "model": false,
@@ -55,6 +56,7 @@
     },
     {
       "comment": "",
+      "display_value": 50.0,
       "error": null,
       "expression": "50 mm",
       "model": false,
@@ -64,6 +66,7 @@
     },
     {
       "comment": "",
+      "display_value": 6.0,
       "error": null,
       "expression": "6 mm",
       "model": false,
@@ -73,6 +76,7 @@
     },
     {
       "comment": "",
+      "display_value": 6.0,
       "error": null,
       "expression": "6 mm",
       "model": false,
@@ -86,7 +90,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.292441,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -96,7 +100,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 18.502184,
+      "ms": null,
       "name": "Hole1",
       "rolled_back": false,
       "suppressed": false,
@@ -106,7 +110,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 17.978859,
+      "ms": null,
       "name": "Hole2",
       "rolled_back": false,
       "suppressed": false,

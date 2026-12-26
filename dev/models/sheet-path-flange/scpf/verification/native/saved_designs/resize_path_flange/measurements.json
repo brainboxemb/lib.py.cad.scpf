@@ -16,7 +16,7 @@
       },
       "center_of_mass": [
         5.011962472392752,
-        3.0662733844828605e-16,
+        6.048489073276784e-16,
         -0.24040975480967308
       ],
       "closed": true,
@@ -47,6 +47,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 80.0,
       "error": null,
       "expression": "80",
       "model": false,
@@ -56,6 +57,7 @@
     },
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40",
       "model": false,
@@ -65,6 +67,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -74,6 +77,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -83,6 +87,7 @@
     },
     {
       "comment": "",
+      "display_value": 0.5,
       "error": null,
       "expression": "0.5",
       "model": false,
@@ -92,6 +97,7 @@
     },
     {
       "comment": "",
+      "display_value": 18.0,
       "error": null,
       "expression": "18 mm",
       "model": false,
@@ -101,6 +107,7 @@
     },
     {
       "comment": "",
+      "display_value": 4.0,
       "error": null,
       "expression": "4 mm",
       "model": false,
@@ -135,7 +142,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.214641,
+      "ms": null,
       "name": "Blank",
       "rolled_back": false,
       "suppressed": false,
@@ -145,7 +152,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 1.9391779999999998,
+      "ms": null,
       "name": "BaseFlange1",
       "rolled_back": false,
       "suppressed": false,
@@ -155,7 +162,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 0.21593299999999999,
+      "ms": null,
       "name": "Path",
       "rolled_back": false,
       "suppressed": false,
@@ -165,7 +172,7 @@
     {
       "error": null,
       "id": 4,
-      "ms": 9.117009000000001,
+      "ms": null,
       "name": "PathFlange1",
       "rolled_back": false,
       "suppressed": false,

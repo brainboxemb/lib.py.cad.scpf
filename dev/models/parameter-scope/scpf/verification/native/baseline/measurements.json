@@ -205,6 +205,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40",
       "model": false,
@@ -214,6 +215,7 @@
     },
     {
       "comment": "",
+      "display_value": 60.0,
       "error": null,
       "expression": "60",
       "model": false,
@@ -223,6 +225,7 @@
     },
     {
       "comment": "",
+      "display_value": 80.0,
       "error": null,
       "expression": "80",
       "model": false,
@@ -236,7 +239,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 3.77287,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -246,7 +249,7 @@
     {
       "error": null,
       "id": 6,
-      "ms": 1.9628219999999998,
+      "ms": null,
       "name": "Box2",
       "rolled_back": false,
       "suppressed": false,
@@ -256,7 +259,7 @@
     {
       "error": null,
       "id": 9,
-      "ms": 1.948286,
+      "ms": null,
       "name": "Box3",
       "rolled_back": false,
       "suppressed": false,
@@ -266,7 +269,7 @@
     {
       "error": null,
       "id": 13,
-      "ms": 1.896389,
+      "ms": null,
       "name": "Box4",
       "rolled_back": false,
       "suppressed": false,

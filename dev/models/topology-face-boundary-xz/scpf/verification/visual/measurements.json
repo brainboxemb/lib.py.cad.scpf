@@ -59,7 +59,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.184704,
+      "ms": null,
       "name": "Hook profile",
       "rolled_back": false,
       "suppressed": false,
@@ -69,7 +69,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 4.108384,
+      "ms": null,
       "name": "Extrude1",
       "rolled_back": false,
       "suppressed": false,
@@ -79,7 +79,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 36.336838,
+      "ms": null,
       "name": "Chamfer1",
       "rolled_back": false,
       "suppressed": false,

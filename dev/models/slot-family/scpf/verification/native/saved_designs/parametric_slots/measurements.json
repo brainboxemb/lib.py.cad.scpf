@@ -1,22 +1,22 @@
 {
   "bodies": [
     {
-      "area_mm2": 39715.84509976541,
+      "area_mm2": 39715.84509953887,
       "bbox": {
         "max": [
           80.0,
           60.0,
-          5.0
+          5.000000000000004
         ],
         "min": [
           -80.0,
           -60.0,
-          -8.881784197001252e-16
+          -2.6647634885122147e-15
         ]
       },
       "center_of_mass": [
-        -0.25729315815202713,
-        -0.3752476910345786,
+        -0.25729315815636683,
+        -0.3752476912852953,
         2.5
       ],
       "closed": true,
@@ -33,19 +33,20 @@
         "shells": 1,
         "vertices": 48
       },
-      "mass_g": 111.734291815919,
+      "mass_g": 111.73429181506876,
       "material": "Default",
       "measured_by": "smlib",
       "name": "SlotFamily",
       "notes": [],
       "vertices": 48,
-      "volume_mm3": 86615.73008985967
+      "volume_mm3": 86615.73008920059
     }
   ],
   "body_count": 1,
   "params": [
     {
       "comment": "",
+      "display_value": 160.0,
       "error": null,
       "expression": "160",
       "model": false,
@@ -55,6 +56,7 @@
     },
     {
       "comment": "",
+      "display_value": 120.0,
       "error": null,
       "expression": "120",
       "model": false,
@@ -64,6 +66,7 @@
     },
     {
       "comment": "",
+      "display_value": 5.0,
       "error": null,
       "expression": "5",
       "model": false,
@@ -73,6 +76,7 @@
     },
     {
       "comment": "",
+      "display_value": -60.0,
       "error": null,
       "expression": "-60",
       "model": false,
@@ -82,6 +86,7 @@
     },
     {
       "comment": "",
+      "display_value": -20.0,
       "error": null,
       "expression": "-20 mm",
       "model": false,
@@ -91,6 +96,7 @@
     },
     {
       "comment": "",
+      "display_value": -35.0,
       "error": null,
       "expression": "-35 mm",
       "model": false,
@@ -100,6 +106,7 @@
     },
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "10 mm",
       "model": false,
@@ -109,6 +116,7 @@
     },
     {
       "comment": "",
+      "display_value": -10.0,
       "error": null,
       "expression": "-10",
       "model": false,
@@ -118,6 +126,7 @@
     },
     {
       "comment": "",
+      "display_value": 25.0,
       "error": null,
       "expression": "25 mm",
       "model": false,
@@ -127,6 +136,7 @@
     },
     {
       "comment": "",
+      "display_value": 55.0,
       "error": null,
       "expression": "55",
       "model": false,
@@ -136,6 +146,7 @@
     },
     {
       "comment": "",
+      "display_value": 70.0,
       "error": null,
       "expression": "70 mm",
       "model": false,
@@ -145,6 +156,7 @@
     },
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "slot_width",
       "model": true,
@@ -154,6 +166,7 @@
     },
     {
       "comment": "",
+      "display_value": 25.0,
       "error": null,
       "expression": "abs(((c2c_end_x)) - ((c2c_start_x)))",
       "model": true,
@@ -163,6 +176,7 @@
     },
     {
       "comment": "",
+      "display_value": 47.5,
       "error": null,
       "expression": "abs((((c2c_start_x)) + ((c2c_end_x))) / 2)",
       "model": true,
@@ -172,6 +186,7 @@
     },
     {
       "comment": "",
+      "display_value": 20.0,
       "error": null,
       "expression": "abs((((straight_y)) + ((straight_y))) / 2)",
       "model": true,
@@ -181,6 +196,7 @@
     },
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "slot_width",
       "model": true,
@@ -190,6 +206,7 @@
     },
     {
       "comment": "",
+      "display_value": 35.0,
       "error": null,
       "expression": "abs(((overall_end_x)) - ((overall_start_x)))",
       "model": true,
@@ -199,6 +216,7 @@
     },
     {
       "comment": "",
+      "display_value": 7.5,
       "error": null,
       "expression": "abs((((overall_start_x)) + ((overall_end_x))) / 2)",
       "model": true,
@@ -208,6 +226,7 @@
     },
     {
       "comment": "",
+      "display_value": 20.0,
       "error": null,
       "expression": "abs((((straight_y)) + ((straight_y))) / 2)",
       "model": true,
@@ -217,6 +236,7 @@
     },
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "slot_width",
       "model": true,
@@ -226,6 +246,7 @@
     },
     {
       "comment": "",
+      "display_value": 30.0,
       "error": null,
       "expression": "(abs(((center_point_end_x)) - ((center_point_x)))) * 2",
       "model": true,
@@ -235,6 +256,7 @@
     },
     {
       "comment": "",
+      "display_value": 55.0,
       "error": null,
       "expression": "abs((center_point_x))",
       "model": true,
@@ -244,6 +266,7 @@
     },
     {
       "comment": "",
+      "display_value": 20.0,
       "error": null,
       "expression": "abs((straight_y))",
       "model": true,
@@ -253,6 +276,7 @@
     },
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "slot_width",
       "model": true,
@@ -262,6 +286,7 @@
     },
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "slot_width",
       "model": true,
@@ -286,7 +311,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.640321,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -296,7 +321,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 0.6968500000000001,
+      "ms": null,
       "name": "Slot family",
       "rolled_back": false,
       "suppressed": false,
@@ -306,7 +331,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 163.200499,
+      "ms": null,
       "name": "Slot family",
       "rolled_back": false,
       "suppressed": false,
@@ -315,12 +340,12 @@
     }
   ],
   "total": {
-    "area_mm2": 39715.84509976541,
+    "area_mm2": 39715.84509953887,
     "edges": 72,
     "faces": 26,
-    "mass_g": 111.734291815919,
+    "mass_g": 111.73429181506876,
     "open_bodies_skipped": 0,
     "vertices": 48,
-    "volume_mm3": 86615.73008985967
+    "volume_mm3": 86615.73008920059
   }
 }

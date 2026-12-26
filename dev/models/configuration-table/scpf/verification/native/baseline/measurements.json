@@ -45,6 +45,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 80.0,
       "error": null,
       "expression": "80 mm",
       "model": false,
@@ -54,6 +55,7 @@
     },
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40 mm",
       "model": false,
@@ -63,6 +65,7 @@
     },
     {
       "comment": "",
+      "display_value": 5.0,
       "error": null,
       "expression": "5 mm",
       "model": false,
@@ -72,6 +75,7 @@
     },
     {
       "comment": "",
+      "display_value": 5.0,
       "error": null,
       "expression": "5 mm",
       "model": false,
@@ -85,7 +89,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.641425,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,

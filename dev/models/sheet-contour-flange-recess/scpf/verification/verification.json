@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "011d37b311b4c1f2b40ab787dade5b87f2f46efc753fa937c1b88ebd31da3d58",
-          "size": 2605
+          "sha256": "29faa6fa4a3342183b6eda4509266d54b0cf8859de55e0354f3c40a4636c5fd3",
+          "size": 2609
         }
       ],
       "error": null,
@@ -21,12 +21,12 @@
           {
             "center_of_mass": {
               "actual": [
-                -4.942709732393347e-15,
+                -4.182943802903955e-15,
                 125.70078957355939,
                 -10.834647524029249
               ],
               "deltas": [
-                4.942709732393347e-15,
+                4.182943802903955e-15,
                 0.0,
                 0.0
               ],
@@ -37,7 +37,7 @@
               ],
               "kind": "vector",
               "label": "sole body center of mass",
-              "max_delta": 4.942709732393347e-15,
+              "max_delta": 4.182943802903955e-15,
               "pass": true,
               "tolerance": 0.001
             },

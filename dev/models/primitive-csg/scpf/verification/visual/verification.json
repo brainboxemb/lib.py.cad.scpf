@@ -5,7 +5,7 @@
         {
           "kind": "file",
           "path": "visual/front/camera.json",
-          "sha256": "b0e557950d57d6c251a11f12d6e529dcecfe74137d5b34a1f6c5a6fa410bae8e",
+          "sha256": "b6d3c6eec2274efa05c958990900d6b80d340fcd478fa35620678a9996592ccd",
           "size": 156
         },
         {
@@ -64,7 +64,7 @@
         {
           "kind": "file",
           "path": "visual/right/camera.json",
-          "sha256": "afdf74278971d73fadaba4f9e7abbb60eb37c7f36ad28e107f7e8fddfd0cacf4",
+          "sha256": "f768ae242acfa71609f385d841ddd98c02926c75fc147c00e5336d8d5083b29e",
           "size": 172
         },
         {
@@ -123,7 +123,7 @@
         {
           "kind": "file",
           "path": "visual/iso/camera.json",
-          "sha256": "8944c2a163676d9caa8b2d62882e6a48d11c7e0db6f3c5acc56d7ac9f8050b98",
+          "sha256": "c76426be46b9fd9982bd77e5019722428cdbcc48a1ad6de31788cc08ec2f3359",
           "size": 187
         },
         {

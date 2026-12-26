@@ -15,9 +15,9 @@
         ]
       },
       "center_of_mass": [
-        -7.564354021716373e-16,
-        -3.035293849870491e-15,
-        15.0
+        -1.263003045512699e-15,
+        -3.1989169925695445e-15,
+        15.000000000000002
       ],
       "closed": true,
       "density_g_cm3": 1.29,
@@ -46,6 +46,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "10",
       "model": false,
@@ -55,6 +56,7 @@
     },
     {
       "comment": "",
+      "display_value": 8.0,
       "error": null,
       "expression": "8",
       "model": false,
@@ -64,6 +66,7 @@
     },
     {
       "comment": "",
+      "display_value": 30.0,
       "error": null,
       "expression": "30",
       "model": false,
@@ -73,6 +76,7 @@
     },
     {
       "comment": "",
+      "display_value": 10.0,
       "error": null,
       "expression": "outer_diameter",
       "model": true,
@@ -82,6 +86,7 @@
     },
     {
       "comment": "",
+      "display_value": 8.0,
       "error": null,
       "expression": "inner_diameter",
       "model": true,
@@ -106,7 +111,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.109073,
+      "ms": null,
       "name": "Tube profile",
       "rolled_back": false,
       "suppressed": false,
@@ -116,7 +121,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 8.88513,
+      "ms": null,
       "name": "Extrude1",
       "rolled_back": false,
       "suppressed": false,

@@ -32,7 +32,7 @@
       "ConfigurationPlate"
     ],
     "feature": 1,
-    "ms": 3.641425,
+    "ms": 3.519139,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -46,7 +46,7 @@
     ],
     "created_bodies": [],
     "feature": 2,
-    "ms": 17.836605,
+    "ms": 8.268648,
     "name": "Hole1",
     "removed_bodies": [],
     "warning": null
@@ -60,7 +60,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 16.761615,
+    "ms": 7.192207,
     "name": "Hole2",
     "removed_bodies": [],
     "warning": null

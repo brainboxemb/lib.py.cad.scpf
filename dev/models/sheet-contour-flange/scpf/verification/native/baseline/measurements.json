@@ -15,9 +15,9 @@
         ]
       },
       "center_of_mass": [
-        29.03205781241653,
+        29.032057812416525,
         24.999999999999996,
-        -5.775832484212786
+        -5.775832484212784
       ],
       "closed": true,
       "density_g_cm3": 1.29,
@@ -33,20 +33,21 @@
         "shells": 1,
         "vertices": 16
       },
-      "mass_g": 11.258068173022501,
+      "mass_g": 11.258068173022497,
       "material": "Default",
       "measured_by": "smlib",
       "name": "SheetContourFlange",
       "notes": [],
       "sheet_metal": true,
       "vertices": 16,
-      "volume_mm3": 8727.18463025
+      "volume_mm3": 8727.184630249998
     }
   ],
   "body_count": 1,
   "params": [
     {
       "comment": "",
+      "display_value": 30.0,
       "error": null,
       "expression": "30",
       "model": false,
@@ -56,6 +57,7 @@
     },
     {
       "comment": "",
+      "display_value": 50.0,
       "error": null,
       "expression": "50",
       "model": false,
@@ -65,6 +67,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.5,
       "error": null,
       "expression": "2.5",
       "model": false,
@@ -74,6 +77,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.5,
       "error": null,
       "expression": "2.5",
       "model": false,
@@ -83,6 +87,7 @@
     },
     {
       "comment": "",
+      "display_value": 0.44,
       "error": null,
       "expression": "0.44",
       "model": false,
@@ -107,7 +112,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.371353,
+      "ms": null,
       "name": "Contour",
       "rolled_back": false,
       "suppressed": false,
@@ -117,7 +122,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 7.858700999999999,
+      "ms": null,
       "name": "ContourFlange1",
       "rolled_back": false,
       "suppressed": false,
@@ -129,9 +134,9 @@
     "area_mm2": 7580.835089408601,
     "edges": 24,
     "faces": 10,
-    "mass_g": 11.258068173022501,
+    "mass_g": 11.258068173022497,
     "open_bodies_skipped": 0,
     "vertices": 16,
-    "volume_mm3": 8727.18463025
+    "volume_mm3": 8727.184630249998
   }
 }

@@ -45,6 +45,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 3.0,
       "error": null,
       "expression": "3",
       "model": false,
@@ -54,6 +55,7 @@
     },
     {
       "comment": "",
+      "display_value": 8.0,
       "error": null,
       "expression": "8",
       "model": false,
@@ -63,6 +65,7 @@
     },
     {
       "comment": "",
+      "display_value": 4.5,
       "error": null,
       "expression": "4.5",
       "model": false,
@@ -72,6 +75,7 @@
     },
     {
       "comment": "",
+      "display_value": 3.7,
       "error": null,
       "expression": "3.7",
       "model": false,
@@ -96,7 +100,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 3.70418,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -106,7 +110,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 0.193801,
+      "ms": null,
       "name": "Stepped pass through",
       "rolled_back": false,
       "suppressed": false,

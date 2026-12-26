@@ -85,6 +85,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 120.0,
       "error": null,
       "expression": "120",
       "model": false,
@@ -94,6 +95,7 @@
     },
     {
       "comment": "",
+      "display_value": 80.0,
       "error": null,
       "expression": "80",
       "model": false,
@@ -107,7 +109,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 3.704577,
+      "ms": null,
       "name": "Box1",
       "rolled_back": false,
       "suppressed": false,
@@ -117,7 +119,7 @@
     {
       "error": null,
       "id": 6,
-      "ms": 1.936551,
+      "ms": null,
       "name": "Box2",
       "rolled_back": false,
       "suppressed": false,

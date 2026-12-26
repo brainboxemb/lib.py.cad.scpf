@@ -15,9 +15,9 @@
         ]
       },
       "center_of_mass": [
-        9.43285926576732,
-        -1.0175566500548991e-16,
-        3.7611395668014964
+        9.432859265767323,
+        -2.481341342174894e-17,
+        3.761139566801498
       ],
       "closed": true,
       "density_g_cm3": 1.29,
@@ -33,20 +33,21 @@
         "shells": 1,
         "vertices": 16
       },
-      "mass_g": 10.607760291021599,
+      "mass_g": 10.6077602910216,
       "material": "Default",
       "measured_by": "smlib",
       "name": "SheetEdgeFlange",
       "notes": [],
       "sheet_metal": true,
       "vertices": 16,
-      "volume_mm3": 8223.069993039999
+      "volume_mm3": 8223.06999304
     }
   ],
   "body_count": 1,
   "params": [
     {
       "comment": "",
+      "display_value": 80.0,
       "error": null,
       "expression": "80",
       "model": false,
@@ -56,6 +57,7 @@
     },
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40",
       "model": false,
@@ -65,6 +67,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -74,6 +77,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -83,6 +87,7 @@
     },
     {
       "comment": "",
+      "display_value": 0.5,
       "error": null,
       "expression": "0.5",
       "model": false,
@@ -92,6 +97,7 @@
     },
     {
       "comment": "",
+      "display_value": 25.0,
       "error": null,
       "expression": "25 mm",
       "model": false,
@@ -101,12 +107,13 @@
     },
     {
       "comment": "",
+      "display_value": 75.0,
       "error": null,
       "expression": "75 deg",
       "model": false,
       "name": "flange_angle",
       "unit": "deg",
-      "value": 1.3089969389957472
+      "value": 75.0
     }
   ],
   "sketches": [
@@ -125,7 +132,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.20120500000000002,
+      "ms": null,
       "name": "Blank",
       "rolled_back": false,
       "suppressed": false,
@@ -135,7 +142,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 2.05315,
+      "ms": null,
       "name": "BaseFlange1",
       "rolled_back": false,
       "suppressed": false,
@@ -145,7 +152,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 8.352682999999999,
+      "ms": null,
       "name": "EdgeFlange1",
       "rolled_back": false,
       "suppressed": false,
@@ -157,9 +164,9 @@
     "area_mm2": 8794.223492692,
     "edges": 24,
     "faces": 10,
-    "mass_g": 10.607760291021599,
+    "mass_g": 10.6077602910216,
     "open_bodies_skipped": 0,
     "vertices": 16,
-    "volume_mm3": 8223.069993039999
+    "volume_mm3": 8223.06999304
   }
 }

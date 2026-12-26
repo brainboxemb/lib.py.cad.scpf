@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "daefe00889ae366b027307b9be20bc84d7428be6a6f88d46a8d279df0c32a4cb",
-          "size": 2762
+          "sha256": "ba9b92375e2b870e52eb26448ef944f177b958bda9afb57dce63c0d23321339a",
+          "size": 2894
         }
       ],
       "error": null,
@@ -151,14 +151,14 @@
         {
           "kind": "file",
           "path": "saved_designs/resized_asymmetric_chamfer/model.sc",
-          "sha256": "6ca5685277352a947a497c3af6b3ba918daa4f934f9829436d788d0e35348eb7",
-          "size": 48973
+          "sha256": "a7fa679a92acabae9ab2bb292d45a1360d99cc30bc4185558b852f34186503fd",
+          "size": 48992
         },
         {
           "kind": "file",
           "path": "saved_designs/resized_asymmetric_chamfer/measurements.json",
-          "sha256": "5ee4e04d724b9ba9a1a58e81c143a1bda02fdd3a468bbc4d2df75f22c185cec1",
-          "size": 2731
+          "sha256": "5870e8fa7b47805e07b1115c0fd96b15ff3a49122aa05af3f1dcf94912834bcf",
+          "size": 2862
         }
       ],
       "error": null,
@@ -325,8 +325,8 @@
         {
           "kind": "file",
           "path": "inspections/chamfer-definition/results.json",
-          "sha256": "a8d50f5a4b217c530ef29815aa546594250720d4ac032c8755de68e0fc7b36ef",
-          "size": 826
+          "sha256": "809fd66d5193be986166e623513a8020e4681495cfb8bb071d38611ec12cc3cd",
+          "size": 1575
         }
       ],
       "error": null,

@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "386ab23dc5722a9b3013894367bd193cab506955cb1555ef39b4a2b7949c0fdb",
-          "size": 4408
+          "sha256": "40c4c8d136baefa4435bde4c676a3fe853aa25db17ed5f4d4f88b15df2076fc4",
+          "size": 4324
         }
       ],
       "error": null,
@@ -27,12 +27,12 @@
                 "label": "RoundSection",
                 "max": [
                   -20.0,
-                  15.0,
-                  50.00000000000001
+                  15.000000000000002,
+                  50.0
                 ],
                 "min": [
                   -50.0,
-                  -15.0,
+                  -15.000000000000002,
                   0.0
                 ]
               },
@@ -49,7 +49,7 @@
                   0.0
                 ]
               },
-              "max_delta": 7.105427357601002e-15
+              "max_delta": 1.7763568394002505e-15
             },
             {
               "actual": {

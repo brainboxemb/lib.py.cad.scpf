@@ -15,8 +15,8 @@
         ]
       },
       "center_of_mass": [
-        6.731085267129543,
-        6.118590397845285e-17,
+        6.7310852671295445,
+        4.138950629962786e-17,
         2.869500231639421
       ],
       "closed": true,
@@ -47,6 +47,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 80.0,
       "error": null,
       "expression": "80",
       "model": false,
@@ -56,6 +57,7 @@
     },
     {
       "comment": "",
+      "display_value": 40.0,
       "error": null,
       "expression": "40",
       "model": false,
@@ -65,6 +67,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -74,6 +77,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.0,
       "error": null,
       "expression": "2",
       "model": false,
@@ -83,6 +87,7 @@
     },
     {
       "comment": "",
+      "display_value": 0.5,
       "error": null,
       "expression": "0.5",
       "model": false,
@@ -92,6 +97,7 @@
     },
     {
       "comment": "",
+      "display_value": 20.0,
       "error": null,
       "expression": "20",
       "model": false,
@@ -101,12 +107,13 @@
     },
     {
       "comment": "",
+      "display_value": 90.0,
       "error": null,
       "expression": "90",
       "model": false,
       "name": "flange_angle",
       "unit": "deg",
-      "value": 1.5707963267948966
+      "value": 90.0
     }
   ],
   "sketches": [
@@ -125,7 +132,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.20120500000000002,
+      "ms": null,
       "name": "Blank",
       "rolled_back": false,
       "suppressed": false,
@@ -135,7 +142,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 2.05315,
+      "ms": null,
       "name": "BaseFlange1",
       "rolled_back": false,
       "suppressed": false,
@@ -145,7 +152,7 @@
     {
       "error": null,
       "id": 3,
-      "ms": 10.179571,
+      "ms": null,
       "name": "EdgeFlange1",
       "rolled_back": false,
       "suppressed": false,

@@ -33,7 +33,7 @@
       "FrameBlock"
     ],
     "feature": 3,
-    "ms": 3.643719,
+    "ms": 3.532829,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -47,8 +47,54 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 16.042875000000002,
+    "ms": 15.453659,
     "name": "Fillet1",
+    "picks": [
+      {
+        "body": "FrameBlock",
+        "distance": 0.0,
+        "edge": "F3:-x|F3:-y",
+        "index": 8,
+        "pick": [
+          -60.0,
+          -40.0,
+          30.0
+        ]
+      },
+      {
+        "body": "FrameBlock",
+        "distance": 0.0,
+        "edge": "F3:+x|F3:-y",
+        "index": 10,
+        "pick": [
+          60.0,
+          -40.0,
+          30.0
+        ]
+      },
+      {
+        "body": "FrameBlock",
+        "distance": 0.0,
+        "edge": "F3:+x|F3:+y",
+        "index": 4,
+        "pick": [
+          60.0,
+          40.0,
+          30.0
+        ]
+      },
+      {
+        "body": "FrameBlock",
+        "distance": 0.0,
+        "edge": "F3:+y|F3:-x",
+        "index": 6,
+        "pick": [
+          -60.0,
+          40.0,
+          30.0
+        ]
+      }
+    ],
     "removed_bodies": [],
     "warning": null
   },
@@ -128,7 +174,7 @@
       "LProfile"
     ],
     "feature": 8,
-    "ms": 2.649293,
+    "ms": 2.258374,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null

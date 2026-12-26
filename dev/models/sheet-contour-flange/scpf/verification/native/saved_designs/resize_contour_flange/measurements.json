@@ -47,6 +47,7 @@
   "params": [
     {
       "comment": "",
+      "display_value": 35.0,
       "error": null,
       "expression": "35 mm",
       "model": false,
@@ -56,6 +57,7 @@
     },
     {
       "comment": "",
+      "display_value": 60.0,
       "error": null,
       "expression": "60 mm",
       "model": false,
@@ -65,6 +67,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.5,
       "error": null,
       "expression": "2.5",
       "model": false,
@@ -74,6 +77,7 @@
     },
     {
       "comment": "",
+      "display_value": 2.5,
       "error": null,
       "expression": "2.5",
       "model": false,
@@ -83,6 +87,7 @@
     },
     {
       "comment": "",
+      "display_value": 0.44,
       "error": null,
       "expression": "0.44",
       "model": false,
@@ -107,7 +112,7 @@
     {
       "error": null,
       "id": 1,
-      "ms": 0.212056,
+      "ms": null,
       "name": "Contour",
       "rolled_back": false,
       "suppressed": false,
@@ -117,7 +122,7 @@
     {
       "error": null,
       "id": 2,
-      "ms": 5.281213,
+      "ms": null,
       "name": "ContourFlange1",
       "rolled_back": false,
       "suppressed": false,

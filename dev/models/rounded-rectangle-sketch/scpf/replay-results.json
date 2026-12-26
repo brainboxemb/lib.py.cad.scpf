@@ -80,7 +80,7 @@
       "RoundedRectangleSketch"
     ],
     "feature": 1,
-    "ms": 3.785392,
+    "ms": 3.462949,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -91,8 +91,8 @@
       {
         "area": 4799.999999999999,
         "centroid": [
-          0.0,
-          0.0,
+          8.881784197001252e-15,
+          -6.3475151061235615e-15,
           5.0
         ],
         "exact": true,
@@ -113,9 +113,9 @@
       {
         "area": 400.0,
         "centroid": [
-          0.0,
+          8.526512829121202e-16,
           30.0,
-          2.5000000000000004
+          2.5
         ],
         "exact": true,
         "index": 1,
@@ -157,9 +157,9 @@
       {
         "area": 400.0,
         "centroid": [
-          0.0,
+          -8.526512829121202e-16,
           -30.0,
-          2.5000000000000004
+          2.5
         ],
         "exact": true,
         "index": 3,
@@ -201,8 +201,8 @@
       {
         "area": 4799.999999999999,
         "centroid": [
-          0.0,
-          0.0,
+          4.0737783516912405e-15,
+          -5.329070518200751e-15,
           0.0
         ],
         "exact": true,
@@ -353,7 +353,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 18.076565,
+    "ms": 21.778011,
     "name": "Rounded pad",
     "removed_bodies": [],
     "warning": null
@@ -435,7 +435,7 @@
     ],
     "created_bodies": [],
     "feature": 5,
-    "ms": 10.289417,
+    "ms": 7.956605000000001,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null

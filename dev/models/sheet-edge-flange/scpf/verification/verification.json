@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "1c3db61d7aade3e9d0fbd7b89e91ab5288882dbbd5202563611d92ae6bee5cb5",
-          "size": 3198
+          "sha256": "b3ee33e038e1415897131e46a01f972efd95643c37c8b8a20ee5052e548bf8d7",
+          "size": 3362
         }
       ],
       "error": null,
@@ -38,7 +38,7 @@
           "actual": {
             "bend_radius": 2.0,
             "depth": 40.0,
-            "flange_angle": 1.5707963267948966,
+            "flange_angle": 90.0,
             "flange_height": 20.0,
             "k_factor": 0.5,
             "thickness": 2.0,
@@ -47,7 +47,7 @@
           "expected": {
             "bend_radius": 2.0,
             "depth": 40.0,
-            "flange_angle": 1.5707963267948966,
+            "flange_angle": 90.0,
             "flange_height": 20.0,
             "k_factor": 0.5,
             "thickness": 2.0,
@@ -90,14 +90,14 @@
         {
           "kind": "file",
           "path": "saved_designs/resize_edge_flange/model.sc",
-          "sha256": "586dfe8a6c7fd14c8f8f010c677bf4d4065ca19848eb0474fd6f2efe534f5baa",
-          "size": 41498
+          "sha256": "66981b7f619103c5e1c6452283aec70719b8e5aad956ff4c837c126c4aaa237f",
+          "size": 41519
         },
         {
           "kind": "file",
           "path": "saved_designs/resize_edge_flange/measurements.json",
-          "sha256": "2a667887e03ea4bf72bfa9e0ca89ea87f0f95f7031a9eb31c32b2b5bf216ee27",
-          "size": 3252
+          "sha256": "98eea5c4ccc41815ab3b14c483b3c00ef98c49ba09e881e2ba9c5a1254eb7f24",
+          "size": 3394
         }
       ],
       "error": null,
@@ -127,11 +127,11 @@
         ],
         "parameters": {
           "actual": {
-            "flange_angle": 1.3089969389957472,
+            "flange_angle": 75.0,
             "flange_height": 25.0
           },
           "expected": {
-            "flange_angle": 1.3089969389957472,
+            "flange_angle": 75.0,
             "flange_height": 25.0
           },
           "label": "SolidCraft parameters",
