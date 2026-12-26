@@ -66,7 +66,13 @@ def _portable_sheet_base(shape: Shape) -> SheetBaseIR | None:
         return None
     if (
         plane != "XY"
-        or origin is not None
+        or (
+            origin is not None
+            and not (
+                len(origin) == 3
+                and all(type(value) in (int, float) and value == 0 for value in origin)
+            )
+        )
         or plane_offset is not None
         or operations
         or len(profiles) != 1
