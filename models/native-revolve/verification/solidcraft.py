@@ -13,13 +13,16 @@ from cad_verification import (
 
 HERE = Path(__file__).resolve().parent
 
+# SolidCraft 0.73.0 reports the raw parameter value in the declared deg unit.
+# Retain the same physical angles and independent volume expectations.
+
 VERIFICATION = SolidCraftVerification(
     verification_id="native-revolve",
     baseline=SolidCraftModelExpectation(
         body_count=1,
         body_envelopes=(BodyEnvelope((0, -4, -4), (10, 4, 4)),),
         bounds_tolerance=0.01,
-        parameters={"length": 10, "radius": 4, "sweep": math.tau},
+        parameters={"length": 10, "radius": 4, "sweep": 360.0},
         parameter_match="subset",
         named_bodies=(SolidCraftBodyExpectation(
             closed=True,
@@ -44,7 +47,7 @@ VERIFICATION = SolidCraftVerification(
             command_path=HERE / "change_geometry.json",
             expectation=SolidCraftModelExpectation(
                 body_count=1,
-                parameters={"length": 10, "radius": 5, "sweep": math.pi},
+                parameters={"length": 10, "radius": 5, "sweep": 180.0},
                 parameter_match="subset",
                 named_bodies=(SolidCraftBodyExpectation(
                     closed=True,
