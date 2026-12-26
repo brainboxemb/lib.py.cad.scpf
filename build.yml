@@ -1,8 +1,7 @@
 schema: 1
-branch: issue/1076-presentation-feature-identity
+branch: issue/1081-sheet-history
 modules: []
 library: true
-library_tests: all
-models: [configuration-child-feature, shifted-axis-revolve, appearance-color]
-api_probes: [configuration-installed-feature]
+models: [sheet-fold, sheet-perforate, sheet-edge-flange]
+api_probes: []
 tasks: [test]
