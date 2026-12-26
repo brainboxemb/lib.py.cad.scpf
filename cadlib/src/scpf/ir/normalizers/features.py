@@ -468,6 +468,14 @@ def _portable_pattern(shape: Shape) -> BodyIR | None:
             )
         for ref in refs:
             resolve_feature_ref(base, ref)
+        from ..sheet_metal import SheetBodyIR, SheetFeatureIR
+        if isinstance(base, SheetBodyIR) and isinstance(node, RectangularPatternIR):
+            try:
+                return SheetFeatureIR(feature=node)
+            except ValueError:
+                # The generic pattern remains valid body history, but only
+                # qualified sheet-cut repetitions preserve sheet identity.
+                pass
         return node
     except (TypeError, ValueError):
         return None
