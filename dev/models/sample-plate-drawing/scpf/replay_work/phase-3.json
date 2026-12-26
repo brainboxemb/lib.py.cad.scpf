@@ -3,16 +3,16 @@
     {
       "command": "drawing.open",
       "params": {
-        "drawing": "3dqyphp7g5t2t"
+        "drawing": "4ch09z1p2h36p"
       }
     },
     {
       "command": "drawing.sheet.set",
       "params": {
-        "sheet": "apscf23jsp0ja",
+        "sheet": "21q6sg06c80hc",
         "orientation": "landscape",
         "documents": {
-          "source": "dj5y91bw3x7hr",
+          "source": "fc6n8vs01sn0h",
           "component": 1
         },
         "title_block_overrides": {
@@ -57,7 +57,7 @@
     {
       "command": "drawing.view.standard",
       "params": {
-        "sheet": "apscf23jsp0ja",
+        "sheet": "21q6sg06c80hc",
         "iso": true,
         "gap_mm": 14.0,
         "scale": "1:1"
