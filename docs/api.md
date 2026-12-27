@@ -739,7 +739,13 @@ part.with_drawing(
 
 The compact block intentionally omits scale, document type/status, language,
 revision and department cells. Omit `title_block_style` when those richer
-built-in title-block fields are required.
+full ISO title-block fields are required. On SolidCraft 0.75, SCPF selects
+`iso-7200` for the standard full block to retain those fields. Custom templates
+keep their own block unless a style is explicitly requested.
+
+SolidCraft 0.75 leaves automatic mass and material cells empty if the model
+has no assigned physical material. Assign a real material with
+`with_material(...)` when the drawing needs a calculated mass.
 
 A normal SCPF build publishes three sibling drawing artifacts below
 `drawings/`:
