@@ -2,6 +2,6 @@ schema: 1
 branch: issue/1097-solidcraft-075-qualification
 modules: []
 library: true
-models: [sample-plate-drawing]
+models: all
 api_probes: []
 tasks: [test]
