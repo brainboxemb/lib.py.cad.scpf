@@ -12,7 +12,7 @@
     ],
     "created_bodies": [],
     "feature": 8,
-    "ms": 26.333577000000002,
+    "ms": 25.51944,
     "name": "Shell2",
     "removed_bodies": [],
     "warning": null
@@ -76,7 +76,7 @@
       "OvalSection"
     ],
     "feature": 12,
-    "ms": 4.217968,
+    "ms": 4.187308,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null

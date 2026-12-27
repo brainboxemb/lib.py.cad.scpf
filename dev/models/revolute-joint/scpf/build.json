@@ -5,6 +5,6 @@
   "id": "revolute-joint--scpf",
   "implementation": "scpf",
   "owner": "revolute-joint",
-  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.15",
+  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.16",
   "schema": 1
 }

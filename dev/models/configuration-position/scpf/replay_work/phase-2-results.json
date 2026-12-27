@@ -159,6 +159,7 @@
       {
         "id": 8,
         "name": "Below",
+        "unchecked": true,
         "values": {
           "param:plate_y": "0 mm",
           "param:plate_z": "-55 mm"
@@ -204,6 +205,7 @@
       {
         "id": 8,
         "name": "Below",
+        "unchecked": true,
         "values": {
           "param:plate_y": "0 mm",
           "param:plate_z": "-55 mm"
@@ -212,6 +214,7 @@
       {
         "id": 9,
         "name": "Service",
+        "unchecked": true,
         "values": {
           "param:plate_y": "25 mm",
           "param:plate_z": "0 mm"

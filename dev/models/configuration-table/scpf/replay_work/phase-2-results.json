@@ -160,6 +160,7 @@
       {
         "id": 4,
         "name": "Small",
+        "unchecked": true,
         "values": {
           "param:depth": "30 mm",
           "param:diameter": "4 mm",
@@ -233,6 +234,7 @@
       {
         "id": 4,
         "name": "Small",
+        "unchecked": true,
         "values": {
           "param:depth": "30 mm",
           "param:diameter": "4 mm",
@@ -245,6 +247,7 @@
       {
         "id": 5,
         "name": "Medium",
+        "unchecked": true,
         "values": {
           "param:depth": "40 mm",
           "param:diameter": "5 mm",
@@ -318,6 +321,7 @@
       {
         "id": 4,
         "name": "Small",
+        "unchecked": true,
         "values": {
           "param:depth": "30 mm",
           "param:diameter": "4 mm",
@@ -330,6 +334,7 @@
       {
         "id": 5,
         "name": "Medium",
+        "unchecked": true,
         "values": {
           "param:depth": "40 mm",
           "param:diameter": "5 mm",
@@ -342,6 +347,7 @@
       {
         "id": 6,
         "name": "Large",
+        "unchecked": true,
         "values": {
           "param:depth": "50 mm",
           "param:diameter": "6 mm",

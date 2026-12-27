@@ -5,6 +5,6 @@
   "id": "anchor-topology-mutation--scpf",
   "implementation": "scpf",
   "owner": "anchor-topology-mutation",
-  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.15",
+  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.16",
   "schema": 1
 }
