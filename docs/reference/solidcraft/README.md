@@ -12,6 +12,7 @@ docs/reference/solidcraft/
   0.57.0/
   0.61.0/
   0.73.0/
+  0.74.0/
   <future-version>/
 ```
 
@@ -27,6 +28,8 @@ The 0.57.0 registry, catalog, provenance and targeted `config.rule` contract are
 The 0.61.0 registry, catalog, provenance and targeted `config.rule` contract are imported byte-for-byte from [CAD reference capture #115](https://github.com/brainboxemb/tool.cad.reference/issues/115), released runtime v0.3.14, capture run 48755340248. The independent repository retains the complete typed contract collection.
 
 The 0.73.0 registry, catalog, provenance and targeted `config.rule` contract are imported byte-for-byte from [CAD reference capture #125](https://github.com/brainboxemb/tool.cad.reference/issues/125), released runtime v0.3.15, capture run 51953604469. The independent repository retains the complete typed contract collection.
+
+The 0.74.0 registry, catalog, provenance and targeted `config.rule` contract are imported byte-for-byte from [CAD reference capture #130](https://github.com/brainboxemb/tool.cad.reference/issues/130), released runtime v0.3.16, capture run 52065360800. The independent repository retains the complete typed contract collection.
 
 ## Canonical capture rule
 
