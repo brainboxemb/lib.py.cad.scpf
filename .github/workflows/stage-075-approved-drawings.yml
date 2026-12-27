@@ -1,0 +1,67 @@
+name: Stage approved SolidCraft 0.75 drawing baselines
+on:
+  pull_request:
+    branches: [dev]
+    paths:
+      - '.github/workflows/stage-075-approved-drawings.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  stage:
+    if: github.event.pull_request.head.ref == 'issue/1099-stage-approved-baselines' && github.event.pull_request.head.repo.full_name == github.repository
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: issue/1097-solidcraft-075-qualification
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: cad-qualification
+          run-id: 52141158353
+          github-token: ${{ github.token }}
+          path: evidence
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ./modules/verification
+      - name: Encode exactly the two approved drawing images
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = e884aebbb30c544fa8004dd531ec3351fecee4ac
+          python - <<'PY'
+          import json, pathlib
+          from cad_verification import encode_baseline, normalize_image
+          root = pathlib.Path("models/sample-plate-drawing/verification")
+          artifacts = pathlib.Path("evidence/models/sample-plate-drawing/scpf/drawings")
+          provenance = {
+              "approval": "approved",
+              "source_commit": "891c48ff1908457307de9f1bf6f3690d48486e8d",
+              "workflow_run": 52141158353,
+              "artifact_id": 17989315207,
+              "solidcraft_version": "0.75.0",
+              "runtime_version": "0.3.17",
+              "runtime_image": "ghcr.io/brainboxemb/cad-solidcraft@sha256:5007635c7046a9717a087c3b3a1e5ce0d61f99a496fc138fa16c8e72a98cc182",
+              "approval_issue": 1099,
+              "purpose": "Owner-approved intentional upstream #22084 policy: unassigned material and estimated mass are not printed. Full ISO and compact layout, model geometry and authored cells retained.",
+          }
+          for filename, image in (("drawing_visual.json", "Sample-Plate-Drawing.png"), ("compact_drawing_visual.json", "Compact-Sample-Plate-Drawing.png")):
+              path = root / filename
+              policy = json.loads(path.read_text())
+              payload = {"schema": 1, "approval": "approved", "source_commit": provenance["source_commit"], **encode_baseline(normalize_image(artifacts / image, *policy["normalized_size"]), encoding="zlib")}
+              (root / policy["baseline_payload"]).write_text(json.dumps(payload, indent=2) + "\n")
+              policy["baseline_provenance"] = provenance
+              path.write_text(json.dumps(policy, indent=2) + "\n")
+          PY
+          git add -- models/sample-plate-drawing/verification
+          test "$(git diff --cached --name-only | wc -l)" -eq 4
+          test -z "$(git diff --cached --name-only --diff-filter=ACDRTUXB)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "#1099 Apply owner-approved drawing baselines from reviewed artifact"
+          git push origin HEAD:refs/heads/issue/1097-solidcraft-075-qualification
