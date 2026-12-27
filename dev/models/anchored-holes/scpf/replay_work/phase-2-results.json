@@ -45,7 +45,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 7.457306,
+    "ms": 9.114258,
     "name": "Hole",
     "removed_bodies": [],
     "warning": null
@@ -59,7 +59,7 @@
     ],
     "created_bodies": [],
     "feature": 5,
-    "ms": 5.088649,
+    "ms": 5.824730000000001,
     "name": "RectangularPattern1",
     "removed_bodies": [],
     "warning": null
