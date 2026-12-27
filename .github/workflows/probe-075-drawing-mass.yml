@@ -1,0 +1,72 @@
+name: Probe SolidCraft 0.75 drawing mass cells
+on:
+  pull_request:
+    branches: [dev]
+    paths:
+      - '.github/workflows/probe-075-drawing-mass.yml'
+permissions:
+  contents: read
+  actions: read
+  packages: read
+jobs:
+  probe:
+    if: github.event.pull_request.head.ref == 'issue/1099-assigned-material-probe' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: cad-qualification
+          run-id: 52141158353
+          github-token: ${{ github.token }}
+          path: evidence
+      - name: Inspect retained sample drawing without changing source
+        run: |
+          set -euo pipefail
+          mkdir -p probe
+          cp evidence/models/sample-plate-drawing/scpf/model.sc probe/model.sc
+          cp evidence/models/sample-plate-drawing/scpf/drawings/Compact-Sample-Plate-Drawing.json probe/inspection.json
+          python - <<'PY'
+          import json, pathlib
+          root = pathlib.Path("probe")
+          inspection = json.loads((root / "inspection.json").read_text())
+          drawing = inspection["id"]
+          sheet = inspection["sheets"][0]
+          source = sheet["documents"]["source"]
+          component = sheet["documents"]["component"]
+          def cmd(command, **params):
+              return {"command": command, "params": params}
+          for label, assignment in (("saved", []), ("assigned-material", [cmd("material.create", name="Qualification material", density_g_cm3=1.29), cmd("material.assign", bodies=["SamplePlate"], material="Qualification material")])):
+              commands = [*assignment, cmd("drawing.open", drawing=drawing), cmd("drawing.inspect"), cmd("drawing.update"), cmd("drawing.inspect"), cmd("drawing.sheet.set", sheet=sheet["id"], documents={"source": source, "component": 0}), cmd("drawing.inspect"), cmd("drawing.sheet.set", sheet=sheet["id"], documents={"source": source, "component": component}), cmd("drawing.inspect"), cmd("drawing.close")]
+              (root / f"{label}.json").write_text(json.dumps({"commands": commands}))
+          PY
+          IMAGE=ghcr.io/brainboxemb/cad-solidcraft@sha256:5007635c7046a9717a087c3b3a1e5ce0d61f99a496fc138fa16c8e72a98cc182
+          docker pull "$IMAGE"
+          for label in saved assigned-material; do
+            docker run --rm --entrypoint solidcraft-cli -e SOLIDCRAFT_GPU=cpu -v "$PWD/probe:/probe" "$IMAGE" run "/probe/$label.json" --in /probe/model.sc --param-check strict --results --json-out "/probe/$label-results.json" --save "/probe/$label.sc" > "probe/$label.log" 2>&1
+            cat "probe/$label.log"
+          done
+          python - <<'PY'
+          import json, pathlib
+          root = pathlib.Path("probe")
+          def walk(value):
+              if isinstance(value, dict):
+                  if "title_block_cells" in value:
+                      print(json.dumps({"documents": value.get("documents"), "cells": [c for c in value["title_block_cells"] if c.get("name") in {"material", "mass"}]}))
+                  for item in value.values():
+                      walk(item)
+              elif isinstance(value, list):
+                  for item in value:
+                      walk(item)
+          for label in ("saved", "assigned-material"):
+              print(label)
+              path = root / f"{label}-results.json"
+              if path.exists():
+                  walk(json.loads(path.read_text()))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: drawing-mass-probe
+          path: probe
+          if-no-files-found: error
