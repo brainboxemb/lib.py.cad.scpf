@@ -10,12 +10,13 @@
   "max_changed_fraction": 0.0015,
   "baseline_provenance": {
     "approval": "approved",
-    "source_commit": "a19d52f4aea05a3c1a8a01f24c10d8a834ee2c60",
-    "workflow_run": 47777138829,
-    "solidcraft_version": "0.57.0",
-    "purpose": "Maintainer-accepted SolidCraft tangent-edge and ISO projection-symbol presentation; native geometry verified unchanged.",
-    "runtime_version": "0.3.13",
-    "artifact_id": 16041331235,
-    "approval_issue": 1047
+    "source_commit": "891c48ff1908457307de9f1bf6f3690d48486e8d",
+    "workflow_run": 52141158353,
+    "artifact_id": 17989315207,
+    "solidcraft_version": "0.75.0",
+    "runtime_version": "0.3.17",
+    "runtime_image": "ghcr.io/brainboxemb/cad-solidcraft@sha256:5007635c7046a9717a087c3b3a1e5ce0d61f99a496fc138fa16c8e72a98cc182",
+    "approval_issue": 1099,
+    "purpose": "Owner-approved intentional upstream #22084 policy: unassigned material and estimated mass are not printed. Full ISO and compact layout, model geometry and authored cells retained."
   }
 }
