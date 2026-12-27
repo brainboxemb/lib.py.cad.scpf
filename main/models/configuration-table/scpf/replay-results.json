@@ -32,7 +32,7 @@
       "ConfigurationPlate"
     ],
     "feature": 1,
-    "ms": 4.088732,
+    "ms": 3.41208,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -46,7 +46,7 @@
     ],
     "created_bodies": [],
     "feature": 2,
-    "ms": 9.01405,
+    "ms": 7.194637,
     "name": "Hole1",
     "removed_bodies": [],
     "warning": null
@@ -60,7 +60,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 8.191174,
+    "ms": 6.47221,
     "name": "Hole2",
     "removed_bodies": [],
     "warning": null
@@ -226,6 +226,7 @@
       {
         "id": 4,
         "name": "Small",
+        "unchecked": true,
         "values": {
           "param:depth": "30 mm",
           "param:diameter": "4 mm",
@@ -299,6 +300,7 @@
       {
         "id": 4,
         "name": "Small",
+        "unchecked": true,
         "values": {
           "param:depth": "30 mm",
           "param:diameter": "4 mm",
@@ -311,6 +313,7 @@
       {
         "id": 5,
         "name": "Medium",
+        "unchecked": true,
         "values": {
           "param:depth": "40 mm",
           "param:diameter": "5 mm",
@@ -384,6 +387,7 @@
       {
         "id": 4,
         "name": "Small",
+        "unchecked": true,
         "values": {
           "param:depth": "30 mm",
           "param:diameter": "4 mm",
@@ -396,6 +400,7 @@
       {
         "id": 5,
         "name": "Medium",
+        "unchecked": true,
         "values": {
           "param:depth": "40 mm",
           "param:diameter": "5 mm",
@@ -408,6 +413,7 @@
       {
         "id": 6,
         "name": "Large",
+        "unchecked": true,
         "values": {
           "param:depth": "50 mm",
           "param:diameter": "6 mm",

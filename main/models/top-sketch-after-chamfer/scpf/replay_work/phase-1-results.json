@@ -8,7 +8,7 @@
       "TopSketchAfterChamfer"
     ],
     "feature": 1,
-    "ms": 4.152418,
+    "ms": 3.4224759999999996,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -22,7 +22,7 @@
     ],
     "created_bodies": [],
     "feature": 2,
-    "ms": 21.134578,
+    "ms": 16.844814,
     "name": "Chamfer1",
     "picks": [
       {

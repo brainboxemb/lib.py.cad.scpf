@@ -32,7 +32,7 @@
       "ShiftedAxisRevolve"
     ],
     "feature": 1,
-    "ms": 4.1073200000000005,
+    "ms": 3.37096,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -104,7 +104,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 16.642453000000003,
+    "ms": 13.169505,
     "name": "Revolve1",
     "removed_bodies": [],
     "warning": null
@@ -210,6 +210,7 @@
       {
         "id": 5,
         "name": "Suppressed",
+        "unchecked": true,
         "values": {
           "suppress:Revolve1": "true"
         }

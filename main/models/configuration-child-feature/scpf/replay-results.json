@@ -21,7 +21,7 @@
       "FeatureCoupler"
     ],
     "feature": 3,
-    "ms": 3.917805,
+    "ms": 3.9552119999999995,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -35,7 +35,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 8.982764000000001,
+    "ms": 7.526267,
     "name": "Hole1",
     "removed_bodies": [],
     "warning": null
@@ -168,6 +168,7 @@
       {
         "id": 6,
         "name": "Small",
+        "unchecked": true,
         "values": {
           "param:coupler_width": "30 mm",
           "suppress:Hole1": "true"
@@ -205,6 +206,7 @@
       {
         "id": 6,
         "name": "Small",
+        "unchecked": true,
         "values": {
           "param:coupler_width": "30 mm",
           "suppress:Hole1": "true"
@@ -213,6 +215,7 @@
       {
         "id": 7,
         "name": "Medium",
+        "unchecked": true,
         "values": {
           "param:coupler_width": "40 mm",
           "suppress:Hole1": "true"
@@ -250,6 +253,7 @@
       {
         "id": 6,
         "name": "Small",
+        "unchecked": true,
         "values": {
           "param:coupler_width": "30 mm",
           "suppress:Hole1": "true"
@@ -258,6 +262,7 @@
       {
         "id": 7,
         "name": "Medium",
+        "unchecked": true,
         "values": {
           "param:coupler_width": "40 mm",
           "suppress:Hole1": "true"
@@ -266,6 +271,7 @@
       {
         "id": 8,
         "name": "Large",
+        "unchecked": true,
         "values": {
           "param:coupler_width": "40 mm",
           "suppress:Hole1": "false"

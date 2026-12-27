@@ -8,7 +8,7 @@
       "TopologyFaceBoundaryBox"
     ],
     "feature": 1,
-    "ms": 4.2756419999999995,
+    "ms": 3.3728920000000002,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -404,7 +404,7 @@
     ],
     "created_bodies": [],
     "feature": 2,
-    "ms": 18.412829,
+    "ms": 14.516014,
     "name": "Chamfer1",
     "picks": [
       {

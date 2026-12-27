@@ -100,6 +100,7 @@
       {
         "id": 5,
         "name": "Suppressed",
+        "unchecked": true,
         "values": {
           "suppress:Revolve1": "true"
         }

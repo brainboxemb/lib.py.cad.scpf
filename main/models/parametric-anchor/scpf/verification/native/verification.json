@@ -131,8 +131,8 @@
         {
           "kind": "file",
           "path": "saved_designs/base_width_80/model.sc",
-          "sha256": "9694883a07333a6f962ce9df73b8682d57c39fb2a82010273d0d962d3a80cd4a",
-          "size": 38645
+          "sha256": "551bf75f72ab692606ddad63141df258527d576a2628520cdb676a2b13e99633",
+          "size": 38643
         },
         {
           "kind": "file",

@@ -5,6 +5,6 @@
   "id": "hole-family--pybosl2",
   "implementation": "pybosl2",
   "owner": "hole-family",
-  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.15",
+  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.16",
   "schema": 1
 }
