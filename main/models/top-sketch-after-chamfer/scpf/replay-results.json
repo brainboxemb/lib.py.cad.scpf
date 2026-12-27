@@ -8,7 +8,7 @@
       "TopSketchAfterChamfer"
     ],
     "feature": 1,
-    "ms": 3.4224759999999996,
+    "ms": 3.366137,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -22,7 +22,7 @@
     ],
     "created_bodies": [],
     "feature": 2,
-    "ms": 16.844814,
+    "ms": 13.588419,
     "name": "Chamfer1",
     "picks": [
       {
@@ -348,7 +348,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 9.958461,
+    "ms": 8.849649,
     "name": "Top hole",
     "removed_bodies": [],
     "warning": null

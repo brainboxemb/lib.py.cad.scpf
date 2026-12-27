@@ -73,7 +73,7 @@
       "Board"
     ],
     "feature": 4,
-    "ms": 3.726445,
+    "ms": 3.670279,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null
@@ -110,7 +110,7 @@
       "RightMarker"
     ],
     "feature": 7,
-    "ms": 1.444434,
+    "ms": 1.205479,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -136,7 +136,7 @@
       "LeftMarker"
     ],
     "feature": 10,
-    "ms": 1.300872,
+    "ms": 1.1054380000000001,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null

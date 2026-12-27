@@ -40,7 +40,7 @@
       "FrameBlock"
     ],
     "feature": 5,
-    "ms": 3.40558,
+    "ms": 3.289112,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -65,7 +65,7 @@
       "Bracket"
     ],
     "feature": 8,
-    "ms": 1.3137610000000002,
+    "ms": 1.13978,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null

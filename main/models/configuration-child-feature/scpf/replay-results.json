@@ -21,7 +21,7 @@
       "FeatureCoupler"
     ],
     "feature": 3,
-    "ms": 3.9552119999999995,
+    "ms": 3.298366,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -35,7 +35,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 7.526267,
+    "ms": 6.3419039999999995,
     "name": "Hole1",
     "removed_bodies": [],
     "warning": null
