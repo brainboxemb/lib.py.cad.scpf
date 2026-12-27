@@ -8,6 +8,34 @@ by `scpf.version.TESTED_SOLIDCRAFT_VERSION`.
 
 ## [Unreleased]
 
+## [0.30.5] - 2026-12-27
+
+### Maintenance
+
+- Adopt released runtime v0.3.16 with SolidCraft 0.74.0 and synchronize the
+  independent native command reference (#1089).
+- Retain the existing SCPF modeling API and compiler behavior. No new CAD
+  feature development is introduced.
+
+### Qualification
+
+- Released-runtime adoption and product promotion: 513 library tests,
+  15 reference tests and 335 CAD verification stages, including 203 geometry,
+  68 native and 54 visual stages (PRs #1092 and #1093).
+- Full catalog candidate: 144 module tests and all 43 model variants
+  (run 52064286854). Historical bracket and rail failures reproduce on 0.74;
+  the existing catalog corrections remain necessary.
+
+### Known limitation
+
+- The Slot Family saved-design mutation still differs from its analytical
+  volume by +0.10667646235378925 mm³, against the strict 0.02 mm³ target
+  (run 52064249373). The owner requested release after disclosure.
+  The existing 0.11 mm³ acceptance applies only to this one assertion
+  for runtime 0.3.16 / SolidCraft 0.74.0, in addition to prior accepted
+  exact pairs. No analytical expectation or other tolerance changes.
+  The sketch-arc drift remains open in #1038.
+
 ## [0.30.4] - 2026-12-26
 
 ### Maintenance
