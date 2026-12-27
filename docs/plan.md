@@ -11,7 +11,7 @@ maintain competing branch-local plans.
 
 ## Accepted baseline
 
-The current released public product baseline is **v0.30.3**.
+The current released public product baseline is **v0.30.4**.
 
 The accepted baseline now includes:
 - 67 physical model owners, with SCPF primary per owner and historically real
@@ -207,9 +207,9 @@ The historical repository remains an archived A/B/provenance reference at
 
 ## Now
 
-Forge v0.30.3 is the released stable baseline. SCPF is in maintenance mode;
+Forge v0.30.4 is the released stable baseline. SCPF is in maintenance mode;
 new CAD API development takes place in CBPF. The current qualified CAD runtime
-is v0.3.14 with SolidCraft 0.61.0. Mitcad 0.86.0 is included in the runtime;
+is v0.3.15 with SolidCraft 0.73.0. Mitcad 0.86.0 is included in the runtime;
 this is not new SCPF Mitcad feature qualification.
 
 The normal product path now uses one frontend object model and one semantic
@@ -265,10 +265,10 @@ feature backlog is not active maintenance work unless explicitly selected.
    completed the missing `Sketch.revolve()` human/agent reference and coverage
    reporting plus the stale explicit +Z Boss coverage correction. The bounded
    current-surface Hole correction (#1029) shipped in v0.30.1. Runtime
-   maintenance remains the normal priority; v0.30.3 restores the contour-flange
-   recess fixture using the native face-local midpoint without moving the
-   physical bore. #73 remains open for live GUI transport qualification;
-   #1038 remains the bounded Slot Family saved-design numerical limitation.
+   maintenance remains the normal priority. v0.30.4 restores sheet continuation
+   and feature identity for catalog consumers and qualifies SolidCraft 0.73.0.
+   #73 remains open for live GUI transport qualification; #1038 remains the
+   bounded Slot Family saved-design numerical limitation.
    #1013 Coil remains design-only and paused. #999 separately
    owns the still-unqualified `Lip.attach()` rim placement contract; pattern
    follow-ups #694/#698 remain separate. Sweep/Loft/Pipe remain deferred until
