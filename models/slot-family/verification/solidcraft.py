@@ -77,19 +77,25 @@ MUTATED_SLOT_AREA_SUM = (
 )
 MUTATED_VOLUME = PLATE_VOLUME - 5.0 * MUTATED_SLOT_AREA_SUM
 
-# Release-specific, maintainer-accepted numerical limitation (#1038, #1047, #1057).
+# Release-specific, maintainer-accepted numerical limitation (#1038).
 # The independent analytical expectation remains unchanged. The saved-design
 # mutation repeatedly measures a +0.10667712143913377 mm³ deviation against
-# the 0.02 mm³ target; the cause remains unresolved. Bound the acceptance
-# to these exact published runtime pairs and this one check, not to other versions,
-# the baseline body, or any of the topology/parameter assertions.
+# the 0.02 mm³ target. The unchanged arc drift was reproduced on 0.74.0
+# in strict run 52064249373; owner approved this exact pair in runtime #58.
+# Acceptance applies only to these exact runtime pairs and this one check,
+# not other versions, the baseline body or topology/parameter assertions.
 MUTATED_VOLUME_STRICT_TOLERANCE = 0.02
 MUTATED_VOLUME_RELEASE_TOLERANCE = (
     0.11
     if (
         os.environ.get("CAD_RUNTIME_VERSION"),
         os.environ.get("SOLIDCRAFT_VERSION"),
-    ) in {("0.3.13", "0.57.0"), ("0.3.14", "0.61.0"), ("0.3.15", "0.73.0")}
+    ) in {
+        ("0.3.13", "0.57.0"),
+        ("0.3.14", "0.61.0"),
+        ("0.3.15", "0.73.0"),
+        ("0.3.16", "0.74.0"),
+    }
     else MUTATED_VOLUME_STRICT_TOLERANCE
 )
 
