@@ -8,6 +8,36 @@ by `scpf.version.TESTED_SOLIDCRAFT_VERSION`.
 
 ## [Unreleased]
 
+## [0.30.6] - 2026-12-28
+
+### Maintenance
+
+- Adopt released runtime v0.3.17 with SolidCraft 0.75.0 and synchronize the
+  independent native command reference (#1097).
+- Select the full native ISO 7200 title block for existing standard drawings.
+  Custom templates retain their own block unless a style is requested.
+  SolidCraft no longer displays estimated mass for unassigned material;
+  update the two approved drawing baselines without changing thresholds
+  (#1099). Explicitly assigned physical material still produces native mass.
+
+### Qualification
+
+- Released-runtime adoption and product promotion: 515 library tests,
+  15 reference tests and 335 CAD stages (203 geometry, 68 native,
+  54 visual, 10 other); PRs #1103 and #1105.
+- Full catalog candidate: 144 module tests and all 43 variants
+  (run 52141191256). Retain prior bracket and rail corrections.
+
+### Known limitation
+
+- The Slot Family saved-design mutation retains its +0.10667646235378925
+  mm³ deviation against the strict analytical target of 0.02 mm³
+  (run 52140498310). Owner-approved 0.11 mm³ acceptance applies solely
+  to this one assertion for runtime 0.3.17 / SolidCraft 0.75.0, in
+  addition to prior accepted exact pairs. Other tolerances and the
+  analytical expectation remain unchanged. Root cause remains open
+  in #1038.
+
 ## [0.30.5] - 2026-12-27
 
 ### Maintenance
