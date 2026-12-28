@@ -578,8 +578,21 @@ def _presentation_commands(
                 "component": component_ref,
             },
         }
-        if drawing.title_block_style is not None:
-            sheet_params["title_block"] = drawing.title_block_style
+        # SolidCraft 0.75 renamed the former full ISO block to iso-7200.
+        # Keep the 180 x 61 mm block for the existing SCPF full/default
+        # standard drawings. Leave a custom template's own block intact.
+        standard_templates = {
+            f"iso-a{size}-{kind}"
+            for size in range(5)
+            for kind in ("part", "assembly")
+        }
+        style = drawing.title_block_style
+        if style == "built-in" or (
+            style is None and drawing.template in standard_templates
+        ):
+            style = "iso-7200"
+        if style is not None:
+            sheet_params["title_block"] = style
         if drawing.title_block:
             sheet_params["title_block_overrides"] = dict(drawing.title_block)
         commands.append(_command("drawing.sheet.set", **sheet_params))

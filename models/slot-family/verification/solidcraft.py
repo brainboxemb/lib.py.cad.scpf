@@ -82,6 +82,8 @@ MUTATED_VOLUME = PLATE_VOLUME - 5.0 * MUTATED_SLOT_AREA_SUM
 # mutation repeatedly measures a +0.10667712143913377 mm³ deviation against
 # the 0.02 mm³ target. The unchanged arc drift was reproduced on 0.74.0
 # in strict run 52064249373; owner approved this exact pair in runtime #58.
+# 0.75.0 reproduced the same +0.10667646235378925 mm³ deviation in
+# strict run 52140498310; owner approved this exact pair in #1097.
 # Acceptance applies only to these exact runtime pairs and this one check,
 # not other versions, the baseline body or topology/parameter assertions.
 MUTATED_VOLUME_STRICT_TOLERANCE = 0.02
@@ -95,6 +97,7 @@ MUTATED_VOLUME_RELEASE_TOLERANCE = (
         ("0.3.14", "0.61.0"),
         ("0.3.15", "0.73.0"),
         ("0.3.16", "0.74.0"),
+        ("0.3.17", "0.75.0"),
     }
     else MUTATED_VOLUME_STRICT_TOLERANCE
 )

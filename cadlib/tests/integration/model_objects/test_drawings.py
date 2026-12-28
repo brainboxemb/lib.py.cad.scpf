@@ -78,6 +78,7 @@ class ComponentDrawingTests(unittest.TestCase):
             {
                 "sheet": "$drawing_1_sheet",
                 "orientation": "landscape",
+                "title_block": "iso-7200",
                 "documents": {
                     "source": "$drawing_1_source",
                     "component": "$component_1",
@@ -207,6 +208,37 @@ class ComponentDrawingTests(unittest.TestCase):
             if row["command"] == "drawing.sheet.set"
         )
         self.assertEqual(sheet["params"]["title_block"], "compact")
+
+    def test_full_title_block_retains_iso_cells(self):
+        panel = DrawingPanel()
+        document = compile_assembly(
+            panel.with_drawing(
+                title_block_style="built-in",
+                title_block={"identification_number": "DWG-001"},
+            ),
+            "Panel",
+        )
+        sheet = next(
+            row for row in document["commands"]
+            if row["command"] == "drawing.sheet.set"
+        )
+        self.assertEqual(sheet["params"]["title_block"], "iso-7200")
+        self.assertEqual(
+            sheet["params"]["title_block_overrides"],
+            {"identification_number": "DWG-001"},
+        )
+
+    def test_custom_template_keeps_its_own_title_block(self):
+        panel = DrawingPanel()
+        document = compile_assembly(
+            panel.with_drawing(template="custom.scdwgt"),
+            "Panel",
+        )
+        sheet = next(
+            row for row in document["commands"]
+            if row["command"] == "drawing.sheet.set"
+        )
+        self.assertNotIn("title_block", sheet["params"])
 
     def test_title_block_style_rejects_unknown_native_style(self):
         panel = DrawingPanel()
