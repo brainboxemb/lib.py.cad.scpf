@@ -57,6 +57,12 @@ revision and department cells. Use only title-block fields present in the
 compact block; keep richer revision/status presentation on the normal built-in
 title block when those cells are required.</p>
 
+<p>With SolidCraft 0.75, SCPF selects the native <code>iso-7200</code> full
+block for standard drawings. Custom templates keep their own block unless a
+style is explicitly requested. Automatic mass and material cells are empty
+when no physical material is assigned. Use <code>with_material(...)</code>
+when a calculated mass is needed; SCPF does not invent a material.</p>
+
 <h2 id="assembly-target">Document one component from an assembly</h2>
 
 <pre class="code-block"><code>assembly = left + right
