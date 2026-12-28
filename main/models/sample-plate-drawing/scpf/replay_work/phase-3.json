@@ -3,18 +3,19 @@
     {
       "command": "drawing.open",
       "params": {
-        "drawing": "ez3snsvq464w2"
+        "drawing": "fv0tgmr9zvfrr"
       }
     },
     {
       "command": "drawing.sheet.set",
       "params": {
-        "sheet": "f1vafv8fx94nt",
+        "sheet": "1xxn9xfd224v0",
         "orientation": "landscape",
         "documents": {
-          "source": "c5cbw0y0xe67b",
+          "source": "3vyxy5s5b9130",
           "component": 1
         },
+        "title_block": "iso-7200",
         "title_block_overrides": {
           "title": "Sample Plate",
           "identification_number": "SCPF-DWG-001",
@@ -57,7 +58,7 @@
     {
       "command": "drawing.view.standard",
       "params": {
-        "sheet": "f1vafv8fx94nt",
+        "sheet": "1xxn9xfd224v0",
         "iso": true,
         "gap_mm": 14.0,
         "scale": "1:1"

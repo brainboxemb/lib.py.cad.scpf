@@ -5,20 +5,20 @@
         {
           "kind": "file",
           "path": "actual.png",
-          "sha256": "e9c9fa6180db0904b018bf289fea929c0bab9ac5df88ef0c9bfb196318381167",
-          "size": 39142
+          "sha256": "37509959ae825998e9ecced648aaf6bd2de0103353dd7e8f7244122329c8eedf",
+          "size": 37831
         },
         {
           "kind": "file",
           "path": "approved-baseline.png",
-          "sha256": "675842c122c8d011d202bda584b04eee04b4520f6fd14d6eed902ea05b54142d",
-          "size": 5312
+          "sha256": "7fd189d1f92623364d6e96f13b4ec5f5eafbb71289bc3d870c60df4eb45291a8",
+          "size": 5248
         },
         {
           "kind": "file",
           "path": "diff.png",
-          "sha256": "9c0d159f105dd184bb0a39a329ac0d73adad38cac5b3c2cd6e1e0ad07a3b7149",
-          "size": 11478
+          "sha256": "79d9609f02d472ced9e97e1b78d3f96c26dfadcd95f76afb0a91cea9cf37ef3e",
+          "size": 11266
         }
       ],
       "error": null,
@@ -48,13 +48,14 @@
     "baseline_payload": "baselines/compact-drawing-sheet.json",
     "baseline_provenance": {
       "approval": "approved",
-      "approval_issue": 1047,
-      "artifact_id": 16041331235,
-      "purpose": "Maintainer-accepted SolidCraft tangent-edge and ISO projection-symbol presentation; native geometry verified unchanged.",
-      "runtime_version": "0.3.13",
-      "solidcraft_version": "0.57.0",
-      "source_commit": "a19d52f4aea05a3c1a8a01f24c10d8a834ee2c60",
-      "workflow_run": 47777138829
+      "approval_issue": 1099,
+      "artifact_id": 17989315207,
+      "purpose": "Owner-approved intentional upstream #22084 policy: unassigned material and estimated mass are not printed. Full ISO and compact layout, model geometry and authored cells retained.",
+      "runtime_image": "ghcr.io/brainboxemb/cad-solidcraft@sha256:5007635c7046a9717a087c3b3a1e5ce0d61f99a496fc138fa16c8e72a98cc182",
+      "runtime_version": "0.3.17",
+      "solidcraft_version": "0.75.0",
+      "source_commit": "891c48ff1908457307de9f1bf6f3690d48486e8d",
+      "workflow_run": 52141158353
     },
     "kind": "image-regression"
   },

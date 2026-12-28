@@ -148,8 +148,8 @@
             "tolerance_mm": 0.3
           },
           {
-            "actual_mm": 3.996971157135561,
-            "delta_mm": 0.003028842864439163,
+            "actual_mm": 3.9971241986719392,
+            "delta_mm": 0.0028758013280607564,
             "expected_mm": 4.0,
             "label": "three-point arc slot at z=0.5",
             "pass": true,
@@ -161,8 +161,8 @@
             "tolerance_mm": 0.3
           },
           {
-            "actual_mm": 3.9851741225611517,
-            "delta_mm": 0.014825877438848334,
+            "actual_mm": 3.986034181878762,
+            "delta_mm": 0.013965818121238094,
             "expected_mm": 4.0,
             "label": "three-point arc slot at z=2.5",
             "pass": true,
@@ -174,8 +174,8 @@
             "tolerance_mm": 0.3
           },
           {
-            "actual_mm": 3.995697928965894,
-            "delta_mm": 0.004302071034106181,
+            "actual_mm": 3.9958939200450656,
+            "delta_mm": 0.004106079954934394,
             "expected_mm": 4.0,
             "label": "three-point arc slot at z=4.5",
             "pass": true,
@@ -213,8 +213,8 @@
             "tolerance_mm": 0.3
           },
           {
-            "actual_mm": 3.9948196256263615,
-            "delta_mm": 0.005180374373638497,
+            "actual_mm": 3.9948196256263655,
+            "delta_mm": 0.0051803743736345,
             "expected_mm": 4.0,
             "label": "center arc slot at z=4.5",
             "pass": true,
@@ -227,8 +227,8 @@
           }
         ],
         "volume": {
-          "actual_mm3": 89538.44051273522,
-          "delta_mm3": 11.782517185652978,
+          "actual_mm3": 89538.23502176139,
+          "delta_mm3": 11.577026211816701,
           "expected_mm3": 89526.65799554957,
           "pass": true,
           "tolerance_mm3": 55.0

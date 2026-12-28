@@ -1,9 +1,11 @@
 [
   {
+    "alternate_unit": null,
+    "dates": "iso",
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "ez3snsvq464w2",
+    "id": "fv0tgmr9zvfrr",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
@@ -51,7 +53,7 @@
           "designer": "Forge",
           "hidden": false,
           "revision": "A",
-          "row": "1ywnqddwaqmd6"
+          "row": "a3hnaez5f9bss"
         }
       ],
       "tags": []
@@ -60,7 +62,7 @@
       {
         "documents": {
           "component": 1,
-          "source": "c5cbw0y0xe67b"
+          "source": "3vyxy5s5b9130"
         },
         "dpi": 300.0,
         "excluded": {
@@ -68,7 +70,11 @@
           "print": false
         },
         "filing_margin": false,
-        "id": "f1vafv8fx94nt",
+        "gdt": {
+          "datums": [],
+          "frames": []
+        },
+        "id": "1xxn9xfd224v0",
         "images": [],
         "line_group": null,
         "margins": {
@@ -94,7 +100,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 5.0,
                   "content": [
                     {
@@ -116,8 +122,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Title"
+                "text": {
+                  "message": "drawing.paper.cell.title"
+                }
               },
               "name": "title",
               "rect_mm": [
@@ -152,8 +161,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Identification number"
+                "text": {
+                  "message": "drawing.paper.cell.identification_number"
+                }
               },
               "name": "identification_number",
               "rect_mm": [
@@ -166,7 +178,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [
                     {
@@ -188,8 +200,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Created by"
+                "text": {
+                  "message": "drawing.paper.cell.created_by"
+                }
               },
               "name": "created_by",
               "rect_mm": [
@@ -202,7 +217,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [
                     {
@@ -224,8 +239,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Approved by"
+                "text": {
+                  "message": "drawing.paper.cell.approved_by"
+                }
               },
               "name": "approved_by",
               "rect_mm": [
@@ -260,8 +278,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Date of issue"
+                "text": {
+                  "message": "drawing.paper.cell.date_of_issue"
+                }
               },
               "name": "date_of_issue",
               "rect_mm": [
@@ -309,8 +330,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Sheet"
+                "text": {
+                  "message": "drawing.paper.cell.sheet"
+                }
               },
               "name": "sheet",
               "rect_mm": [
@@ -323,7 +347,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [
                     {
@@ -345,8 +369,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Material"
+                "text": {
+                  "message": "drawing.paper.cell.material"
+                }
               },
               "name": "material",
               "rect_mm": [
@@ -359,7 +386,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [
                     {
@@ -381,8 +408,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Finish"
+                "text": {
+                  "message": "drawing.paper.cell.finish"
+                }
               },
               "name": "finish",
               "rect_mm": [
@@ -417,8 +447,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Mass"
+                "text": {
+                  "message": "drawing.paper.cell.mass"
+                }
               },
               "name": "mass",
               "rect_mm": [
@@ -431,7 +464,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [
                     {
@@ -453,8 +486,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Legal owner"
+                "text": {
+                  "message": "drawing.paper.cell.legal_owner"
+                }
               },
               "name": "legal_owner",
               "rect_mm": [
@@ -467,7 +503,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 2.5,
                   "content": [],
                   "fit": {
@@ -478,8 +514,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "General tolerances"
+                "text": {
+                  "message": "drawing.paper.cell.general_tolerances"
+                }
               },
               "name": "general_tolerances",
               "rect_mm": [
@@ -492,8 +531,11 @@
             {
               "kind": "projection_symbol",
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Projection"
+                "text": {
+                  "message": "drawing.paper.cell.projection"
+                }
               },
               "name": "projection",
               "rect_mm": [
@@ -528,8 +570,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Scale"
+                "text": {
+                  "message": "drawing.paper.cell.scale"
+                }
               },
               "name": "scale",
               "rect_mm": [
@@ -542,7 +587,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [],
                   "fit": {
@@ -553,8 +598,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Document type"
+                "text": {
+                  "message": "drawing.paper.cell.document_type"
+                }
               },
               "name": "document_type",
               "rect_mm": [
@@ -567,7 +615,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [],
                   "fit": {
@@ -578,8 +626,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Document status"
+                "text": {
+                  "message": "drawing.paper.cell.document_status"
+                }
               },
               "name": "document_status",
               "rect_mm": [
@@ -614,8 +665,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Lang."
+                "text": {
+                  "message": "drawing.paper.cell.language"
+                }
               },
               "name": "language",
               "rect_mm": [
@@ -650,8 +704,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Revision"
+                "text": {
+                  "message": "drawing.paper.cell.revision"
+                }
               },
               "name": "revision",
               "rect_mm": [
@@ -686,8 +743,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Dimensions in"
+                "text": {
+                  "message": "drawing.paper.cell.units"
+                }
               },
               "name": "units",
               "rect_mm": [
@@ -700,7 +760,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [],
                   "fit": {
@@ -711,8 +771,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Department"
+                "text": {
+                  "message": "drawing.paper.cell.department"
+                }
               },
               "name": "department",
               "rect_mm": [
@@ -759,7 +822,7 @@
           {
             "name": "material",
             "text": "Qualification material",
-            "value": "Default"
+            "value": ""
           },
           {
             "name": "finish",
@@ -768,7 +831,7 @@
           },
           {
             "name": "mass",
-            "text": "0.04 kg"
+            "text": ""
           },
           {
             "name": "legal_owner",
@@ -824,9 +887,13 @@
         "title_block_overrides": {
           "department": "Engineering",
           "document_status": "Qualification",
-          "document_type": "Part drawing",
+          "document_type": {
+            "message": "drawing.paper.template.part_type"
+          },
           "finish": "As modelled",
-          "general_tolerances": "Unless stated: linear ±0.2 mm, angles ±0.5°. Break sharp edges 0.2 mm.",
+          "general_tolerances": {
+            "message": "drawing.paper.template.part_note"
+          },
           "identification_number": "SCPF-DWG-001",
           "material": "Qualification material",
           "title": "Sample Plate"
@@ -835,7 +902,7 @@
           {
             "balloons": [],
             "dimensions": [],
-            "id": "9he9n6dp3bbm1",
+            "id": "99easw13y0gct",
             "kind": "base",
             "label": "Front",
             "notes": []
@@ -843,39 +910,39 @@
           {
             "balloons": [],
             "dimensions": [],
-            "id": "00e3mb9r9g3xy",
+            "id": "4s2jvdcn3c4f1",
             "kind": "projected",
             "label": "Right of Front",
             "notes": [],
-            "parent": "9he9n6dp3bbm1",
+            "parent": "99easw13y0gct",
             "side": "right"
           },
           {
             "balloons": [],
             "dimensions": [],
-            "id": "24gsywc6k7d04",
-            "kind": "projected",
-            "label": "Above Front",
+            "id": "eyrtndps6dzf7",
+            "kind": "pictorial",
+            "label": "Pictorial above right of Front",
             "notes": [],
-            "parent": "9he9n6dp3bbm1",
-            "side": "above"
+            "parent": "99easw13y0gct",
+            "side": "above_right"
           },
           {
             "balloons": [],
             "dimensions": [],
-            "id": "5jwgdbnrvnbh9",
-            "kind": "pictorial",
-            "label": "Pictorial above right of Front",
+            "id": "fabbxasse1e2s",
+            "kind": "projected",
+            "label": "Above Front",
             "notes": [],
-            "parent": "9he9n6dp3bbm1",
-            "side": "above_right"
+            "parent": "99easw13y0gct",
+            "side": "above"
           }
         ]
       }
     ],
     "sources": [
       {
-        "id": "c5cbw0y0xe67b"
+        "id": "3vyxy5s5b9130"
       }
     ],
     "symbols": [],
@@ -893,25 +960,25 @@
       "source"
     ],
     "followers": [
-      "00e3mb9r9g3xy",
-      "24gsywc6k7d04",
-      "5jwgdbnrvnbh9"
+      "4s2jvdcn3c4f1",
+      "eyrtndps6dzf7",
+      "fabbxasse1e2s"
     ],
-    "view": "9he9n6dp3bbm1"
+    "view": "99easw13y0gct"
   },
   {
     "changed": [
       "source"
     ],
     "followers": [],
-    "view": "5jwgdbnrvnbh9"
+    "view": "eyrtndps6dzf7"
   },
   {
     "changed": [
       "place"
     ],
     "followers": [],
-    "view": "9he9n6dp3bbm1"
+    "view": "99easw13y0gct"
   },
   {
     "changed": [
@@ -919,7 +986,7 @@
       "label"
     ],
     "followers": [],
-    "view": "24gsywc6k7d04"
+    "view": "fabbxasse1e2s"
   },
   {
     "changed": [
@@ -927,7 +994,7 @@
       "label"
     ],
     "followers": [],
-    "view": "00e3mb9r9g3xy"
+    "view": "4s2jvdcn3c4f1"
   },
   {
     "changed": [
@@ -936,10 +1003,10 @@
       "place"
     ],
     "followers": [],
-    "view": "5jwgdbnrvnbh9"
+    "view": "eyrtndps6dzf7"
   },
   {
-    "dimension": "ah4nhwj4pcq69",
+    "dimension": "ew473fkypxj1r",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -1026,7 +1093,7 @@
     "measured_text": "80",
     "record": {
       "decimals": 0,
-      "id": "ah4nhwj4pcq69",
+      "id": "ew473fkypxj1r",
       "kind": {
         "faces": {
           "a": {
@@ -1050,16 +1117,16 @@
       },
       "offset_mm": 12.0,
       "text": "centred",
-      "view": "9he9n6dp3bbm1"
+      "view": "99easw13y0gct"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "80",
     "value": 80.0,
-    "view": "9he9n6dp3bbm1"
+    "view": "99easw13y0gct"
   },
   {
-    "dimension": "0wr0bv1qq8mdy",
+    "dimension": "7mn3cdd1pfdr6",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -1156,7 +1223,7 @@
     "measured_text": "8",
     "record": {
       "decimals": 0,
-      "id": "0wr0bv1qq8mdy",
+      "id": "7mn3cdd1pfdr6",
       "kind": {
         "faces": {
           "a": {
@@ -1180,16 +1247,16 @@
       },
       "offset_mm": 10.0,
       "text": "centred",
-      "view": "9he9n6dp3bbm1"
+      "view": "99easw13y0gct"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "8",
     "value": 8.0,
-    "view": "9he9n6dp3bbm1"
+    "view": "99easw13y0gct"
   },
   {
-    "dimension": "1p5ghhj53j3sq",
+    "dimension": "fg4a5fcn6p5gv",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -1276,7 +1343,7 @@
     "measured_text": "80",
     "record": {
       "decimals": 0,
-      "id": "1p5ghhj53j3sq",
+      "id": "fg4a5fcn6p5gv",
       "kind": {
         "faces": {
           "a": {
@@ -1300,16 +1367,16 @@
       },
       "offset_mm": 12.0,
       "text": "centred",
-      "view": "24gsywc6k7d04"
+      "view": "fabbxasse1e2s"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "80",
     "value": 80.0,
-    "view": "24gsywc6k7d04"
+    "view": "fabbxasse1e2s"
   },
   {
-    "dimension": "00gncv1dcp318",
+    "dimension": "8e98mphkghqmn",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -1396,7 +1463,7 @@
     "measured_text": "50",
     "record": {
       "decimals": 0,
-      "id": "00gncv1dcp318",
+      "id": "8e98mphkghqmn",
       "kind": {
         "faces": {
           "a": {
@@ -1420,16 +1487,16 @@
       },
       "offset_mm": 10.0,
       "text": "centred",
-      "view": "24gsywc6k7d04"
+      "view": "fabbxasse1e2s"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "50",
     "value": 50.0,
-    "view": "24gsywc6k7d04"
+    "view": "fabbxasse1e2s"
   },
   {
-    "dimension": "4rp7h8xq0cp8r",
+    "dimension": "1sna3rwrj8afq",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -1495,7 +1562,7 @@
     "measured_text": "⌀8",
     "record": {
       "decimals": 0,
-      "id": "4rp7h8xq0cp8r",
+      "id": "1sna3rwrj8afq",
       "kind": {
         "radial": {
           "diameter": true,
@@ -1517,16 +1584,16 @@
           26.0
         ]
       },
-      "view": "24gsywc6k7d04"
+      "view": "fabbxasse1e2s"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "2× ⌀8 THRU",
     "value": 7.999999999999997,
-    "view": "24gsywc6k7d04"
+    "view": "fabbxasse1e2s"
   },
   {
-    "dimension": "cp27mhh9z133k",
+    "dimension": "ffsg91gvrctxd",
     "exact": true,
     "first_end": "filled_arrow",
     "foreshortened": false,
@@ -1592,7 +1659,7 @@
     "measured_text": "⌀24",
     "record": {
       "decimals": 0,
-      "id": "cp27mhh9z133k",
+      "id": "ffsg91gvrctxd",
       "kind": {
         "radial": {
           "diameter": true,
@@ -1613,13 +1680,13 @@
           7.0
         ]
       },
-      "view": "24gsywc6k7d04"
+      "view": "fabbxasse1e2s"
     },
     "second_end": "filled_arrow",
     "status": "ok",
     "text": "⌀24",
     "value": 24.000000000000004,
-    "view": "24gsywc6k7d04"
+    "view": "fabbxasse1e2s"
   },
   {
     "align": "left",
@@ -1646,11 +1713,11 @@
         ]
       ]
     },
-    "note": "01jszdt3g6wak",
+    "note": "7jy7d9s7mfhfm",
     "record": {
       "align": "left",
       "anchor": {
-        "sheet": "f1vafv8fx94nt"
+        "sheet": "1xxn9xfd224v0"
       },
       "at": [
         156.0,
@@ -1662,7 +1729,7 @@
           "text": "NOTES\n1. ALL DIMENSIONS IN MM.\n2. BREAK SHARP EDGES."
         }
       ],
-      "id": "01jszdt3g6wak"
+      "id": "7jy7d9s7mfhfm"
     },
     "status": "ok",
     "text": "NOTES\n1. ALL DIMENSIONS IN MM.\n2. BREAK SHARP EDGES."
@@ -1763,7 +1830,7 @@
     },
     "kind": "pictorial",
     "linked": "partly",
-    "parent": "9he9n6dp3bbm1",
+    "parent": "99easw13y0gct",
     "place": {
       "at": [
         220.0,
@@ -1854,16 +1921,18 @@
         "value": "shaded"
       }
     },
-    "sheet": "f1vafv8fx94nt",
+    "sheet": "1xxn9xfd224v0",
     "side": "above_right",
-    "source": "c5cbw0y0xe67b",
-    "view": "5jwgdbnrvnbh9"
+    "source": "3vyxy5s5b9130",
+    "view": "eyrtndps6dzf7"
   },
   {
+    "alternate_unit": null,
+    "dates": "iso",
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "ez3snsvq464w2",
+    "id": "fv0tgmr9zvfrr",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
@@ -1911,7 +1980,7 @@
           "designer": "Forge",
           "hidden": false,
           "revision": "A",
-          "row": "1ywnqddwaqmd6"
+          "row": "a3hnaez5f9bss"
         }
       ],
       "tags": []
@@ -1920,7 +1989,7 @@
       {
         "documents": {
           "component": 1,
-          "source": "c5cbw0y0xe67b"
+          "source": "3vyxy5s5b9130"
         },
         "dpi": 300.0,
         "excluded": {
@@ -1928,7 +1997,11 @@
           "print": false
         },
         "filing_margin": false,
-        "id": "f1vafv8fx94nt",
+        "gdt": {
+          "datums": [],
+          "frames": []
+        },
+        "id": "1xxn9xfd224v0",
         "images": [],
         "line_group": null,
         "margins": {
@@ -1939,7 +2012,7 @@
         },
         "name": "Sheet 1",
         "notes": [
-          "01jszdt3g6wak"
+          "7jy7d9s7mfhfm"
         ],
         "orientation": "landscape",
         "revision_tags": [],
@@ -1956,7 +2029,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 5.0,
                   "content": [
                     {
@@ -1978,8 +2051,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Title"
+                "text": {
+                  "message": "drawing.paper.cell.title"
+                }
               },
               "name": "title",
               "rect_mm": [
@@ -2014,8 +2090,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Identification number"
+                "text": {
+                  "message": "drawing.paper.cell.identification_number"
+                }
               },
               "name": "identification_number",
               "rect_mm": [
@@ -2028,7 +2107,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [
                     {
@@ -2050,8 +2129,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Created by"
+                "text": {
+                  "message": "drawing.paper.cell.created_by"
+                }
               },
               "name": "created_by",
               "rect_mm": [
@@ -2064,7 +2146,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [
                     {
@@ -2086,8 +2168,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Approved by"
+                "text": {
+                  "message": "drawing.paper.cell.approved_by"
+                }
               },
               "name": "approved_by",
               "rect_mm": [
@@ -2122,8 +2207,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Date of issue"
+                "text": {
+                  "message": "drawing.paper.cell.date_of_issue"
+                }
               },
               "name": "date_of_issue",
               "rect_mm": [
@@ -2171,8 +2259,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Sheet"
+                "text": {
+                  "message": "drawing.paper.cell.sheet"
+                }
               },
               "name": "sheet",
               "rect_mm": [
@@ -2185,7 +2276,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [
                     {
@@ -2207,8 +2298,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Material"
+                "text": {
+                  "message": "drawing.paper.cell.material"
+                }
               },
               "name": "material",
               "rect_mm": [
@@ -2221,7 +2315,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [
                     {
@@ -2243,8 +2337,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Finish"
+                "text": {
+                  "message": "drawing.paper.cell.finish"
+                }
               },
               "name": "finish",
               "rect_mm": [
@@ -2279,8 +2376,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Mass"
+                "text": {
+                  "message": "drawing.paper.cell.mass"
+                }
               },
               "name": "mass",
               "rect_mm": [
@@ -2293,7 +2393,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [
                     {
@@ -2315,8 +2415,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Legal owner"
+                "text": {
+                  "message": "drawing.paper.cell.legal_owner"
+                }
               },
               "name": "legal_owner",
               "rect_mm": [
@@ -2329,7 +2432,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 2.5,
                   "content": [],
                   "fit": {
@@ -2340,8 +2443,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "General tolerances"
+                "text": {
+                  "message": "drawing.paper.cell.general_tolerances"
+                }
               },
               "name": "general_tolerances",
               "rect_mm": [
@@ -2354,8 +2460,11 @@
             {
               "kind": "projection_symbol",
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Projection"
+                "text": {
+                  "message": "drawing.paper.cell.projection"
+                }
               },
               "name": "projection",
               "rect_mm": [
@@ -2390,8 +2499,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Scale"
+                "text": {
+                  "message": "drawing.paper.cell.scale"
+                }
               },
               "name": "scale",
               "rect_mm": [
@@ -2404,7 +2516,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [],
                   "fit": {
@@ -2415,8 +2527,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Document type"
+                "text": {
+                  "message": "drawing.paper.cell.document_type"
+                }
               },
               "name": "document_type",
               "rect_mm": [
@@ -2429,7 +2544,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [],
                   "fit": {
@@ -2440,8 +2555,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Document status"
+                "text": {
+                  "message": "drawing.paper.cell.document_status"
+                }
               },
               "name": "document_status",
               "rect_mm": [
@@ -2476,8 +2594,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Lang."
+                "text": {
+                  "message": "drawing.paper.cell.language"
+                }
               },
               "name": "language",
               "rect_mm": [
@@ -2512,8 +2633,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Revision"
+                "text": {
+                  "message": "drawing.paper.cell.revision"
+                }
               },
               "name": "revision",
               "rect_mm": [
@@ -2548,8 +2672,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Dimensions in"
+                "text": {
+                  "message": "drawing.paper.cell.units"
+                }
               },
               "name": "units",
               "rect_mm": [
@@ -2562,7 +2689,7 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
                   "content": [],
                   "fit": {
@@ -2573,8 +2700,11 @@
                 }
               },
               "label": {
+                "align": "start",
                 "cap_mm": 2.5,
-                "text": "Department"
+                "text": {
+                  "message": "drawing.paper.cell.department"
+                }
               },
               "name": "department",
               "rect_mm": [
@@ -2621,7 +2751,7 @@
           {
             "name": "material",
             "text": "Qualification material",
-            "value": "Default"
+            "value": ""
           },
           {
             "name": "finish",
@@ -2630,7 +2760,7 @@
           },
           {
             "name": "mass",
-            "text": "0.04 kg"
+            "text": ""
           },
           {
             "name": "legal_owner",
@@ -2686,9 +2816,13 @@
         "title_block_overrides": {
           "department": "Engineering",
           "document_status": "Qualification",
-          "document_type": "Part drawing",
+          "document_type": {
+            "message": "drawing.paper.template.part_type"
+          },
           "finish": "As modelled",
-          "general_tolerances": "Unless stated: linear ±0.2 mm, angles ±0.5°. Break sharp edges 0.2 mm.",
+          "general_tolerances": {
+            "message": "drawing.paper.template.part_note"
+          },
           "identification_number": "SCPF-DWG-001",
           "material": "Qualification material",
           "title": "Sample Plate"
@@ -2697,10 +2831,10 @@
           {
             "balloons": [],
             "dimensions": [
-              "0wr0bv1qq8mdy",
-              "ah4nhwj4pcq69"
+              "7mn3cdd1pfdr6",
+              "ew473fkypxj1r"
             ],
-            "id": "9he9n6dp3bbm1",
+            "id": "99easw13y0gct",
             "kind": "base",
             "label": "Front",
             "notes": []
@@ -2708,44 +2842,44 @@
           {
             "balloons": [],
             "dimensions": [],
-            "id": "00e3mb9r9g3xy",
+            "id": "4s2jvdcn3c4f1",
             "kind": "projected",
             "label": "Right of Front",
             "notes": [],
-            "parent": "9he9n6dp3bbm1",
+            "parent": "99easw13y0gct",
             "side": "right"
           },
           {
             "balloons": [],
-            "dimensions": [
-              "00gncv1dcp318",
-              "1p5ghhj53j3sq",
-              "4rp7h8xq0cp8r",
-              "cp27mhh9z133k"
-            ],
-            "id": "24gsywc6k7d04",
-            "kind": "projected",
-            "label": "Above Front",
-            "notes": [],
-            "parent": "9he9n6dp3bbm1",
-            "side": "above"
-          },
-          {
-            "balloons": [],
             "dimensions": [],
-            "id": "5jwgdbnrvnbh9",
+            "id": "eyrtndps6dzf7",
             "kind": "pictorial",
             "label": "Pictorial above right of Front",
             "notes": [],
-            "parent": "9he9n6dp3bbm1",
+            "parent": "99easw13y0gct",
             "side": "above_right"
+          },
+          {
+            "balloons": [],
+            "dimensions": [
+              "1sna3rwrj8afq",
+              "8e98mphkghqmn",
+              "ffsg91gvrctxd",
+              "fg4a5fcn6p5gv"
+            ],
+            "id": "fabbxasse1e2s",
+            "kind": "projected",
+            "label": "Above Front",
+            "notes": [],
+            "parent": "99easw13y0gct",
+            "side": "above"
           }
         ]
       }
     ],
     "sources": [
       {
-        "id": "c5cbw0y0xe67b"
+        "id": "3vyxy5s5b9130"
       }
     ],
     "symbols": [],
@@ -2759,13 +2893,15 @@
     }
   },
   {
-    "closed": "ez3snsvq464w2"
+    "closed": "fv0tgmr9zvfrr"
   },
   {
+    "alternate_unit": null,
+    "dates": "iso",
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "5srm7rgrn86z9",
+    "id": "4zssqpq8bkgzm",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
@@ -2806,7 +2942,7 @@
       {
         "documents": {
           "component": 0,
-          "source": "2c3vmyz3t4ra2"
+          "source": "7vdy906aq8w1n"
         },
         "dpi": 300.0,
         "excluded": {
@@ -2814,7 +2950,11 @@
           "print": false
         },
         "filing_margin": false,
-        "id": "f1kd2x5ksnzm7",
+        "gdt": {
+          "datums": [],
+          "frames": []
+        },
+        "id": "br85b5wrg6nxy",
         "images": [],
         "line_group": null,
         "margins": {
@@ -2840,8 +2980,8 @@
             {
               "kind": {
                 "text": {
-                  "align": "left",
-                  "cap_mm": 5.0,
+                  "align": "start",
+                  "cap_mm": 3.5,
                   "content": [
                     {
                       "field": {
@@ -2849,71 +2989,105 @@
                           "decimals": null,
                           "unit": null
                         },
-                        "key": "name",
+                        "key": "title",
                         "source": "component"
                       }
                     }
                   ],
                   "fit": {
-                    "max_chars": 25,
-                    "wide_max_chars": 30,
-                    "wrap": false
-                  }
-                }
-              },
-              "label": {
-                "cap_mm": 2.5,
-                "text": "Title"
-              },
-              "name": "title",
-              "rect_mm": [
-                -180.0,
-                0.0,
-                -68.0,
-                14.0
-              ]
-            },
-            {
-              "kind": {
-                "text": {
-                  "align": "left",
-                  "cap_mm": 5.0,
-                  "content": [
-                    {
-                      "field": {
-                        "format": {
-                          "decimals": null,
-                          "unit": null
-                        },
-                        "key": "number",
-                        "source": "drawing"
-                      }
-                    }
-                  ],
-                  "fit": {
-                    "max_chars": 16,
+                    "max_chars": null,
                     "wide_max_chars": null,
                     "wrap": false
                   }
                 }
               },
               "label": {
-                "cap_mm": 2.5,
-                "text": "Identification number"
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.title"
+                }
               },
-              "name": "identification_number",
+              "name": "title",
               "rect_mm": [
-                -68.0,
+                -170.0,
                 0.0,
-                0.0,
-                14.0
+                -100.0,
+                10.0
               ]
             },
             {
               "kind": {
                 "text": {
-                  "align": "left",
+                  "align": "start",
                   "cap_mm": 3.5,
+                  "content": [
+                    {
+                      "field": {
+                        "format": {
+                          "decimals": null,
+                          "unit": null
+                        },
+                        "key": "file_name",
+                        "source": "drawing"
+                      }
+                    }
+                  ],
+                  "fit": {
+                    "max_chars": null,
+                    "wide_max_chars": null,
+                    "wrap": false
+                  }
+                }
+              },
+              "label": {
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.reference"
+                }
+              },
+              "name": "reference",
+              "rect_mm": [
+                -100.0,
+                0.0,
+                -30.0,
+                10.0
+              ]
+            },
+            {
+              "kind": {
+                "text": {
+                  "align": "start",
+                  "cap_mm": 2.5,
+                  "content": [],
+                  "fit": {
+                    "max_chars": 24,
+                    "wide_max_chars": null,
+                    "wrap": false
+                  }
+                }
+              },
+              "label": {
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.document_type"
+                }
+              },
+              "name": "document_type",
+              "rect_mm": [
+                -30.0,
+                0.0,
+                0.0,
+                10.0
+              ]
+            },
+            {
+              "kind": {
+                "text": {
+                  "align": "start",
+                  "cap_mm": 2.5,
                   "content": [
                     {
                       "field": {
@@ -2934,22 +3108,25 @@
                 }
               },
               "label": {
-                "cap_mm": 2.5,
-                "text": "Created by"
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.created_by"
+                }
               },
               "name": "created_by",
               "rect_mm": [
-                -180.0,
-                14.0,
-                -121.0,
-                24.0
+                -170.0,
+                10.0,
+                -120.0,
+                20.0
               ]
             },
             {
               "kind": {
                 "text": {
-                  "align": "left",
-                  "cap_mm": 3.5,
+                  "align": "start",
+                  "cap_mm": 2.5,
                   "content": [
                     {
                       "field": {
@@ -2970,22 +3147,25 @@
                 }
               },
               "label": {
-                "cap_mm": 2.5,
-                "text": "Approved by"
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.approved_by"
+                }
               },
               "name": "approved_by",
               "rect_mm": [
-                -121.0,
-                14.0,
-                -62.0,
-                24.0
+                -120.0,
+                10.0,
+                -70.0,
+                20.0
               ]
             },
             {
               "kind": {
                 "text": {
                   "align": "left",
-                  "cap_mm": 3.5,
+                  "cap_mm": 2.5,
                   "content": [
                     {
                       "field": {
@@ -2998,6 +3178,7 @@
                       }
                     }
                   ],
+                  "date_format": true,
                   "fit": {
                     "max_chars": 10,
                     "wide_max_chars": null,
@@ -3006,22 +3187,64 @@
                 }
               },
               "label": {
-                "cap_mm": 2.5,
-                "text": "Date of issue"
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.date_of_issue"
+                }
               },
               "name": "date_of_issue",
               "rect_mm": [
-                -62.0,
-                14.0,
-                -30.0,
-                24.0
+                -70.0,
+                10.0,
+                -40.0,
+                20.0
               ]
             },
             {
               "kind": {
                 "text": {
                   "align": "centre",
-                  "cap_mm": 3.5,
+                  "cap_mm": 2.5,
+                  "content": [
+                    {
+                      "field": {
+                        "format": {
+                          "decimals": null,
+                          "unit": null
+                        },
+                        "key": "language",
+                        "source": "drawing"
+                      }
+                    }
+                  ],
+                  "fit": {
+                    "max_chars": 5,
+                    "wide_max_chars": null,
+                    "wrap": false
+                  }
+                }
+              },
+              "label": {
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.language"
+                }
+              },
+              "name": "language",
+              "rect_mm": [
+                -40.0,
+                10.0,
+                -20.0,
+                20.0
+              ]
+            },
+            {
+              "kind": {
+                "text": {
+                  "align": "centre",
+                  "cap_mm": 2.5,
                   "content": [
                     {
                       "field": {
@@ -3055,22 +3278,25 @@
                 }
               },
               "label": {
-                "cap_mm": 2.5,
-                "text": "Sheet"
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.sheet"
+                }
               },
               "name": "sheet",
               "rect_mm": [
-                -30.0,
-                14.0,
+                -20.0,
+                10.0,
                 0.0,
-                24.0
+                20.0
               ]
             },
             {
               "kind": {
                 "text": {
-                  "align": "left",
-                  "cap_mm": 3.5,
+                  "align": "start",
+                  "cap_mm": 2.5,
                   "content": [
                     {
                       "field": {
@@ -3091,22 +3317,25 @@
                 }
               },
               "label": {
-                "cap_mm": 2.5,
-                "text": "Material"
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.material"
+                }
               },
               "name": "material",
               "rect_mm": [
-                -180.0,
-                24.0,
-                -100.0,
-                34.0
+                -170.0,
+                20.0,
+                -120.0,
+                30.0
               ]
             },
             {
               "kind": {
                 "text": {
-                  "align": "left",
-                  "cap_mm": 3.5,
+                  "align": "start",
+                  "cap_mm": 2.5,
                   "content": [
                     {
                       "field": {
@@ -3127,22 +3356,25 @@
                 }
               },
               "label": {
-                "cap_mm": 2.5,
-                "text": "Finish"
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.finish"
+                }
               },
               "name": "finish",
               "rect_mm": [
-                -100.0,
-                24.0,
-                -30.0,
-                34.0
+                -120.0,
+                20.0,
+                -70.0,
+                30.0
               ]
             },
             {
               "kind": {
                 "text": {
                   "align": "centre",
-                  "cap_mm": 3.5,
+                  "cap_mm": 2.5,
                   "content": [
                     {
                       "field": {
@@ -3163,97 +3395,25 @@
                 }
               },
               "label": {
-                "cap_mm": 2.5,
-                "text": "Mass"
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.mass"
+                }
               },
               "name": "mass",
               "rect_mm": [
-                -30.0,
-                24.0,
-                0.0,
-                34.0
-              ]
-            },
-            {
-              "kind": {
-                "text": {
-                  "align": "left",
-                  "cap_mm": 3.5,
-                  "content": [
-                    {
-                      "field": {
-                        "format": {
-                          "decimals": null,
-                          "unit": null
-                        },
-                        "key": "organization",
-                        "source": "drawing"
-                      }
-                    }
-                  ],
-                  "fit": {
-                    "max_chars": null,
-                    "wide_max_chars": null,
-                    "wrap": true
-                  }
-                }
-              },
-              "label": {
-                "cap_mm": 2.5,
-                "text": "Legal owner"
-              },
-              "name": "legal_owner",
-              "rect_mm": [
-                -180.0,
-                34.0,
-                -100.0,
-                49.0
-              ]
-            },
-            {
-              "kind": {
-                "text": {
-                  "align": "left",
-                  "cap_mm": 2.5,
-                  "content": [],
-                  "fit": {
-                    "max_chars": null,
-                    "wide_max_chars": null,
-                    "wrap": true
-                  }
-                }
-              },
-              "label": {
-                "cap_mm": 2.5,
-                "text": "General tolerances"
-              },
-              "name": "general_tolerances",
-              "rect_mm": [
-                -100.0,
-                34.0,
-                -30.0,
-                49.0
-              ]
-            },
-            {
-              "kind": "projection_symbol",
-              "label": {
-                "cap_mm": 2.5,
-                "text": "Projection"
-              },
-              "name": "projection",
-              "rect_mm": [
-                -30.0,
-                34.0,
-                0.0,
-                49.0
+                -70.0,
+                20.0,
+                -40.0,
+                30.0
               ]
             },
             {
               "kind": {
                 "text": {
                   "align": "centre",
-                  "cap_mm": 3.5,
+                  "cap_mm": 2.5,
                   "content": [
                     {
                       "field": {
@@ -3274,144 +3434,25 @@
                 }
               },
               "label": {
-                "cap_mm": 2.5,
-                "text": "Scale"
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.scale"
+                }
               },
               "name": "scale",
               "rect_mm": [
-                -180.0,
-                49.0,
-                -158.0,
-                61.0
-              ]
-            },
-            {
-              "kind": {
-                "text": {
-                  "align": "left",
-                  "cap_mm": 3.5,
-                  "content": [],
-                  "fit": {
-                    "max_chars": 24,
-                    "wide_max_chars": null,
-                    "wrap": false
-                  }
-                }
-              },
-              "label": {
-                "cap_mm": 2.5,
-                "text": "Document type"
-              },
-              "name": "document_type",
-              "rect_mm": [
-                -158.0,
-                49.0,
-                -116.0,
-                61.0
-              ]
-            },
-            {
-              "kind": {
-                "text": {
-                  "align": "left",
-                  "cap_mm": 3.5,
-                  "content": [],
-                  "fit": {
-                    "max_chars": 16,
-                    "wide_max_chars": null,
-                    "wrap": false
-                  }
-                }
-              },
-              "label": {
-                "cap_mm": 2.5,
-                "text": "Document status"
-              },
-              "name": "document_status",
-              "rect_mm": [
-                -116.0,
-                49.0,
-                -86.0,
-                61.0
+                -40.0,
+                20.0,
+                -20.0,
+                30.0
               ]
             },
             {
               "kind": {
                 "text": {
                   "align": "centre",
-                  "cap_mm": 3.5,
-                  "content": [
-                    {
-                      "field": {
-                        "format": {
-                          "decimals": null,
-                          "unit": null
-                        },
-                        "key": "language",
-                        "source": "drawing"
-                      }
-                    }
-                  ],
-                  "fit": {
-                    "max_chars": 5,
-                    "wide_max_chars": null,
-                    "wrap": false
-                  }
-                }
-              },
-              "label": {
-                "cap_mm": 2.5,
-                "text": "Lang."
-              },
-              "name": "language",
-              "rect_mm": [
-                -86.0,
-                49.0,
-                -68.0,
-                61.0
-              ]
-            },
-            {
-              "kind": {
-                "text": {
-                  "align": "centre",
-                  "cap_mm": 3.5,
-                  "content": [
-                    {
-                      "field": {
-                        "format": {
-                          "decimals": null,
-                          "unit": null
-                        },
-                        "key": "revision",
-                        "source": "revision"
-                      }
-                    }
-                  ],
-                  "fit": {
-                    "max_chars": 6,
-                    "wide_max_chars": null,
-                    "wrap": false
-                  }
-                }
-              },
-              "label": {
-                "cap_mm": 2.5,
-                "text": "Revision"
-              },
-              "name": "revision",
-              "rect_mm": [
-                -68.0,
-                49.0,
-                -48.0,
-                61.0
-              ]
-            },
-            {
-              "kind": {
-                "text": {
-                  "align": "centre",
-                  "cap_mm": 3.5,
+                  "cap_mm": 2.5,
                   "content": [
                     {
                       "field": {
@@ -3432,47 +3473,109 @@
                 }
               },
               "label": {
-                "cap_mm": 2.5,
-                "text": "Dimensions in"
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.units"
+                }
               },
               "name": "units",
               "rect_mm": [
-                -48.0,
-                49.0,
-                -22.0,
-                61.0
+                -20.0,
+                20.0,
+                0.0,
+                30.0
               ]
             },
             {
               "kind": {
                 "text": {
-                  "align": "left",
-                  "cap_mm": 3.5,
-                  "content": [],
+                  "align": "start",
+                  "cap_mm": 2.5,
+                  "content": [
+                    {
+                      "field": {
+                        "format": {
+                          "decimals": null,
+                          "unit": null
+                        },
+                        "key": "organization",
+                        "source": "drawing"
+                      }
+                    }
+                  ],
                   "fit": {
-                    "max_chars": 11,
+                    "max_chars": null,
                     "wide_max_chars": null,
-                    "wrap": false
+                    "wrap": true
                   }
                 }
               },
               "label": {
-                "cap_mm": 2.5,
-                "text": "Department"
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.legal_owner"
+                }
               },
-              "name": "department",
+              "name": "legal_owner",
               "rect_mm": [
-                -22.0,
-                49.0,
+                -170.0,
+                30.0,
+                -107.5,
+                45.0
+              ]
+            },
+            {
+              "kind": {
+                "text": {
+                  "align": "start",
+                  "cap_mm": 2.5,
+                  "content": [],
+                  "fit": {
+                    "max_chars": null,
+                    "wide_max_chars": null,
+                    "wrap": true
+                  }
+                }
+              },
+              "label": {
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.general_tolerances"
+                }
+              },
+              "name": "general_tolerances",
+              "rect_mm": [
+                -107.5,
+                30.0,
+                -40.0,
+                45.0
+              ]
+            },
+            {
+              "kind": "projection_symbol",
+              "label": {
+                "align": "start",
+                "cap_mm": 1.8,
+                "text": {
+                  "message": "drawing.paper.cell.projection"
+                }
+              },
+              "name": "projection",
+              "rect_mm": [
+                -40.0,
+                30.0,
                 0.0,
-                61.0
+                45.0
               ]
             }
           ],
           "outline_line_mm": 0.7,
           "size_mm": [
-            180.0,
-            61.0
+            170.0,
+            45.0
           ]
         },
         "title_block_cells": [
@@ -3481,8 +3584,13 @@
             "text": "phase-3"
           },
           {
-            "name": "identification_number",
+            "name": "reference",
             "text": "phase-3"
+          },
+          {
+            "name": "document_type",
+            "text": "Part drawing",
+            "value": ""
           },
           {
             "name": "created_by",
@@ -3497,12 +3605,16 @@
             "text": ""
           },
           {
+            "name": "language",
+            "text": "EN"
+          },
+          {
             "name": "sheet",
             "text": "1/1"
           },
           {
             "name": "material",
-            "text": "Default"
+            "text": ""
           },
           {
             "name": "finish",
@@ -3510,7 +3622,15 @@
           },
           {
             "name": "mass",
-            "text": "0.04 kg"
+            "text": ""
+          },
+          {
+            "name": "scale",
+            "text": ""
+          },
+          {
+            "name": "units",
+            "text": "mm"
           },
           {
             "name": "legal_owner",
@@ -3520,47 +3640,22 @@
             "name": "general_tolerances",
             "text": "Unless stated: linear ±0.2 mm, angles ±0.5°. Break sharp edges 0.2 mm.",
             "value": ""
-          },
-          {
-            "name": "scale",
-            "text": ""
-          },
-          {
-            "name": "document_type",
-            "text": "Part drawing",
-            "value": ""
-          },
-          {
-            "name": "document_status",
-            "text": ""
-          },
-          {
-            "name": "language",
-            "text": "EN"
-          },
-          {
-            "name": "revision",
-            "text": ""
-          },
-          {
-            "name": "units",
-            "text": "mm"
-          },
-          {
-            "name": "department",
-            "text": ""
           }
         ],
         "title_block_overrides": {
-          "document_type": "Part drawing",
-          "general_tolerances": "Unless stated: linear ±0.2 mm, angles ±0.5°. Break sharp edges 0.2 mm."
+          "document_type": {
+            "message": "drawing.paper.template.part_type"
+          },
+          "general_tolerances": {
+            "message": "drawing.paper.template.part_note"
+          }
         },
         "views": []
       }
     ],
     "sources": [
       {
-        "id": "2c3vmyz3t4ra2"
+        "id": "7vdy906aq8w1n"
       }
     ],
     "symbols": [],
