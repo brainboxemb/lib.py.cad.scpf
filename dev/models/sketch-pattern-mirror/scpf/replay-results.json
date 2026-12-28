@@ -38,7 +38,7 @@
       "SketchPatternMirror"
     ],
     "feature": 1,
-    "ms": 3.704646,
+    "ms": 3.946492,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -327,7 +327,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 35.665602,
+    "ms": 38.207304,
     "name": "Dog holes",
     "removed_bodies": [],
     "warning": null
@@ -1063,7 +1063,7 @@
     ],
     "created_bodies": [],
     "feature": 5,
-    "ms": 86.06143900000001,
+    "ms": 94.44957,
     "name": "Clamp slots",
     "removed_bodies": [],
     "warning": null

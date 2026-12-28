@@ -26,7 +26,7 @@
       "AttachedThroughAll"
     ],
     "feature": 1,
-    "ms": 3.743493,
+    "ms": 3.6928870000000003,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -223,7 +223,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 8.378749,
+    "ms": 8.671268,
     "name": "Through cut",
     "removed_bodies": [],
     "warning": null

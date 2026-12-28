@@ -15,7 +15,7 @@
       "RoundSection"
     ],
     "feature": 3,
-    "ms": 3.462873,
+    "ms": 3.721372,
     "name": "Cylinder1",
     "removed_bodies": [],
     "warning": null
@@ -189,7 +189,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 46.603249999999996,
+    "ms": 55.660703,
     "name": "Shell1",
     "removed_bodies": [],
     "warning": null
@@ -214,7 +214,7 @@
       "RectangularSection"
     ],
     "feature": 7,
-    "ms": 2.039747,
+    "ms": 2.118108,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -503,7 +503,7 @@
     ],
     "created_bodies": [],
     "feature": 8,
-    "ms": 30.676098999999997,
+    "ms": 32.736353,
     "name": "Shell2",
     "removed_bodies": [],
     "warning": null
@@ -567,7 +567,7 @@
       "OvalSection"
     ],
     "feature": 12,
-    "ms": 5.228293,
+    "ms": 5.762829,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null
@@ -717,7 +717,7 @@
     ],
     "created_bodies": [],
     "feature": 13,
-    "ms": 556.014496,
+    "ms": 613.5304219999999,
     "name": "Shell3",
     "removed_bodies": [],
     "warning": null

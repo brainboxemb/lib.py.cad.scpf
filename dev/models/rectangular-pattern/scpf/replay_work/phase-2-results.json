@@ -76,7 +76,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 14.880588,
+    "ms": 15.525106000000001,
     "name": "Slot",
     "removed_bodies": [],
     "warning": null
@@ -90,7 +90,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 37.964228000000006,
+    "ms": 42.043355,
     "name": "RectangularPattern1",
     "removed_bodies": [],
     "warning": null
