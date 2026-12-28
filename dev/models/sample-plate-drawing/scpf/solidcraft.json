@@ -302,6 +302,7 @@
         },
         "orientation": "landscape",
         "sheet": "$drawing_1_sheet",
+        "title_block": "iso-7200",
         "title_block_overrides": {
           "department": "Engineering",
           "document_status": "Qualification",

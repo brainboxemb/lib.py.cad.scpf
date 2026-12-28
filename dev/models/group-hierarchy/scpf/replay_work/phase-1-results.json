@@ -22,7 +22,7 @@
       "Panel"
     ],
     "feature": 5,
-    "ms": 4.1007,
+    "ms": 3.6431340000000003,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -51,7 +51,7 @@
       "Frame"
     ],
     "feature": 9,
-    "ms": 1.853273,
+    "ms": 1.814413,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null

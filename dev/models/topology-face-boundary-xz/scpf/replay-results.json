@@ -54,7 +54,7 @@
       "TopologyFaceBoundaryXz"
     ],
     "feature": 2,
-    "ms": 4.370017000000001,
+    "ms": 4.017737,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null
@@ -832,7 +832,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 20.196463,
+    "ms": 21.638284000000002,
     "name": "Chamfer1",
     "picks": [
       {

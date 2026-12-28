@@ -5,20 +5,20 @@
         {
           "kind": "file",
           "path": "actual.png",
-          "sha256": "2c991b0a7dd288b83c99a2438181c5d758c9f4037543c1b0b88d6b05eb15baae",
-          "size": 57779
+          "sha256": "62b74b6082a21d09bdb069213ab4635a96a487dd0dfe2ca1e4cc2e09966a29d1",
+          "size": 57203
         },
         {
           "kind": "file",
           "path": "approved-baseline.png",
-          "sha256": "1549e21ab7891097126033dfbc878fcb7dec3d1b506ec6ec0dd00e006ba9f185",
-          "size": 6985
+          "sha256": "26f46df1cd7759022883bd4db5da6197fe82c09a31af2b809db851616822cf56",
+          "size": 6946
         },
         {
           "kind": "file",
           "path": "diff.png",
-          "sha256": "1b9c0b7df62d9796cbcfe65e8c3dabf88871632464f6a3868b707c5797798de1",
-          "size": 15315
+          "sha256": "4c26b54b7dd90b913342ffe916b4930177773a34ad4cfb4e65c6646e08881c66",
+          "size": 14890
         }
       ],
       "error": null,
@@ -30,11 +30,11 @@
         "goal_image": null,
         "overlay_image": null,
         "regression": {
-          "changed_pixel_fraction": 0.001225,
+          "changed_pixel_fraction": 0.0,
           "changed_pixel_threshold": 12,
           "max_changed_fraction": 0.0015,
           "max_mean_difference": 0.08,
-          "mean_absolute_difference": 0.047679,
+          "mean_absolute_difference": 0.0,
           "pass": true
         }
       },
@@ -48,13 +48,14 @@
     "baseline_payload": "baselines/drawing-sheet.json",
     "baseline_provenance": {
       "approval": "approved",
-      "approval_issue": 1057,
-      "artifact_id": 16504646374,
-      "purpose": "Maintainer-accepted upstream full title-block units cell (SolidCraft #26748); native geometry and model views unchanged.",
-      "runtime_version": "0.3.14",
-      "solidcraft_version": "0.61.0",
-      "source_commit": "aaf19a8c7e554ca5f54be545269f47a452e0fd23",
-      "workflow_run": 48752708081
+      "approval_issue": 1099,
+      "artifact_id": 17989315207,
+      "purpose": "Owner-approved intentional upstream #22084 policy: unassigned material and estimated mass are not printed. Full ISO and compact layout, model geometry and authored cells retained.",
+      "runtime_image": "ghcr.io/brainboxemb/cad-solidcraft@sha256:5007635c7046a9717a087c3b3a1e5ce0d61f99a496fc138fa16c8e72a98cc182",
+      "runtime_version": "0.3.17",
+      "solidcraft_version": "0.75.0",
+      "source_commit": "891c48ff1908457307de9f1bf6f3690d48486e8d",
+      "workflow_run": 52141158353
     },
     "kind": "image-regression"
   },

@@ -31,8 +31,8 @@
         },
         "surface_distance_probes": [
           {
-            "actual_mm": 1.8412752410550917,
-            "delta_mm": 0.008724758944908428,
+            "actual_mm": 1.8406281323732512,
+            "delta_mm": 0.009371867626748909,
             "expected_mm": 1.85,
             "label": "center of stepped through cut",
             "pass": true,
@@ -45,8 +45,8 @@
           }
         ],
         "volume": {
-          "actual_mm3": 18911.94288797952,
-          "delta_mm3": 0.906580256709276,
+          "actual_mm3": 18911.95477358323,
+          "delta_mm3": 0.918465860420838,
           "expected_mm3": 18911.03630772281,
           "pass": true,
           "tolerance_mm3": 6.0

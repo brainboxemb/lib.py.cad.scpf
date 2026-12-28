@@ -21,7 +21,7 @@
       "Parent"
     ],
     "feature": 3,
-    "ms": 3.989383,
+    "ms": 3.6467959999999997,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -50,7 +50,7 @@
       "Marker"
     ],
     "feature": 7,
-    "ms": 1.613412,
+    "ms": 1.827051,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null

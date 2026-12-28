@@ -100,7 +100,8 @@
           "source": "$drawing_1_source"
         },
         "orientation": "landscape",
-        "sheet": "$drawing_1_sheet"
+        "sheet": "$drawing_1_sheet",
+        "title_block": "iso-7200"
       }
     },
     {

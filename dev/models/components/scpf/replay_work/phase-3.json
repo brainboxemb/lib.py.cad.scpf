@@ -3,13 +3,13 @@
     {
       "command": "drawing.open",
       "params": {
-        "drawing": "cjm2fnngz16yd"
+        "drawing": "7za5wf9qmwf27"
       }
     },
     {
       "command": "drawing.view.edit",
       "params": {
-        "view": "djm1wb32rdh32",
+        "view": "38b0n0bjm2hb4",
         "set": {
           "source": {
             "occurrences": [
@@ -24,7 +24,7 @@
     {
       "command": "drawing.view.edit",
       "params": {
-        "view": "2zwv8nxn7y558",
+        "view": "07z23s731efse",
         "set": {
           "source": {
             "occurrences": [
