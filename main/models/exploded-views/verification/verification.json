@@ -135,8 +135,8 @@
         {
           "kind": "file",
           "path": "saved_designs/show_automatic/model.sc",
-          "sha256": "a87a541879264b949e4a4843baa30b6c0618034ed0cccbcccec0bc12d98ecf89",
-          "size": 3173
+          "sha256": "5949160c7c6b18b79a7493361d7760ceaa347d84fa03d26e4ca5f0814d3e3050",
+          "size": 3174
         },
         {
           "kind": "file",
@@ -271,8 +271,8 @@
         {
           "kind": "file",
           "path": "saved_designs/show_instructions_then_assembled/model.sc",
-          "sha256": "2524e8fa34f2b339275fdea5e86e591ac162205315393bab4e8d1472505d1adb",
-          "size": 39069
+          "sha256": "656671fc4a3af05c362ff845a48520f84682b4cde879e49ece5fa42f3ab624a9",
+          "size": 39070
         },
         {
           "kind": "file",

@@ -114,7 +114,8 @@
         "E{F1:side1|F1:side2}",
         "E{F1:side2|F1:side3}"
       ],
-      "radius": "d4"
+      "radius": "d4",
+      "narrow_face_ride": "middle_line"
     },
     {
       "uid": "F3",

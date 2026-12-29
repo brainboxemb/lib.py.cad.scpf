@@ -5,6 +5,6 @@
   "id": "primitive-csg--pythonscad",
   "implementation": "pythonscad",
   "owner": "primitive-csg",
-  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.17",
+  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.18",
   "schema": 1
 }

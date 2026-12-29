@@ -11,7 +11,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 36.725066,
+    "ms": 54.879642,
     "name": "Shell1",
     "removed_bodies": [],
     "warning": null
@@ -36,7 +36,7 @@
       "RectangularSection"
     ],
     "feature": 7,
-    "ms": 1.611815,
+    "ms": 1.874749,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null

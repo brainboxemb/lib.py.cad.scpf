@@ -33,7 +33,7 @@
       "FrameBlock"
     ],
     "feature": 3,
-    "ms": 3.013442,
+    "ms": 3.691579,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -47,7 +47,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 11.805843,
+    "ms": 15.093095000000002,
     "name": "Fillet1",
     "picks": [
       {
@@ -174,7 +174,7 @@
       "LProfile"
     ],
     "feature": 8,
-    "ms": 1.866364,
+    "ms": 2.3404849999999997,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null

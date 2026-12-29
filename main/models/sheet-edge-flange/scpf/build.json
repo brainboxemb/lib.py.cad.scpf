@@ -5,6 +5,6 @@
   "id": "sheet-edge-flange--scpf",
   "implementation": "scpf",
   "owner": "sheet-edge-flange",
-  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.17",
+  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.18",
   "schema": 1
 }

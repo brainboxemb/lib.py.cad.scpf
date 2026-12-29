@@ -5,6 +5,6 @@
   "id": "asymmetric-chamfer--scpf",
   "implementation": "scpf",
   "owner": "asymmetric-chamfer",
-  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.17",
+  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.18",
   "schema": 1
 }
