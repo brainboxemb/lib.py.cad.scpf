@@ -32,7 +32,7 @@
       "ShiftedAxisRevolve"
     ],
     "feature": 1,
-    "ms": 3.691921,
+    "ms": 2.84934,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -104,7 +104,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 15.766732,
+    "ms": 11.726796,
     "name": "Revolve1",
     "removed_bodies": [],
     "warning": null

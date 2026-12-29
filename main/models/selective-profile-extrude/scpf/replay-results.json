@@ -20,7 +20,7 @@
       "SelectiveProfileExtrude"
     ],
     "feature": 1,
-    "ms": 3.685959,
+    "ms": 2.904392,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -259,7 +259,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 18.872301,
+    "ms": 13.79465,
     "name": "Selected holes",
     "removed_bodies": [],
     "warning": null
