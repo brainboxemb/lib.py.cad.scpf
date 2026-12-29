@@ -8,6 +8,20 @@ by `scpf.version.TESTED_SOLIDCRAFT_VERSION`.
 
 ## [Unreleased]
 
+## [0.30.8] - 2026-12-29
+
+### Maintenance
+
+- Adopt runtime v0.3.19 with SolidCraft 0.77.0 and Mitcad 0.98.0. Update the native SolidCraft reference (#1117).
+
+### Qualification
+
+- SCPF passed 515 Python tests and 335 CAD stages with the approved Slot Family tolerance (52542316087). The catalog candidate passed 144 module tests and all 43 model variants (52541470972).
+
+### Known limitation
+
+- The Slot Family saved-design mutation reproduced a +0.106676 mm³ deviation against the 0.02 mm³ analytical limit. The approved 0.11 mm³ limit also applies to this assertion for runtime v0.3.19 with SolidCraft 0.77.0 (#1038).
+
 ## [0.30.7] - 2026-12-29
 
 ### Maintenance
