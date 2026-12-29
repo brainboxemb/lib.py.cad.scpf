@@ -8,6 +8,32 @@ by `scpf.version.TESTED_SOLIDCRAFT_VERSION`.
 
 ## [Unreleased]
 
+## [0.30.7] - 2026-12-29
+
+### Maintenance
+
+- Adopt released runtime v0.3.18 with SolidCraft 0.76.0 and Mitcad
+  0.98.0; synchronize the retained SolidCraft reference (#1109).
+- No public API or model geometry changes.
+
+### Qualification
+
+- Released-runtime adoption #1112: 515 library tests, 15 reference
+  tests and 335 CAD stages (203 geometry, 68 native, 54 visual,
+  10 other); permanent DEV and promotion #1113 passed.
+- Full catalog candidate: 144 module tests and all 43 variants
+  (run 52507656399). Retain prior bracket and rail corrections.
+
+### Known limitation
+
+- The Slot Family saved-design mutation retains its +0.10667646235378925
+  mm³ deviation against the strict analytical target of 0.02 mm³
+  (run 52507954504). Owner-approved 0.11 mm³ acceptance applies solely
+  to this one assertion for runtime 0.3.18 / SolidCraft 0.76.0, in
+  addition to prior accepted exact pairs. All other tolerances and the
+  analytical expectation remain unchanged. Root cause remains open
+  in #1038.
+
 ## [0.30.6] - 2026-12-28
 
 ### Maintenance
