@@ -1,6 +1,6 @@
 schema: 1
-branch: issue/1109-adopt-076
-modules: [solidcraft-reference]
+branch: issue/1117-solidcraft-077-qualification
+modules: []
 library: true
 models: all
 api_probes: []
