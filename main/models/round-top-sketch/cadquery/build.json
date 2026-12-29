@@ -5,6 +5,6 @@
   "id": "round-top-sketch--cadquery",
   "implementation": "cadquery",
   "owner": "round-top-sketch",
-  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.18",
+  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.19",
   "schema": 1
 }

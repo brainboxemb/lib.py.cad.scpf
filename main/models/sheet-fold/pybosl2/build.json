@@ -5,6 +5,6 @@
   "id": "sheet-fold--pybosl2",
   "implementation": "pybosl2",
   "owner": "sheet-fold",
-  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.18",
+  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.19",
   "schema": 1
 }

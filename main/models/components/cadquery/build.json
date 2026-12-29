@@ -5,6 +5,6 @@
   "id": "components--cadquery",
   "implementation": "cadquery",
   "owner": "components",
-  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.18",
+  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.19",
   "schema": 1
 }
