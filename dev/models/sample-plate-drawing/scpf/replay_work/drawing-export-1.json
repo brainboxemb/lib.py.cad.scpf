@@ -3,7 +3,7 @@
     {
       "command": "drawing.open",
       "params": {
-        "drawing": "12hmfh80t78pm"
+        "drawing": "0bp62bnmyv7dq"
       }
     },
     {
@@ -16,7 +16,7 @@
     {
       "command": "drawing.export",
       "params": {
-        "sheet": "9h3cvpxq2wyxb",
+        "sheet": "5wdd5jzdqcbv6",
         "format": "png",
         "path": "/output/models/sample-plate-drawing/scpf/drawings/Sample-Plate-Drawing.png",
         "dpi": 144

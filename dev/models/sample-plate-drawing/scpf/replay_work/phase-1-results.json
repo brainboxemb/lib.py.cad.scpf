@@ -83,7 +83,7 @@
       "SamplePlate"
     ],
     "feature": 4,
-    "ms": 3.405881,
+    "ms": 3.167168,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null
@@ -97,7 +97,7 @@
     ],
     "created_bodies": [],
     "feature": 5,
-    "ms": 13.726604,
+    "ms": 12.621142,
     "name": "Fillet1",
     "picks": [
       {
