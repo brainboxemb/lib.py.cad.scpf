@@ -106,8 +106,8 @@
         {
           "kind": "file",
           "path": "saved_designs/small/model.sc",
-          "sha256": "343d65a11b651cbe0c2047afb909bbc6c114bc4ecae99e32c2f5adc42f3d2ba1",
-          "size": 28099
+          "sha256": "58064f010fbc3e78f35403d62671cdac3145e2b86854fa1bb414b4fe73e6fca1",
+          "size": 28106
         },
         {
           "kind": "file",
@@ -213,8 +213,8 @@
         {
           "kind": "file",
           "path": "saved_designs/large/model.sc",
-          "sha256": "1486237f4417b222d136cc1cf83e8c643975e7008e6662e0a6be9220d9196f32",
-          "size": 33275
+          "sha256": "d96208dcd3f8eb1ab381da6e676aae643bdab220c37119ba8e3ca5216f9b841c",
+          "size": 33280
         },
         {
           "kind": "file",

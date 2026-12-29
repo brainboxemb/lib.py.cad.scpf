@@ -27,7 +27,7 @@
       "Board"
     ],
     "feature": 3,
-    "ms": 3.716952,
+    "ms": 3.334097,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -52,7 +52,7 @@
       "Marker"
     ],
     "feature": 6,
-    "ms": 1.667408,
+    "ms": 1.186503,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null

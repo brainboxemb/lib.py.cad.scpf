@@ -179,8 +179,8 @@
         {
           "kind": "file",
           "path": "saved_designs/parametric_slots/model.sc",
-          "sha256": "905dbd6ea99730d76d94d1db11142b7c7715dd0fdaae82b59bcadb941ab005a0",
-          "size": 63662
+          "sha256": "b84305bef9cb2d0fc4d2e2ad9dc5147822df1095a0521e63e2b330e7b7319c74",
+          "size": 63660
         },
         {
           "kind": "file",

@@ -5,6 +5,6 @@
   "id": "repeated-parent-attachments--build123d",
   "implementation": "build123d",
   "owner": "repeated-parent-attachments",
-  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.17",
+  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.18",
   "schema": 1
 }

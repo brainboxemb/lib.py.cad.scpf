@@ -5,6 +5,6 @@
   "id": "parametric-attach--cadquery",
   "implementation": "cadquery",
   "owner": "parametric-attach",
-  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.17",
+  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.18",
   "schema": 1
 }

@@ -5,6 +5,6 @@
   "id": "anchored-holes--pybosl2",
   "implementation": "pybosl2",
   "owner": "anchored-holes",
-  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.17",
+  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.18",
   "schema": 1
 }

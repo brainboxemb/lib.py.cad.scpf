@@ -80,7 +80,7 @@
       "RoundedRectangleSketch"
     ],
     "feature": 1,
-    "ms": 3.857795,
+    "ms": 3.310162,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -353,7 +353,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 18.166448000000003,
+    "ms": 13.557414999999999,
     "name": "Rounded pad",
     "removed_bodies": [],
     "warning": null
@@ -435,7 +435,7 @@
     ],
     "created_bodies": [],
     "feature": 5,
-    "ms": 7.700172,
+    "ms": 5.82386,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null
