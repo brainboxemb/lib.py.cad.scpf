@@ -28,8 +28,8 @@ runtimes:
   reference:
     image: ghcr.io/brainboxemb/cad-reference:v0.3.18
   solidcraft:
-    image: ghcr.io/brainboxemb/cad-solidcraft:v0.3.18
-    version: 0.76.0
+    image: ghcr.io/brainboxemb/cad-solidcraft:sha-d222567
+    version: 0.77.0
   mitcad:
     image: ghcr.io/brainboxemb/cad-mitcad:v0.3.18
 roots:
