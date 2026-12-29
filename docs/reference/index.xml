@@ -55,6 +55,7 @@ machine catalog to match. Version directories are immutable evidence.&lt;/p&gt;<
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; 0.73.0/
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; 0.74.0/
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; 0.75.0/
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; 0.77.0/
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; 0.76.0/
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; &amp;lt;future-version&amp;gt;/&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="hextra-code-copy-btn-container hx:transition hx:group-hover/code:opacity-100 hx:flex hx:gap-1 hx:absolute hx:m-[11px] hx:right-0 hx:top-0"&gt;
 &lt;button
@@ -155,4 +156,5 @@ lane;&lt;/li&gt;
 note is not promoted to canonical status merely because it already exists in
 Git history.&lt;/p&gt;
 &lt;p&gt;The repository-level development procedure is documented in
-&lt;a href="../../development/"&gt;../../development.md&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>
+&lt;a href="../../development/"&gt;../../development.md&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The 0.77.0 registry, command catalog, provenance and targeted &lt;code&gt;config.rule&lt;/code&gt; contract come from &lt;a href="https://github.com/brainboxemb/tool.cad.reference/issues/145" target="_blank" rel="noopener"&gt;capture #145&lt;/a&gt; using runtime v0.3.19.&lt;/p&gt;</description></item></channel></rss>
