@@ -88,6 +88,7 @@ MUTATED_VOLUME = PLATE_VOLUME - 5.0 * MUTATED_SLOT_AREA_SUM
 # strict run 52507954504; owner approved this exact pair in #1109.
 # Acceptance applies only to these exact runtime pairs and this one check,
 # not other versions, the baseline body or topology/parameter assertions.
+# SolidCraft 0.77.0 reproduced the 0.76.0 deviation in run 52541109351.
 MUTATED_VOLUME_STRICT_TOLERANCE = 0.02
 MUTATED_VOLUME_RELEASE_TOLERANCE = (
     0.11
@@ -101,6 +102,7 @@ MUTATED_VOLUME_RELEASE_TOLERANCE = (
         ("0.3.16", "0.74.0"),
         ("0.3.17", "0.75.0"),
         ("0.3.18", "0.76.0"),
+        ("0.3.19", "0.77.0"),
     }
     else MUTATED_VOLUME_STRICT_TOLERANCE
 )

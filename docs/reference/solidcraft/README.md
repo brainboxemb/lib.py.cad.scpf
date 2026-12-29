@@ -14,6 +14,7 @@ docs/reference/solidcraft/
   0.73.0/
   0.74.0/
   0.75.0/
+  0.77.0/
   0.76.0/
   <future-version>/
 ```
@@ -93,3 +94,5 @@ Git history.
 
 The repository-level development procedure is documented in
 [../../development.md](../../development.md).
+
+The 0.77.0 registry, command catalog, provenance and targeted `config.rule` contract come from [capture #145](https://github.com/brainboxemb/tool.cad.reference/issues/145) using runtime v0.3.19.

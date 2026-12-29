@@ -286,9 +286,9 @@ implementation source and verification checks already-built artifacts.
 Forge uses the runtime roles declared in root `ci.yml`. At the current dev
 baseline these are:
 
-- `reference`: `ghcr.io/brainboxemb/cad-reference:v0.3.18`;
-- `solidcraft`: `ghcr.io/brainboxemb/cad-solidcraft:v0.3.18`, SolidCraft
-  `0.76.0`.
+- `reference`: `ghcr.io/brainboxemb/cad-reference:v0.3.19`;
+- `solidcraft`: `ghcr.io/brainboxemb/cad-solidcraft:v0.3.19`, SolidCraft
+  `0.77.0`.
 
 Treat `ci.yml` and `cadlib/src/scpf/version.py` as the machine-readable
 sources when these pins change.

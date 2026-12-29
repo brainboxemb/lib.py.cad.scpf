@@ -120,9 +120,9 @@ class SolidCraftReferenceTests(unittest.TestCase):
         image, version = root_runtime_pin(ROOT)
         self.assertEqual(
             image,
-            "ghcr.io/brainboxemb/cad-solidcraft:v0.3.18",
+            "ghcr.io/brainboxemb/cad-solidcraft:v0.3.19",
         )
-        self.assertEqual(version, "0.76.0")
+        self.assertEqual(version, "0.77.0")
         self.assertTrue(
             (
                 ROOT
