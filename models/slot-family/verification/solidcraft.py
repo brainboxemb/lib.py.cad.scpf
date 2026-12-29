@@ -84,6 +84,8 @@ MUTATED_VOLUME = PLATE_VOLUME - 5.0 * MUTATED_SLOT_AREA_SUM
 # in strict run 52064249373; owner approved this exact pair in runtime #58.
 # 0.75.0 reproduced the same +0.10667646235378925 mm³ deviation in
 # strict run 52140498310; owner approved this exact pair in #1097.
+# 0.76.0 reproduced the same +0.10667646235378925 mm³ deviation in
+# strict run 52507954504; owner approved this exact pair in #1109.
 # Acceptance applies only to these exact runtime pairs and this one check,
 # not other versions, the baseline body or topology/parameter assertions.
 MUTATED_VOLUME_STRICT_TOLERANCE = 0.02
@@ -98,6 +100,7 @@ MUTATED_VOLUME_RELEASE_TOLERANCE = (
         ("0.3.15", "0.73.0"),
         ("0.3.16", "0.74.0"),
         ("0.3.17", "0.75.0"),
+        ("0.3.18", "0.76.0"),
     }
     else MUTATED_VOLUME_STRICT_TOLERANCE
 )
