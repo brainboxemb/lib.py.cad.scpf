@@ -3,13 +3,13 @@
     {
       "command": "drawing.open",
       "params": {
-        "drawing": "3mv2zs8rzs3hs"
+        "drawing": "as771x8qnvfe4"
       }
     },
     {
       "command": "drawing.view.edit",
       "params": {
-        "view": "fntfawsb5kvv7",
+        "view": "d9ytx9qzfvttt",
         "set": {
           "source": {
             "occurrences": [
@@ -24,7 +24,7 @@
     {
       "command": "drawing.view.edit",
       "params": {
-        "view": "25p54bk7emb4r",
+        "view": "3vc76f4vhpdyp",
         "set": {
           "source": {
             "occurrences": [
@@ -39,7 +39,7 @@
     {
       "command": "drawing.view.edit",
       "params": {
-        "view": "fntfawsb5kvv7",
+        "view": "d9ytx9qzfvttt",
         "set": {
           "place": {
             "at": [
@@ -53,7 +53,7 @@
     {
       "command": "drawing.view.edit",
       "params": {
-        "view": "3m3jah8r7c432",
+        "view": "6anmmvmmxg5r4",
         "set": {
           "place": {
             "at": [
@@ -67,7 +67,7 @@
     {
       "command": "drawing.view.edit",
       "params": {
-        "view": "581avn7bgqth3",
+        "view": "csevq43pxxmn1",
         "set": {
           "place": {
             "at": [
@@ -81,7 +81,7 @@
     {
       "command": "drawing.view.edit",
       "params": {
-        "view": "25p54bk7emb4r",
+        "view": "3vc76f4vhpdyp",
         "set": {
           "place": {
             "at": [
@@ -97,7 +97,7 @@
     {
       "command": "drawing.view.inspect",
       "params": {
-        "view": "25p54bk7emb4r"
+        "view": "3vc76f4vhpdyp"
       }
     },
     {

@@ -5,8 +5,8 @@
         {
           "kind": "file",
           "path": "baseline/measurements.json",
-          "sha256": "782b2dbfe3c2c307ff5ae9f9bdc6ee1ad6457608f76875e37eebb226855c9a5a",
-          "size": 2880
+          "sha256": "5938e44c19c5386dcbc96c1b03e08c688f8e5f030797991983e22cf9a7fd5f8b",
+          "size": 3058
         }
       ],
       "error": null,
@@ -71,14 +71,14 @@
         {
           "kind": "file",
           "path": "saved_designs/small/model.sc",
-          "sha256": "8e9648043aecb7cc50804fe94bf330287407db2ff7a8fc37d89ee74604db750e",
-          "size": 31663
+          "sha256": "8fe5669e183f5a69b9d454f65b1f1a3a6ab5d0578b33c97359273041c5e26437",
+          "size": 31664
         },
         {
           "kind": "file",
           "path": "saved_designs/small/measurements.json",
-          "sha256": "78cedac0d9821e557baee76db7b67beaedfbaddbe1fef09ee655b2679c19decc",
-          "size": 2858
+          "sha256": "61342ff73f066dd01b54f8fc2efe97b04980bd7c9502a8d565ded9d48fdce716",
+          "size": 3036
         }
       ],
       "error": null,
@@ -143,14 +143,14 @@
         {
           "kind": "file",
           "path": "saved_designs/large/model.sc",
-          "sha256": "b04369022f039162eaa710c841758f232f7d107c42b1695079ae9fe110dac23f",
-          "size": 31665
+          "sha256": "13c3c3355dba9ff6ab17daf27793a9b3aa2749a2d1da8c735a4b94707e9a9283",
+          "size": 31666
         },
         {
           "kind": "file",
           "path": "saved_designs/large/measurements.json",
-          "sha256": "d478bdca16827d7b71315d4045d5cfe2571accf446b796116e88692b9a2de4c4",
-          "size": 2859
+          "sha256": "8fcd959979113616306c3aca10f5ee4594278996c6301c21877afb2cc3970edc",
+          "size": 3038
         }
       ],
       "error": null,

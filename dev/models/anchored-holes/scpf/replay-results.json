@@ -100,7 +100,7 @@
       "AnchoredHoles"
     ],
     "feature": 2,
-    "ms": 2.9518109999999997,
+    "ms": 3.101322,
     "name": "Extrude1",
     "removed_bodies": [],
     "warning": null
@@ -288,7 +288,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 7.374455,
+    "ms": 7.691252,
     "name": "Hole",
     "removed_bodies": [],
     "warning": null
@@ -302,7 +302,7 @@
     ],
     "created_bodies": [],
     "feature": 5,
-    "ms": 4.907891,
+    "ms": 4.871615,
     "name": "RectangularPattern1",
     "removed_bodies": [],
     "warning": null
