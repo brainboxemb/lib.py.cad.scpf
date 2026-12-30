@@ -3,16 +3,16 @@
     {
       "command": "drawing.open",
       "params": {
-        "drawing": "dybcxb8vxvc5j"
+        "drawing": "6en8ex6a18zr0"
       }
     },
     {
       "command": "drawing.sheet.set",
       "params": {
-        "sheet": "d3rrbmgg3arj1",
+        "sheet": "9degkadgj1qw4",
         "orientation": "landscape",
         "documents": {
-          "source": "7c2g71vrc3g7z",
+          "source": "1x20cb61ad5z2",
           "component": 1
         },
         "title_block": "iso-7200",
@@ -58,7 +58,7 @@
     {
       "command": "drawing.view.standard",
       "params": {
-        "sheet": "d3rrbmgg3arj1",
+        "sheet": "9degkadgj1qw4",
         "iso": true,
         "gap_mm": 14.0,
         "scale": "1:1"

@@ -33,7 +33,7 @@
       "CaseBlock"
     ],
     "feature": 3,
-    "ms": 3.370521,
+    "ms": 3.093744,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -47,7 +47,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 10.92569,
+    "ms": 11.422382,
     "name": "Fillet1",
     "picks": [
       {
@@ -118,7 +118,7 @@
       "FlightcaseCorner"
     ],
     "feature": 7,
-    "ms": 1.313881,
+    "ms": 1.3434519999999999,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null
@@ -133,7 +133,7 @@
     ],
     "created_bodies": [],
     "feature": 8,
-    "ms": 6.488961,
+    "ms": 6.7587209999999995,
     "name": "Box3",
     "removed_bodies": [],
     "warning": null
@@ -148,7 +148,7 @@
     ],
     "created_bodies": [],
     "feature": 9,
-    "ms": 7.347936,
+    "ms": 7.899939,
     "name": "Box4",
     "removed_bodies": [],
     "warning": null

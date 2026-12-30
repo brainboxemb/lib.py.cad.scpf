@@ -27,7 +27,7 @@
       "ParentBlock"
     ],
     "feature": 3,
-    "ms": 3.398774,
+    "ms": 2.916966,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -52,7 +52,7 @@
       "DerivedChild"
     ],
     "feature": 6,
-    "ms": 1.161922,
+    "ms": 1.356333,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null

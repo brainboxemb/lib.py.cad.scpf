@@ -21,7 +21,7 @@
       "Base"
     ],
     "feature": 3,
-    "ms": 3.4124350000000003,
+    "ms": 2.7643429999999998,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -46,7 +46,7 @@
       "Block"
     ],
     "feature": 6,
-    "ms": 1.190965,
+    "ms": 1.316095,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null
