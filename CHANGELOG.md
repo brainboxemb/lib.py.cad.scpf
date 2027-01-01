@@ -8,6 +8,11 @@ by `scpf.version.TESTED_SOLIDCRAFT_VERSION`.
 
 ## [Unreleased]
 
+### Maintenance
+
+- Candidate adoption of released runtime v0.3.21 with SolidCraft 0.79.0 and Mitcad 0.100.0; synchronize the retained native reference (#1126).
+- The strict Slot Family saved-design assertion remains unchanged. The previous +0.106676 mm³ deviation reproduced in candidate run 53139403112; the exact-pair acceptance is not extended without owner approval.
+
 ## [0.30.8] - 2026-12-29
 
 ### Maintenance
