@@ -11,7 +11,8 @@ import shutil
 import subprocess
 import warnings
 
-TESTED_SOLIDCRAFT_VERSION = "0.77.0"
+# Draft runtime compatibility candidate only; not a released package.
+TESTED_SOLIDCRAFT_VERSION = "0.79.0"
 _VERSION = re.compile(r"(?<!\d)(\d+)\.(\d+)\.(\d+)(?!\d)")
 _GIT_SHA = re.compile(r"^[0-9a-f]{40}$")
 
