@@ -4,4 +4,4 @@ modules: all
 library: true
 models: all
 api_probes: []
-tasks: [test, build]
+tasks: [test]
