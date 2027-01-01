@@ -8,6 +8,16 @@ by `scpf.version.TESTED_SOLIDCRAFT_VERSION`.
 
 ## [Unreleased]
 
+### Maintenance
+
+- Candidate adoption of released runtime v0.3.21 with SolidCraft 0.79.0 and Mitcad 0.100.0; synchronize the retained native reference (#1126).
+- The owner permanently accepts an absolute 0.11 mm³ tolerance for the
+  Slot Family saved-design volume assertion (#1038). The same
+  +0.106676 mm³ deviation reproduced on SolidCraft 0.79.0 in run
+  53139403112. Remove the runtime-version allowlist; the analytical
+  expected volume, baseline volume tolerance and other checks remain
+  unchanged. Larger deviations still fail.
+
 ## [0.30.8] - 2026-12-29
 
 ### Maintenance
