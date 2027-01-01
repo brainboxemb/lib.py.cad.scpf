@@ -5,6 +5,6 @@
   "id": "group-hierarchy--build123d",
   "implementation": "build123d",
   "owner": "group-hierarchy",
-  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.19",
+  "runtime": "ghcr.io/brainboxemb/cad-reference:v0.3.21",
   "schema": 1
 }

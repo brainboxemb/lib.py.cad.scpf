@@ -5,10 +5,11 @@
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "5srfybtd6a5as",
+    "id": "b693brsygkg9b",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
+    "line_weights": {},
     "name": "Block drawing",
     "parts_lists": [],
     "placed_symbols": [],
@@ -46,7 +47,7 @@
       {
         "documents": {
           "component": 1,
-          "source": "2mwhff8qtypnw"
+          "source": "d4vwz4dvscmqs"
         },
         "dpi": 300.0,
         "excluded": {
@@ -58,9 +59,10 @@
           "datums": [],
           "frames": []
         },
-        "id": "8rw5399bwj9fh",
+        "id": "2jg630kg0v2a6",
         "images": [],
         "line_group": null,
+        "line_weights": {},
         "margins": {
           "bottom_mm": 10.0,
           "left_mm": 10.0,
@@ -864,7 +866,7 @@
           {
             "balloons": [],
             "dimensions": [],
-            "id": "39v1kcsc9em6h",
+            "id": "c0cgyj4kg41ad",
             "kind": "base",
             "label": "Front",
             "notes": []
@@ -872,39 +874,40 @@
           {
             "balloons": [],
             "dimensions": [],
-            "id": "7mw4nzggv4khx",
+            "id": "0nb4h57j75p3y",
             "kind": "pictorial",
             "label": "Pictorial above right of Front",
             "notes": [],
-            "parent": "39v1kcsc9em6h",
+            "parent": "c0cgyj4kg41ad",
             "side": "above_right"
           },
           {
             "balloons": [],
             "dimensions": [],
-            "id": "b730x97be4kng",
+            "id": "5br8m65zcmaab",
             "kind": "projected",
             "label": "Right of Front",
             "notes": [],
-            "parent": "39v1kcsc9em6h",
+            "parent": "c0cgyj4kg41ad",
             "side": "right"
           },
           {
             "balloons": [],
             "dimensions": [],
-            "id": "erd3j31xjx9x4",
+            "id": "fh4v0x9h54z11",
             "kind": "projected",
             "label": "Above Front",
             "notes": [],
-            "parent": "39v1kcsc9em6h",
+            "parent": "c0cgyj4kg41ad",
             "side": "above"
           }
         ]
       }
     ],
+    "show_units": false,
     "sources": [
       {
-        "id": "2mwhff8qtypnw"
+        "id": "d4vwz4dvscmqs"
       }
     ],
     "symbols": [],
@@ -922,18 +925,18 @@
       "source"
     ],
     "followers": [
-      "7mw4nzggv4khx",
-      "b730x97be4kng",
-      "erd3j31xjx9x4"
+      "0nb4h57j75p3y",
+      "5br8m65zcmaab",
+      "fh4v0x9h54z11"
     ],
-    "view": "39v1kcsc9em6h"
+    "view": "c0cgyj4kg41ad"
   },
   {
     "changed": [
       "source"
     ],
     "followers": [],
-    "view": "7mw4nzggv4khx"
+    "view": "0nb4h57j75p3y"
   },
   {
     "alternate_unit": null,
@@ -941,10 +944,11 @@
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "5srfybtd6a5as",
+    "id": "b693brsygkg9b",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
+    "line_weights": {},
     "name": "Block drawing",
     "parts_lists": [],
     "placed_symbols": [],
@@ -982,7 +986,7 @@
       {
         "documents": {
           "component": 1,
-          "source": "2mwhff8qtypnw"
+          "source": "d4vwz4dvscmqs"
         },
         "dpi": 300.0,
         "excluded": {
@@ -994,9 +998,10 @@
           "datums": [],
           "frames": []
         },
-        "id": "8rw5399bwj9fh",
+        "id": "2jg630kg0v2a6",
         "images": [],
         "line_group": null,
+        "line_weights": {},
         "margins": {
           "bottom_mm": 10.0,
           "left_mm": 10.0,
@@ -1800,7 +1805,7 @@
           {
             "balloons": [],
             "dimensions": [],
-            "id": "39v1kcsc9em6h",
+            "id": "c0cgyj4kg41ad",
             "kind": "base",
             "label": "Front",
             "notes": []
@@ -1808,39 +1813,40 @@
           {
             "balloons": [],
             "dimensions": [],
-            "id": "7mw4nzggv4khx",
+            "id": "0nb4h57j75p3y",
             "kind": "pictorial",
             "label": "Pictorial above right of Front",
             "notes": [],
-            "parent": "39v1kcsc9em6h",
+            "parent": "c0cgyj4kg41ad",
             "side": "above_right"
           },
           {
             "balloons": [],
             "dimensions": [],
-            "id": "b730x97be4kng",
+            "id": "5br8m65zcmaab",
             "kind": "projected",
             "label": "Right of Front",
             "notes": [],
-            "parent": "39v1kcsc9em6h",
+            "parent": "c0cgyj4kg41ad",
             "side": "right"
           },
           {
             "balloons": [],
             "dimensions": [],
-            "id": "erd3j31xjx9x4",
+            "id": "fh4v0x9h54z11",
             "kind": "projected",
             "label": "Above Front",
             "notes": [],
-            "parent": "39v1kcsc9em6h",
+            "parent": "c0cgyj4kg41ad",
             "side": "above"
           }
         ]
       }
     ],
+    "show_units": false,
     "sources": [
       {
-        "id": "2mwhff8qtypnw"
+        "id": "d4vwz4dvscmqs"
       }
     ],
     "symbols": [],
@@ -1854,6 +1860,6 @@
     }
   },
   {
-    "closed": "5srfybtd6a5as"
+    "closed": "b693brsygkg9b"
   }
 ]

@@ -1,5 +1,9 @@
 [
   {
+    "changed_bodies": [
+      "ShiftedAxisRevolve"
+    ],
+    "created_bodies": [],
     "definition": {
       "angle": "360",
       "axis": {
@@ -28,6 +32,7 @@
         "ShiftedAxisRevolve"
       ]
     },
+    "design_units": "mm",
     "error": null,
     "id": 3,
     "inputs": [
@@ -40,6 +45,7 @@
     ],
     "name": "Revolve1",
     "omitted": [],
+    "removed_bodies": [],
     "rolled_back": false,
     "suppressed": false,
     "type": "revolve",

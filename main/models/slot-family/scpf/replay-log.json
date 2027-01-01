@@ -14,7 +14,7 @@
     "$sketch_1_slot_2_centre_line": "l6",
     "$sketch_1_slot_2_middle": "p10",
     "$sketch_1_slot_3_centre_line": "l9",
-    "$sketch_1_slot_3_middle": "p15"
+    "$sketch_1_slot_3_middle": "p17"
   },
   "commands": [
     {
@@ -299,7 +299,7 @@
       },
       "bindings": {
         "$sketch_1_slot_3_centre_line": "l9",
-        "$sketch_1_slot_3_middle": "p15"
+        "$sketch_1_slot_3_middle": "p17"
       }
     },
     {
@@ -316,7 +316,7 @@
       "resolved_params": {
         "entities": [
           "origin",
-          "p15"
+          "p17"
         ],
         "type": "horizontal",
         "value": "abs((center_point_x))"
@@ -328,7 +328,7 @@
       "resolved_params": {
         "entities": [
           "origin",
-          "p15"
+          "p17"
         ],
         "type": "vertical",
         "value": "abs((straight_y))"

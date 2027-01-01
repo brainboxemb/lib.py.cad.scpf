@@ -21,7 +21,7 @@
       "Panel"
     ],
     "feature": 3,
-    "ms": 3.021144,
+    "ms": 3.4417039999999997,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -52,7 +52,7 @@
       "Panel_2"
     ],
     "feature": 6,
-    "ms": 1.338083,
+    "ms": 1.3373160000000002,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null
@@ -84,7 +84,7 @@
       "Panel_3"
     ],
     "feature": 9,
-    "ms": 1.298212,
+    "ms": 1.2872700000000001,
     "name": "Box3",
     "removed_bodies": [],
     "warning": null
@@ -115,7 +115,7 @@
       "Panel_4"
     ],
     "feature": 13,
-    "ms": 1.2837129999999999,
+    "ms": 1.293189,
     "name": "Box4",
     "removed_bodies": [],
     "warning": null

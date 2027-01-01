@@ -4,10 +4,11 @@
   "font": "",
   "font_fallbacks": [],
   "font_note": null,
-  "id": "06y6yhp5gwqbc",
+  "id": "6tt74zch60x6n",
   "language": "en",
   "length_format": "decimal",
   "line_group": "0.5",
+  "line_weights": {},
   "name": "Compact Sample Plate Drawing",
   "parts_lists": [],
   "placed_symbols": [],
@@ -48,7 +49,7 @@
     {
       "documents": {
         "component": 1,
-        "source": "2q6fet1yz5n8c"
+        "source": "d4r50axg1a8jc"
       },
       "dpi": 300.0,
       "excluded": {
@@ -60,9 +61,10 @@
         "datums": [],
         "frames": []
       },
-      "id": "0k8mzvqrbq904",
+      "id": "4s184pcx2ttpx",
       "images": [],
       "line_group": null,
+      "line_weights": {},
       "margins": {
         "bottom_mm": 10.0,
         "left_mm": 10.0,
@@ -598,7 +600,7 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "1mywgqjhkkmq5",
+          "id": "agn0xfte0nsna",
           "kind": "base",
           "label": "Front",
           "notes": []
@@ -606,39 +608,40 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "0prccv0gt43vg",
+          "id": "0sfhn8zs6atsd",
           "kind": "projected",
           "label": "Above Front",
           "notes": [],
-          "parent": "1mywgqjhkkmq5",
+          "parent": "agn0xfte0nsna",
           "side": "above"
         },
         {
           "balloons": [],
           "dimensions": [],
-          "id": "5yehnvsx8eyvh",
-          "kind": "pictorial",
-          "label": "Pictorial above right of Front",
+          "id": "9ntnhydzpm65v",
+          "kind": "projected",
+          "label": "Right of Front",
           "notes": [],
-          "parent": "1mywgqjhkkmq5",
-          "side": "above_right"
+          "parent": "agn0xfte0nsna",
+          "side": "right"
         },
         {
           "balloons": [],
           "dimensions": [],
-          "id": "70xhsbycjaphh",
-          "kind": "projected",
-          "label": "Right of Front",
+          "id": "a27arskdxe2p0",
+          "kind": "pictorial",
+          "label": "Pictorial above right of Front",
           "notes": [],
-          "parent": "1mywgqjhkkmq5",
-          "side": "right"
+          "parent": "agn0xfte0nsna",
+          "side": "above_right"
         }
       ]
     }
   ],
+  "show_units": false,
   "sources": [
     {
-      "id": "2q6fet1yz5n8c"
+      "id": "d4r50axg1a8jc"
     }
   ],
   "symbols": [],

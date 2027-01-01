@@ -179,14 +179,14 @@
         {
           "kind": "file",
           "path": "saved_designs/parametric_slots/model.sc",
-          "sha256": "e95624240f601529746561c810ea00fe8519a6a0c1d4a52e0a15f7df0988f2bc",
-          "size": 63660
+          "sha256": "f05b7e9924c2005594ef3ef2f556984905166024b8015e32c19cdf424dd0b3ed",
+          "size": 66075
         },
         {
           "kind": "file",
           "path": "saved_designs/parametric_slots/measurements.json",
-          "sha256": "75258656d3929fd739a9628fcdb5363f72b1b4f138e9079dba111c23a583b3ba",
-          "size": 7405
+          "sha256": "232858da8e1c7d37bb0a8c2827c7c5213fd54ba162d9c9f21d379a09af2a291f",
+          "size": 7418
         }
       ],
       "error": null,

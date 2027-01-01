@@ -5,6 +5,6 @@
   "id": "cylinder-subtract--scpf",
   "implementation": "scpf",
   "owner": "cylinder-subtract",
-  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.19",
+  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.21",
   "schema": 1
 }

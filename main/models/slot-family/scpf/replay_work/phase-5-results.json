@@ -5,10 +5,10 @@
     "sketching_view": 1
   },
   {
-    "constraint": "k31",
+    "constraint": "k33",
     "created": {
       "constraints": [
-        "k31"
+        "k33"
       ],
       "curves": [],
       "dimensions": [],
@@ -24,7 +24,7 @@
       "constraints": [],
       "curves": [],
       "dimensions": [
-        "k32"
+        "k34"
       ],
       "points": []
     },
@@ -43,7 +43,7 @@
       "constraints": [],
       "curves": [],
       "dimensions": [
-        "k33"
+        "k35"
       ],
       "points": []
     },
@@ -60,22 +60,22 @@
   {
     "centre_arc": "a11",
     "constraints": [
-      "k34",
-      "k35",
       "k36",
       "k37",
       "k38",
       "k39",
-      "k40"
+      "k40",
+      "k41",
+      "k42"
     ],
     "created": {
       "constraints": [
-        "k34",
-        "k35",
         "k36",
         "k37",
         "k38",
-        "k39"
+        "k39",
+        "k40",
+        "k41"
       ],
       "curves": [
         "a7",
@@ -87,17 +87,17 @@
         "l11"
       ],
       "dimensions": [
-        "k40"
+        "k42"
       ],
       "points": [
-        "p16",
-        "p17",
         "p18",
         "p19",
         "p20",
         "p21",
         "p22",
-        "p23"
+        "p23",
+        "p24",
+        "p25"
       ]
     },
     "curves": [
@@ -106,7 +106,7 @@
       "a8",
       "a10"
     ],
-    "middle": "p19",
+    "middle": "p21",
     "sketch": {
       "dof": 5,
       "solved": true
@@ -115,22 +115,22 @@
   {
     "centre_arc": "a16",
     "constraints": [
-      "k41",
-      "k42",
       "k43",
       "k44",
       "k45",
       "k46",
-      "k47"
+      "k47",
+      "k48",
+      "k49"
     ],
     "created": {
       "constraints": [
-        "k41",
-        "k42",
         "k43",
         "k44",
         "k45",
-        "k46"
+        "k46",
+        "k47",
+        "k48"
       ],
       "curves": [
         "a12",
@@ -142,17 +142,17 @@
         "l13"
       ],
       "dimensions": [
-        "k47"
+        "k49"
       ],
       "points": [
-        "p24",
-        "p25",
         "p26",
         "p27",
         "p28",
         "p29",
         "p30",
-        "p31"
+        "p31",
+        "p32",
+        "p33"
       ]
     },
     "curves": [
@@ -161,7 +161,7 @@
       "a13",
       "a15"
     ],
-    "middle": "p27",
+    "middle": "p29",
     "sketch": {
       "dof": 10,
       "solved": true
@@ -180,7 +180,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 39.100557,
+    "ms": 45.417397,
     "name": "Slot family",
     "removed_bodies": [],
     "warning": null
