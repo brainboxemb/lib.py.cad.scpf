@@ -27,7 +27,7 @@
       "Base"
     ],
     "feature": 3,
-    "ms": 3.517582,
+    "ms": 3.160936,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -52,7 +52,7 @@
       "Marker"
     ],
     "feature": 6,
-    "ms": 1.311728,
+    "ms": 1.488835,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null

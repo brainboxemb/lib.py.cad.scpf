@@ -74,7 +74,7 @@
       "SlotFamily"
     ],
     "feature": 1,
-    "ms": 3.4183920000000003,
+    "ms": 3.10913,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -739,7 +739,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 45.850829000000004,
+    "ms": 41.634944,
     "name": "Slot family",
     "removed_bodies": [],
     "warning": null

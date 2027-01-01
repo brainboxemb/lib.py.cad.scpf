@@ -15,7 +15,7 @@
       "Base"
     ],
     "feature": 3,
-    "ms": 3.3817180000000002,
+    "ms": 3.140376,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -40,7 +40,7 @@
       "Arm"
     ],
     "feature": 6,
-    "ms": 1.354191,
+    "ms": 1.434262,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null

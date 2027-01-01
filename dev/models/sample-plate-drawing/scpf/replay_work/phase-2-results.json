@@ -48,7 +48,7 @@
     ],
     "created_bodies": [],
     "feature": 7,
-    "ms": 10.672877000000002,
+    "ms": 10.465261,
     "name": "Holes",
     "removed_bodies": [],
     "warning": null
@@ -62,7 +62,7 @@
     ],
     "created_bodies": [],
     "feature": 8,
-    "ms": 6.173205,
+    "ms": 6.572799,
     "name": "RectangularPattern1",
     "removed_bodies": [],
     "warning": null
@@ -76,7 +76,7 @@
     ],
     "created_bodies": [],
     "feature": 9,
-    "ms": 5.116461999999999,
+    "ms": 5.178062,
     "name": "Cylinder1",
     "removed_bodies": [],
     "warning": null
@@ -90,7 +90,7 @@
     ],
     "created_bodies": [],
     "feature": 10,
-    "ms": 13.142539,
+    "ms": 11.716834,
     "name": "Hole1",
     "removed_bodies": [],
     "warning": null
@@ -104,7 +104,7 @@
     "font": "",
     "font_fallbacks": [],
     "font_note": null,
-    "id": "3m66sngb6j04c",
+    "id": "ba1myb2a8qdtt",
     "language": "en",
     "length_format": "decimal",
     "line_group": "0.5",
@@ -146,7 +146,7 @@
       {
         "documents": {
           "component": 0,
-          "source": "690cgyk7kwtpd"
+          "source": "f2swazatkqp7z"
         },
         "dpi": 300.0,
         "excluded": {
@@ -158,7 +158,7 @@
           "datums": [],
           "frames": []
         },
-        "id": "ayww63f8kxmaz",
+        "id": "cwey0fb7g4psa",
         "images": [],
         "line_group": null,
         "line_weights": {},
@@ -861,7 +861,7 @@
     "show_units": false,
     "sources": [
       {
-        "id": "690cgyk7kwtpd"
+        "id": "f2swazatkqp7z"
       }
     ],
     "symbols": [],

@@ -86,7 +86,7 @@
     ],
     "selected": []
   },
-  "full": true,
+  "full": false,
   "library": true,
   "library_tests": "all",
   "models": [
@@ -999,5 +999,5 @@
     "topology-face-boundary-xz",
     "xz-anchor"
   ],
-  "source_sha": "4956fb3d8bc5fa2099b6e414ea188cbf95c9a254"
+  "source_sha": "f0e04eb6712553cda37ae87ef93e89dc3e8fdbe3"
 }
