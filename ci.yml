@@ -26,10 +26,10 @@ qualification:
         - exp
 runtimes:
   reference:
-    image: ghcr.io/brainboxemb/cad-reference:v0.3.19
+    image: ghcr.io/brainboxemb/cad-reference@sha256:47d53367a23a5741e173a48346ac17c338e51ed8c2a6627bbd9ef7c086afb9ca
   solidcraft:
-    image: ghcr.io/brainboxemb/cad-solidcraft:v0.3.19
-    version: 0.77.0
+    image: ghcr.io/brainboxemb/cad-solidcraft@sha256:61820bca8379eaa5ad18879507a1e0df821bc94a4e1a55d83982ea6c3099e9e1
+    version: 0.79.0
   mitcad:
     image: ghcr.io/brainboxemb/cad-mitcad:v0.3.19
 roots:
