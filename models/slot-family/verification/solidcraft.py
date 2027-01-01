@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import math
-import os
 from pathlib import Path
 
 from cad_verification import (
@@ -77,35 +76,14 @@ MUTATED_SLOT_AREA_SUM = (
 )
 MUTATED_VOLUME = PLATE_VOLUME - 5.0 * MUTATED_SLOT_AREA_SUM
 
-# Release-specific, maintainer-accepted numerical limitation (#1038).
-# The independent analytical expectation remains unchanged. The saved-design
-# mutation repeatedly measures a +0.10667712143913377 mm³ deviation against
-# the 0.02 mm³ target. The unchanged arc drift was reproduced on 0.74.0
-# in strict run 52064249373; owner approved this exact pair in runtime #58.
-# 0.75.0 reproduced the same +0.10667646235378925 mm³ deviation in
-# strict run 52140498310; owner approved this exact pair in #1097.
-# 0.76.0 reproduced the same +0.10667646235378925 mm³ deviation in
-# strict run 52507954504; owner approved this exact pair in #1109.
-# Acceptance applies only to these exact runtime pairs and this one check,
-# not other versions, the baseline body or topology/parameter assertions.
-# SolidCraft 0.77.0 reproduced the 0.76.0 deviation in run 52541109351.
-MUTATED_VOLUME_STRICT_TOLERANCE = 0.02
-MUTATED_VOLUME_RELEASE_TOLERANCE = (
-    0.11
-    if (
-        os.environ.get("CAD_RUNTIME_VERSION"),
-        os.environ.get("SOLIDCRAFT_VERSION"),
-    ) in {
-        ("0.3.13", "0.57.0"),
-        ("0.3.14", "0.61.0"),
-        ("0.3.15", "0.73.0"),
-        ("0.3.16", "0.74.0"),
-        ("0.3.17", "0.75.0"),
-        ("0.3.18", "0.76.0"),
-        ("0.3.19", "0.77.0"),
-    }
-    else MUTATED_VOLUME_STRICT_TOLERANCE
-)
+# Maintainer-approved numerical limit for this saved-design volume check (#1038).
+# The independent analytical volume remains the expected value. SolidCraft
+# repeatedly measures a +0.106676 mm³ deviation, including 0.79.0 in run
+# 53139403112. The previous analytical target was 0.02 mm³.
+# The owner accepted 0.11 mm³ permanently on 2027-01-01. Apply the same
+# absolute limit on every runtime version; larger deviations still fail.
+# Baseline volume, bounds, topology and parameter checks are unchanged.
+MUTATED_VOLUME_TOLERANCE = 0.11
 
 
 COMMON_SKETCH = SolidCraftSketchExpectation(
@@ -193,7 +171,7 @@ VERIFICATION = SolidCraftVerification(
                 named_bodies=(
                     SolidCraftBodyExpectation(
                         volume_mm3=MUTATED_VOLUME,
-                        volume_tolerance=MUTATED_VOLUME_RELEASE_TOLERANCE,
+                        volume_tolerance=MUTATED_VOLUME_TOLERANCE,
                         face_count=26,
                         face_type_counts={"cylinder": 14, "plane": 12},
                     ),

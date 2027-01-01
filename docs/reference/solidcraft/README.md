@@ -16,6 +16,7 @@ docs/reference/solidcraft/
   0.75.0/
   0.77.0/
   0.76.0/
+  0.79.0/
   <future-version>/
 ```
 
@@ -96,3 +97,8 @@ The repository-level development procedure is documented in
 [../../development.md](../../development.md).
 
 The 0.77.0 registry, command catalog, provenance and targeted `config.rule` contract come from [capture #145](https://github.com/brainboxemb/tool.cad.reference/issues/145) using runtime v0.3.19.
+
+The 0.79.0 registry, command catalog, provenance and targeted `config.rule`
+contract are imported byte-for-byte from [CAD reference capture #150](https://github.com/brainboxemb/tool.cad.reference/issues/150),
+released runtime v0.3.21, verified tagged capture run 53141697363. The
+independent repository retains the complete typed contract collection.
