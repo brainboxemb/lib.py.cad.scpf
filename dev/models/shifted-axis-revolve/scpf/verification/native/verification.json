@@ -39,8 +39,8 @@
         {
           "kind": "file",
           "path": "saved_designs/suppressed/model.sc",
-          "sha256": "7198d8be4cf5e721abe69a5166e6517ae56cd6ccf4368fe38107823082cd73a4",
-          "size": 30953
+          "sha256": "aa12733595201d71266fc7624ee99b237c2072ce9e9d0d61f81d1dc19d05eaf3",
+          "size": 31406
         },
         {
           "kind": "file",
@@ -171,8 +171,8 @@
         {
           "kind": "file",
           "path": "inspections/revolve-axis/results.json",
-          "sha256": "646cd96266bd88f1540c23fd9d4884f7fc6e50ed31c423d76094c6c0b1523fcb",
-          "size": 892
+          "sha256": "7e4e168318771f4b0268e6a9a955d01ed130664d2e8d0da97439bb5a3e3c065e",
+          "size": 1028
         }
       ],
       "error": null,

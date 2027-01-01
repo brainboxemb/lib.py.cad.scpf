@@ -4,10 +4,11 @@
   "font": "",
   "font_fallbacks": [],
   "font_note": null,
-  "id": "5tb3ydgrr1q13",
+  "id": "98bv337gw461s",
   "language": "en",
   "length_format": "decimal",
   "line_group": "0.5",
+  "line_weights": {},
   "name": "Block drawing",
   "parts_lists": [],
   "placed_symbols": [],
@@ -45,7 +46,7 @@
     {
       "documents": {
         "component": 1,
-        "source": "49td606a03z22"
+        "source": "67scasc6panxp"
       },
       "dpi": 300.0,
       "excluded": {
@@ -57,9 +58,10 @@
         "datums": [],
         "frames": []
       },
-      "id": "2tn0vbsf3j15x",
+      "id": "1htz2d1ckftb6",
       "images": [],
       "line_group": null,
+      "line_weights": {},
       "margins": {
         "bottom_mm": 10.0,
         "left_mm": 10.0,
@@ -863,7 +865,7 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "cg3h3k6bak328",
+          "id": "ejd59hkbjy2hg",
           "kind": "base",
           "label": "Front",
           "notes": []
@@ -871,39 +873,40 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "0qz4rpzf0m0j1",
+          "id": "3g3kff3mfwby2",
+          "kind": "projected",
+          "label": "Above Front",
+          "notes": [],
+          "parent": "ejd59hkbjy2hg",
+          "side": "above"
+        },
+        {
+          "balloons": [],
+          "dimensions": [],
+          "id": "ag05527mk6j92",
           "kind": "pictorial",
           "label": "Pictorial above right of Front",
           "notes": [],
-          "parent": "cg3h3k6bak328",
+          "parent": "ejd59hkbjy2hg",
           "side": "above_right"
         },
         {
           "balloons": [],
           "dimensions": [],
-          "id": "3k6r4dt6w2n9x",
+          "id": "epz16jgejc4nk",
           "kind": "projected",
           "label": "Right of Front",
           "notes": [],
-          "parent": "cg3h3k6bak328",
+          "parent": "ejd59hkbjy2hg",
           "side": "right"
-        },
-        {
-          "balloons": [],
-          "dimensions": [],
-          "id": "54saynjwb4yfy",
-          "kind": "projected",
-          "label": "Above Front",
-          "notes": [],
-          "parent": "cg3h3k6bak328",
-          "side": "above"
         }
       ]
     }
   ],
+  "show_units": false,
   "sources": [
     {
-      "id": "49td606a03z22"
+      "id": "67scasc6panxp"
     }
   ],
   "symbols": [],

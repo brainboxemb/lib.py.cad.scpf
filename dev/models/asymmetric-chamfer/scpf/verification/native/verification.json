@@ -151,8 +151,8 @@
         {
           "kind": "file",
           "path": "saved_designs/resized_asymmetric_chamfer/model.sc",
-          "sha256": "bd5aab78e34bec2bb2f37ead0170bc568b447824d09bb4994a55abf5228778d4",
-          "size": 49011
+          "sha256": "0bc8b6ddcdb1be6d8cd337f28a9cfa43d70f9fe2de296ea2ea1fd9bb37ae7136",
+          "size": 50386
         },
         {
           "kind": "file",
@@ -325,8 +325,8 @@
         {
           "kind": "file",
           "path": "inspections/chamfer-definition/results.json",
-          "sha256": "809fd66d5193be986166e623513a8020e4681495cfb8bb071d38611ec12cc3cd",
-          "size": 1575
+          "sha256": "ce4ae126febd1a104226c1b7430f874b6860e304350bcfc5d5521909a409c8eb",
+          "size": 1710
         }
       ],
       "error": null,

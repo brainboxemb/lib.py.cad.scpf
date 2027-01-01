@@ -5,10 +5,10 @@
     "sketching_view": 1
   },
   {
-    "constraint": "k20",
+    "constraint": "k22",
     "created": {
       "constraints": [
-        "k20"
+        "k22"
       ],
       "curves": [],
       "dimensions": [],
@@ -24,7 +24,7 @@
       "constraints": [],
       "curves": [],
       "dimensions": [
-        "k21"
+        "k23"
       ],
       "points": []
     },
@@ -43,7 +43,7 @@
       "constraints": [],
       "curves": [],
       "dimensions": [
-        "k22"
+        "k24"
       ],
       "points": []
     },
@@ -60,22 +60,22 @@
   {
     "centre_line": "l9",
     "constraints": [
-      "k23",
-      "k24",
       "k25",
       "k26",
       "k27",
       "k28",
-      "k29"
+      "k29",
+      "k30",
+      "k31"
     ],
     "created": {
       "constraints": [
-        "k23",
-        "k24",
         "k25",
         "k26",
         "k27",
-        "k28"
+        "k28",
+        "k29",
+        "k30"
       ],
       "curves": [
         "l7",
@@ -85,17 +85,17 @@
         "l9"
       ],
       "dimensions": [
-        "k29",
-        "k30"
+        "k31",
+        "k32"
       ],
       "points": [
-        "p11",
-        "p12",
         "p13",
         "p14",
+        "p15",
+        "p16",
         "a5.center",
         "a6.center",
-        "p15"
+        "p17"
       ]
     },
     "curves": [
@@ -110,7 +110,7 @@
           "constraints": [],
           "curves": [],
           "dimensions": [
-            "k30"
+            "k32"
           ],
           "points": []
         },
@@ -125,7 +125,7 @@
         "unit": "mm"
       }
     },
-    "middle": "p15",
+    "middle": "p17",
     "sketch": {
       "dof": 3,
       "solved": true

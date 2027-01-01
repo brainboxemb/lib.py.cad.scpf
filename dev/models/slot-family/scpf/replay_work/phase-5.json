@@ -18,7 +18,7 @@
       "params": {
         "entities": [
           "origin",
-          "p15"
+          "p17"
         ],
         "type": "horizontal",
         "value": "abs((center_point_x))"
@@ -29,7 +29,7 @@
       "params": {
         "entities": [
           "origin",
-          "p15"
+          "p17"
         ],
         "type": "vertical",
         "value": "abs((straight_y))"

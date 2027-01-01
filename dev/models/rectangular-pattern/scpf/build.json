@@ -5,6 +5,6 @@
   "id": "rectangular-pattern--scpf",
   "implementation": "scpf",
   "owner": "rectangular-pattern",
-  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.19",
+  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.21",
   "schema": 1
 }

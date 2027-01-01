@@ -5,6 +5,6 @@
   "id": "xz-anchor--scpf",
   "implementation": "scpf",
   "owner": "xz-anchor",
-  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.19",
+  "runtime": "ghcr.io/brainboxemb/cad-solidcraft:v0.3.21",
   "schema": 1
 }

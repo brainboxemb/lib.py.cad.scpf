@@ -4,10 +4,11 @@
   "font": "",
   "font_fallbacks": [],
   "font_note": null,
-  "id": "ew02t7dge9qq1",
+  "id": "948j4sxfz9jpm",
   "language": "en",
   "length_format": "decimal",
   "line_group": "0.5",
+  "line_weights": {},
   "name": "Compact Sample Plate Drawing",
   "parts_lists": [],
   "placed_symbols": [],
@@ -48,7 +49,7 @@
     {
       "documents": {
         "component": 1,
-        "source": "eaey3t2kjmj7h"
+        "source": "2es3qcte4155k"
       },
       "dpi": 300.0,
       "excluded": {
@@ -60,9 +61,10 @@
         "datums": [],
         "frames": []
       },
-      "id": "81r74tag55yg4",
+      "id": "1kkf2wm615dnx",
       "images": [],
       "line_group": null,
+      "line_weights": {},
       "margins": {
         "bottom_mm": 10.0,
         "left_mm": 10.0,
@@ -598,7 +600,7 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "1ck95hvk7rk6t",
+          "id": "cm8wn82p7t9x2",
           "kind": "base",
           "label": "Front",
           "notes": []
@@ -606,39 +608,40 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "1e7efyrxqyt93",
-          "kind": "projected",
-          "label": "Above Front",
-          "notes": [],
-          "parent": "1ck95hvk7rk6t",
-          "side": "above"
-        },
-        {
-          "balloons": [],
-          "dimensions": [],
-          "id": "1n8bk5vyw93m7",
+          "id": "24vwbkx5j3w4a",
           "kind": "pictorial",
           "label": "Pictorial above right of Front",
           "notes": [],
-          "parent": "1ck95hvk7rk6t",
+          "parent": "cm8wn82p7t9x2",
           "side": "above_right"
         },
         {
           "balloons": [],
           "dimensions": [],
-          "id": "frzc8whw8ha86",
+          "id": "33bkfdx6z2k9n",
           "kind": "projected",
           "label": "Right of Front",
           "notes": [],
-          "parent": "1ck95hvk7rk6t",
+          "parent": "cm8wn82p7t9x2",
           "side": "right"
+        },
+        {
+          "balloons": [],
+          "dimensions": [],
+          "id": "6djrykym0z48j",
+          "kind": "projected",
+          "label": "Above Front",
+          "notes": [],
+          "parent": "cm8wn82p7t9x2",
+          "side": "above"
         }
       ]
     }
   ],
+  "show_units": false,
   "sources": [
     {
-      "id": "eaey3t2kjmj7h"
+      "id": "2es3qcte4155k"
     }
   ],
   "symbols": [],
